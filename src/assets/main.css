@@ -1,0 +1,54 @@
+@import './base.css';
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  cursor:
+    url('./cursor-icon.png') 4 0,
+    auto;
+}
+
+button {
+  font-family: inherit;
+  touch-action: manipulation;
+}
+
+/* App shell — Animal Island green leaf background */
+.app-shell {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  background:
+    url('./home_bg.svg') center/cover no-repeat fixed,
+    #7dc395;
+}
+
+.app-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100%;
+  padding: 20px 16px 32px;
+}
+
+.app-stage > * {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

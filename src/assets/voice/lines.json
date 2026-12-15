@@ -1,0 +1,7532 @@
+[
+  {
+    "key": "efb6ca6ecbd561d9",
+    "lang": "zh",
+    "text": "你好呀！我们一起学英语吧！"
+  },
+  {
+    "key": "35d418c7d5a50d67",
+    "lang": "zh",
+    "text": "我们来认识小动物吧！"
+  },
+  {
+    "key": "286edb845ddcf724",
+    "lang": "en",
+    "text": "cat"
+  },
+  {
+    "key": "065e31612729adfc",
+    "lang": "zh",
+    "text": "猫"
+  },
+  {
+    "key": "3023f78461f59bea",
+    "lang": "en",
+    "text": "dog"
+  },
+  {
+    "key": "06600561272cc938",
+    "lang": "zh",
+    "text": "狗"
+  },
+  {
+    "key": "f47c17e0e661feab",
+    "lang": "en",
+    "text": "bird"
+  },
+  {
+    "key": "06c33d6127d56160",
+    "lang": "zh",
+    "text": "鸟"
+  },
+  {
+    "key": "9bc8ae0376ae9c4a",
+    "lang": "en",
+    "text": "fish"
+  },
+  {
+    "key": "06c5606127d902d9",
+    "lang": "zh",
+    "text": "鱼"
+  },
+  {
+    "key": "c5a93194b931e7f0",
+    "lang": "en",
+    "text": "rabbit"
+  },
+  {
+    "key": "70c43e15ef892f33",
+    "lang": "zh",
+    "text": "兔子"
+  },
+  {
+    "key": "8249c383ff5071a4",
+    "lang": "en",
+    "text": "pig"
+  },
+  {
+    "key": "065e32612729afaf",
+    "lang": "zh",
+    "text": "猪"
+  },
+  {
+    "key": "6bff9cf243311089",
+    "lang": "en",
+    "text": "duck"
+  },
+  {
+    "key": "52bc4816af0ee672",
+    "lang": "zh",
+    "text": "鸭子"
+  },
+  {
+    "key": "2867ce845dd6c25f",
+    "lang": "en",
+    "text": "cow"
+  },
+  {
+    "key": "8ada4716052583f0",
+    "lang": "zh",
+    "text": "奶牛"
+  },
+  {
+    "key": "e16ea971e5e9cec9",
+    "lang": "en",
+    "text": "monkey"
+  },
+  {
+    "key": "fbc47e158bfb3d53",
+    "lang": "zh",
+    "text": "猴子"
+  },
+  {
+    "key": "a694ebe7cf483ee8",
+    "lang": "en",
+    "text": "panda"
+  },
+  {
+    "key": "04dc1f1593bd38ac",
+    "lang": "zh",
+    "text": "熊猫"
+  },
+  {
+    "key": "c5852bee59e0cb5f",
+    "lang": "en",
+    "text": "I like cats."
+  },
+  {
+    "key": "fc4f9871576a2c29",
+    "lang": "zh",
+    "text": "我喜欢猫。"
+  },
+  {
+    "key": "fa2aac25034f1fb8",
+    "lang": "en",
+    "text": "Look, a bird!"
+  },
+  {
+    "key": "41731408f065cf86",
+    "lang": "zh",
+    "text": "看，一只鸟！"
+  },
+  {
+    "key": "56f327ea195929a7",
+    "lang": "en",
+    "text": "Feed the fish."
+  },
+  {
+    "key": "d575070943d496d2",
+    "lang": "zh",
+    "text": "喂喂小鱼。"
+  },
+  {
+    "key": "1f28d76d6cda331e",
+    "lang": "zh",
+    "text": "谁会汪汪叫？"
+  },
+  {
+    "key": "f8083c4cef5e2b47",
+    "lang": "zh",
+    "text": "谁的耳朵长长的，爱吃胡萝卜？"
+  },
+  {
+    "key": "4cb9bcb80443ea1e",
+    "lang": "zh",
+    "text": "谁是我们的国宝，爱吃竹子？"
+  },
+  {
+    "key": "1c63620b92c4be3d",
+    "lang": "zh",
+    "text": "谁会嘎嘎叫，还会游泳？"
+  },
+  {
+    "key": "2c0bdfd3d817901b",
+    "lang": "en",
+    "text": "What is this?"
+  },
+  {
+    "key": "176ee6dcc4157398",
+    "lang": "zh",
+    "text": "这是什么？"
+  },
+  {
+    "key": "db8b52e34680ba1c",
+    "lang": "en",
+    "text": "It is a dog."
+  },
+  {
+    "key": "1be520778d363e74",
+    "lang": "zh",
+    "text": "这是一只狗。"
+  },
+  {
+    "key": "dd978b8993bfd19b",
+    "lang": "en",
+    "text": "Do you like cats?"
+  },
+  {
+    "key": "fd3821a9cd42bd16",
+    "lang": "zh",
+    "text": "你喜欢猫吗？"
+  },
+  {
+    "key": "073bd92aa8b57acf",
+    "lang": "en",
+    "text": "Yes, I do."
+  },
+  {
+    "key": "c0d7cce1fb49545d",
+    "lang": "zh",
+    "text": "是的，我喜欢。"
+  },
+  {
+    "key": "c19f05c44ac5378f",
+    "lang": "en",
+    "text": "Is it a pig?"
+  },
+  {
+    "key": "149ffdb122b829ed",
+    "lang": "zh",
+    "text": "这是猪吗？"
+  },
+  {
+    "key": "9f0947f2aadb7ce8",
+    "lang": "en",
+    "text": "No, it is a cow."
+  },
+  {
+    "key": "4dae05e8c6afc691",
+    "lang": "zh",
+    "text": "不，这是奶牛。"
+  },
+  {
+    "key": "559f8659848677a3",
+    "lang": "zh",
+    "text": "我们来认识英文字母吧！"
+  },
+  {
+    "key": "9052da605cde6b83",
+    "lang": "en",
+    "text": "A"
+  },
+  {
+    "key": "a4e9e30df5688dc0",
+    "lang": "en",
+    "text": "A is for apple."
+  },
+  {
+    "key": "7df84c16d3d83c6a",
+    "lang": "zh",
+    "text": "苹果"
+  },
+  {
+    "key": "9052db605cde6d36",
+    "lang": "en",
+    "text": "B"
+  },
+  {
+    "key": "0617fc4a2d5604c8",
+    "lang": "en",
+    "text": "B is for ball."
+  },
+  {
+    "key": "065d596127283ef4",
+    "lang": "zh",
+    "text": "球"
+  },
+  {
+    "key": "9052dc605cde6ee9",
+    "lang": "en",
+    "text": "C"
+  },
+  {
+    "key": "426c756725168e36",
+    "lang": "en",
+    "text": "C is for cat."
+  },
+  {
+    "key": "9052dd605cde709c",
+    "lang": "en",
+    "text": "D"
+  },
+  {
+    "key": "9ece127a1cd35f11",
+    "lang": "en",
+    "text": "D is for dog."
+  },
+  {
+    "key": "9052de605cde724f",
+    "lang": "en",
+    "text": "E"
+  },
+  {
+    "key": "a1199232471eebdb",
+    "lang": "en",
+    "text": "E is for egg."
+  },
+  {
+    "key": "53991716b0637443",
+    "lang": "zh",
+    "text": "鸡蛋"
+  },
+  {
+    "key": "9052df605cde7402",
+    "lang": "en",
+    "text": "F"
+  },
+  {
+    "key": "9c14a69d5b460a91",
+    "lang": "en",
+    "text": "F is for fish."
+  },
+  {
+    "key": "9052e0605cde75b5",
+    "lang": "en",
+    "text": "G"
+  },
+  {
+    "key": "eb50e90a74f67d03",
+    "lang": "en",
+    "text": "G is for grape."
+  },
+  {
+    "key": "75756416cc5466da",
+    "lang": "zh",
+    "text": "葡萄"
+  },
+  {
+    "key": "9052e1605cde7768",
+    "lang": "en",
+    "text": "H"
+  },
+  {
+    "key": "ad8fa733885c052c",
+    "lang": "en",
+    "text": "H is for hat."
+  },
+  {
+    "key": "79038815f6126ac2",
+    "lang": "zh",
+    "text": "帽子"
+  },
+  {
+    "key": "9052e2605cde791b",
+    "lang": "en",
+    "text": "I"
+  },
+  {
+    "key": "f0bc005fae4e112b",
+    "lang": "en",
+    "text": "I is for ice cream."
+  },
+  {
+    "key": "e0a5e3457299953f",
+    "lang": "zh",
+    "text": "冰淇淋"
+  },
+  {
+    "key": "9052e3605cde7ace",
+    "lang": "en",
+    "text": "J"
+  },
+  {
+    "key": "b3a099c95dd81ef5",
+    "lang": "en",
+    "text": "J is for juice."
+  },
+  {
+    "key": "26cd9d15b0bef0a8",
+    "lang": "zh",
+    "text": "果汁"
+  },
+  {
+    "key": "9052e4605cde7c81",
+    "lang": "en",
+    "text": "K"
+  },
+  {
+    "key": "432ac84747466f47",
+    "lang": "en",
+    "text": "K is for kite."
+  },
+  {
+    "key": "69e44d16c291103a",
+    "lang": "zh",
+    "text": "风筝"
+  },
+  {
+    "key": "9052e5605cde7e34",
+    "lang": "en",
+    "text": "L"
+  },
+  {
+    "key": "f5eae2c1fb36b50f",
+    "lang": "en",
+    "text": "L is for lion."
+  },
+  {
+    "key": "01fb8215916bde69",
+    "lang": "zh",
+    "text": "狮子"
+  },
+  {
+    "key": "9052e6605cde7fe7",
+    "lang": "en",
+    "text": "M"
+  },
+  {
+    "key": "8cffb4e086dae339",
+    "lang": "en",
+    "text": "M is for milk."
+  },
+  {
+    "key": "fffa72158f3ec8ae",
+    "lang": "zh",
+    "text": "牛奶"
+  },
+  {
+    "key": "9052e7605cde819a",
+    "lang": "en",
+    "text": "N"
+  },
+  {
+    "key": "eb8d163aec811462",
+    "lang": "en",
+    "text": "N is for nose."
+  },
+  {
+    "key": "4f045416abc8e814",
+    "lang": "zh",
+    "text": "鼻子"
+  },
+  {
+    "key": "9052e8605cde834d",
+    "lang": "en",
+    "text": "O"
+  },
+  {
+    "key": "8fe6c76e94155488",
+    "lang": "en",
+    "text": "O is for orange."
+  },
+  {
+    "key": "52034015d5522066",
+    "lang": "zh",
+    "text": "橙子"
+  },
+  {
+    "key": "9052c9605cde4ea0",
+    "lang": "en",
+    "text": "P"
+  },
+  {
+    "key": "0855dd543f69bb53",
+    "lang": "en",
+    "text": "P is for pig."
+  },
+  {
+    "key": "9052ca605cde5053",
+    "lang": "en",
+    "text": "Q"
+  },
+  {
+    "key": "8c1c77dda8606056",
+    "lang": "en",
+    "text": "Q is for queen."
+  },
+  {
+    "key": "8ae3bf16052cf15d",
+    "lang": "zh",
+    "text": "女王"
+  },
+  {
+    "key": "9052cb605cde5206",
+    "lang": "en",
+    "text": "R"
+  },
+  {
+    "key": "982aa35753bc183b",
+    "lang": "en",
+    "text": "R is for rabbit."
+  },
+  {
+    "key": "9052cc605cde53b9",
+    "lang": "en",
+    "text": "S"
+  },
+  {
+    "key": "38be206b23354c48",
+    "lang": "en",
+    "text": "S is for sun."
+  },
+  {
+    "key": "8b093716060b6a14",
+    "lang": "zh",
+    "text": "太阳"
+  },
+  {
+    "key": "9052cd605cde556c",
+    "lang": "en",
+    "text": "T"
+  },
+  {
+    "key": "ae038a030d272a1e",
+    "lang": "en",
+    "text": "T is for tiger."
+  },
+  {
+    "key": "83965a16d92629fc",
+    "lang": "zh",
+    "text": "老虎"
+  },
+  {
+    "key": "9052ce605cde571f",
+    "lang": "en",
+    "text": "U"
+  },
+  {
+    "key": "b26247999468fe44",
+    "lang": "en",
+    "text": "U is for umbrella."
+  },
+  {
+    "key": "3aaf8c169b11bc71",
+    "lang": "zh",
+    "text": "雨伞"
+  },
+  {
+    "key": "9052cf605cde58d2",
+    "lang": "en",
+    "text": "V"
+  },
+  {
+    "key": "6f6e29b74ad4f130",
+    "lang": "en",
+    "text": "V is for violin."
+  },
+  {
+    "key": "bf448d5cd05a2f9c",
+    "lang": "zh",
+    "text": "小提琴"
+  },
+  {
+    "key": "9052d0605cde5a85",
+    "lang": "en",
+    "text": "W"
+  },
+  {
+    "key": "a05300d3c0f597d7",
+    "lang": "en",
+    "text": "W is for water."
+  },
+  {
+    "key": "067528612750b3b1",
+    "lang": "zh",
+    "text": "水"
+  },
+  {
+    "key": "9052d1605cde5c38",
+    "lang": "en",
+    "text": "X"
+  },
+  {
+    "key": "8e954d0065556f3c",
+    "lang": "en",
+    "text": "X is for box."
+  },
+  {
+    "key": "f4c48a1586334285",
+    "lang": "zh",
+    "text": "盒子"
+  },
+  {
+    "key": "9052d2605cde5deb",
+    "lang": "en",
+    "text": "Y"
+  },
+  {
+    "key": "eb7ba11972d9c99d",
+    "lang": "en",
+    "text": "Y is for yo-yo."
+  },
+  {
+    "key": "b26b7f05d5fe4714",
+    "lang": "zh",
+    "text": "溜溜球"
+  },
+  {
+    "key": "9052d3605cde5f9e",
+    "lang": "en",
+    "text": "Z"
+  },
+  {
+    "key": "5186444d73895f01",
+    "lang": "en",
+    "text": "Z is for zebra."
+  },
+  {
+    "key": "2dc55c15b6afd572",
+    "lang": "zh",
+    "text": "斑马"
+  },
+  {
+    "key": "2b72cd3813bc8e5e",
+    "lang": "zh",
+    "text": "苹果 apple，是哪个字母开头的？"
+  },
+  {
+    "key": "a8477b73b038b6a0",
+    "lang": "zh",
+    "text": "猫 cat，是哪个字母开头的？"
+  },
+  {
+    "key": "8848e42224da38e6",
+    "lang": "zh",
+    "text": "狗 dog，是哪个字母开头的？"
+  },
+  {
+    "key": "c5f1eca5c769c3c1",
+    "lang": "zh",
+    "text": "鱼 fish，是哪个字母开头的？"
+  },
+  {
+    "key": "14431a66f777b8c6",
+    "lang": "zh",
+    "text": "太阳 sun，是哪个字母开头的？"
+  },
+  {
+    "key": "5c246c56b3008632",
+    "lang": "zh",
+    "text": "斑马 zebra，是哪个字母开头的？"
+  },
+  {
+    "key": "742778fc31119cf9",
+    "lang": "zh",
+    "text": "我们来认识颜色吧！"
+  },
+  {
+    "key": "944d348409b62ba7",
+    "lang": "en",
+    "text": "red"
+  },
+  {
+    "key": "0f0d68159caac88f",
+    "lang": "zh",
+    "text": "红色"
+  },
+  {
+    "key": "c91c39e0cdcc7aec",
+    "lang": "en",
+    "text": "blue"
+  },
+  {
+    "key": "77346616cdced61c",
+    "lang": "zh",
+    "text": "蓝色"
+  },
+  {
+    "key": "ac1bf6909a137b48",
+    "lang": "en",
+    "text": "yellow"
+  },
+  {
+    "key": "558d6016b13771e9",
+    "lang": "zh",
+    "text": "黄色"
+  },
+  {
+    "key": "940d543946c61fe3",
+    "lang": "en",
+    "text": "green"
+  },
+  {
+    "key": "0f845e159d0fddf6",
+    "lang": "zh",
+    "text": "绿色"
+  },
+  {
+    "key": "856b22d469024b3a",
+    "lang": "en",
+    "text": "orange"
+  },
+  {
+    "key": "514a5e15d417f860",
+    "lang": "zh",
+    "text": "橙色"
+  },
+  {
+    "key": "822f2f58bcfd239a",
+    "lang": "en",
+    "text": "purple"
+  },
+  {
+    "key": "0f9d76159c47f84a",
+    "lang": "zh",
+    "text": "紫色"
+  },
+  {
+    "key": "1f790bfd778fbc83",
+    "lang": "en",
+    "text": "black"
+  },
+  {
+    "key": "555c6e16b109cfc8",
+    "lang": "zh",
+    "text": "黑色"
+  },
+  {
+    "key": "efe6fd5ea34570bd",
+    "lang": "en",
+    "text": "white"
+  },
+  {
+    "key": "f1a4661582d161bc",
+    "lang": "zh",
+    "text": "白色"
+  },
+  {
+    "key": "b3b1284ad59d073c",
+    "lang": "en",
+    "text": "pink"
+  },
+  {
+    "key": "152a5e15a0ff7d90",
+    "lang": "zh",
+    "text": "粉色"
+  },
+  {
+    "key": "dd14b044a24d488c",
+    "lang": "en",
+    "text": "brown"
+  },
+  {
+    "key": "59d37615db557904",
+    "lang": "zh",
+    "text": "棕色"
+  },
+  {
+    "key": "794323e58602f7ea",
+    "lang": "en",
+    "text": "It is red."
+  },
+  {
+    "key": "d90569983660ac37",
+    "lang": "zh",
+    "text": "它是红色的。"
+  },
+  {
+    "key": "9ed183917072dbe0",
+    "lang": "en",
+    "text": "I like blue."
+  },
+  {
+    "key": "fee9fbfcc9df0577",
+    "lang": "zh",
+    "text": "我喜欢蓝色。"
+  },
+  {
+    "key": "2322dc1db72c1625",
+    "lang": "en",
+    "text": "What color is it?"
+  },
+  {
+    "key": "42a6e04670cc4490",
+    "lang": "zh",
+    "text": "它是什么颜色？"
+  },
+  {
+    "key": "fc1298fdf75e8c25",
+    "lang": "zh",
+    "text": "香蕉是什么颜色？"
+  },
+  {
+    "key": "fb75ce679e810a13",
+    "lang": "zh",
+    "text": "小草是什么颜色？"
+  },
+  {
+    "key": "327745b3e427f2ff",
+    "lang": "zh",
+    "text": "雪是什么颜色？"
+  },
+  {
+    "key": "f7842cf83ea7cde9",
+    "lang": "zh",
+    "text": "过马路的时候，什么颜色的灯亮了要停下来？"
+  },
+  {
+    "key": "3a68e474a8a06d2a",
+    "lang": "en",
+    "text": "It is green."
+  },
+  {
+    "key": "9ce7e8a358d7a122",
+    "lang": "zh",
+    "text": "它是绿色的。"
+  },
+  {
+    "key": "3a94852247b4d161",
+    "lang": "en",
+    "text": "What color do you like?"
+  },
+  {
+    "key": "2c3d8766a314a5e6",
+    "lang": "zh",
+    "text": "你喜欢什么颜色？"
+  },
+  {
+    "key": "e8017ec308477b04",
+    "lang": "en",
+    "text": "I like pink."
+  },
+  {
+    "key": "5d90a1aae2f8cddb",
+    "lang": "zh",
+    "text": "我喜欢粉色。"
+  },
+  {
+    "key": "fb220d9976b6405b",
+    "lang": "en",
+    "text": "Is it black?"
+  },
+  {
+    "key": "02f725246b8dc654",
+    "lang": "zh",
+    "text": "它是黑色的吗？"
+  },
+  {
+    "key": "6967b39ca52754b3",
+    "lang": "en",
+    "text": "No, it is white."
+  },
+  {
+    "key": "b151634cc6c602e1",
+    "lang": "zh",
+    "text": "不，它是白色的。"
+  },
+  {
+    "key": "9a07d8109f6569d3",
+    "lang": "zh",
+    "text": "我们来数一数吧！"
+  },
+  {
+    "key": "8db5d88496791234",
+    "lang": "en",
+    "text": "one"
+  },
+  {
+    "key": "06935c612784060d",
+    "lang": "zh",
+    "text": "一"
+  },
+  {
+    "key": "a6b75f841473d4ea",
+    "lang": "en",
+    "text": "two"
+  },
+  {
+    "key": "0693d0612784cb29",
+    "lang": "zh",
+    "text": "二"
+  },
+  {
+    "key": "fd245a6e50db0dd8",
+    "lang": "en",
+    "text": "three"
+  },
+  {
+    "key": "069353612783f6c2",
+    "lang": "zh",
+    "text": "三"
+  },
+  {
+    "key": "ade10603812687dc",
+    "lang": "en",
+    "text": "four"
+  },
+  {
+    "key": "067c0161275c566c",
+    "lang": "zh",
+    "text": "四"
+  },
+  {
+    "key": "9bd99f0376bcf600",
+    "lang": "en",
+    "text": "five"
+  },
+  {
+    "key": "0693c8612784bd91",
+    "lang": "zh",
+    "text": "五"
+  },
+  {
+    "key": "9c093f840dd4d238",
+    "lang": "en",
+    "text": "six"
+  },
+  {
+    "key": "06806f612763dd56",
+    "lang": "zh",
+    "text": "六"
+  },
+  {
+    "key": "9af49e73bc45fdb5",
+    "lang": "en",
+    "text": "seven"
+  },
+  {
+    "key": "06935961278400f4",
+    "lang": "zh",
+    "text": "七"
+  },
+  {
+    "key": "0b686bf9cedf18e3",
+    "lang": "en",
+    "text": "eight"
+  },
+  {
+    "key": "068071612763e0bc",
+    "lang": "zh",
+    "text": "八"
+  },
+  {
+    "key": "13bfbf45dc2dae20",
+    "lang": "en",
+    "text": "nine"
+  },
+  {
+    "key": "06937f6127844186",
+    "lang": "zh",
+    "text": "九"
+  },
+  {
+    "key": "a6796084143e757f",
+    "lang": "en",
+    "text": "ten"
+  },
+  {
+    "key": "067e9b612760c21a",
+    "lang": "zh",
+    "text": "十"
+  },
+  {
+    "key": "11c9f6c7f4ebb820",
+    "lang": "en",
+    "text": "I am seven."
+  },
+  {
+    "key": "1ecccbd1c9ce88fe",
+    "lang": "zh",
+    "text": "我七岁了。"
+  },
+  {
+    "key": "fb548923c03e911e",
+    "lang": "en",
+    "text": "How many?"
+  },
+  {
+    "key": "8507cd631164de74",
+    "lang": "zh",
+    "text": "有多少个？"
+  },
+  {
+    "key": "c3b64621e7349273",
+    "lang": "en",
+    "text": "One, two, three, go!"
+  },
+  {
+    "key": "01a28cc004cc2602",
+    "lang": "zh",
+    "text": "一、二、三，出发！"
+  },
+  {
+    "key": "11bec8299f77fc5d",
+    "lang": "zh",
+    "text": "一只手有几根手指？"
+  },
+  {
+    "key": "b225e19cbde65119",
+    "lang": "zh",
+    "text": "小猫有几条腿？"
+  },
+  {
+    "key": "78d66919cd482e62",
+    "lang": "zh",
+    "text": "一个星期有几天？"
+  },
+  {
+    "key": "0aef5dc3f87435ac",
+    "lang": "zh",
+    "text": "你有几只眼睛？"
+  },
+  {
+    "key": "ae904048a39f248b",
+    "lang": "en",
+    "text": "How old are you?"
+  },
+  {
+    "key": "153e45d3116dbf69",
+    "lang": "zh",
+    "text": "你几岁了？"
+  },
+  {
+    "key": "aca58a81d66f5c07",
+    "lang": "en",
+    "text": "How many apples?"
+  },
+  {
+    "key": "3d3f9631eb8f7cfa",
+    "lang": "zh",
+    "text": "有几个苹果？"
+  },
+  {
+    "key": "7542bda1ff85d55d",
+    "lang": "en",
+    "text": "Three apples."
+  },
+  {
+    "key": "bf1ce81bb326c22d",
+    "lang": "zh",
+    "text": "三个苹果。"
+  },
+  {
+    "key": "2e7aeff2ba8f919f",
+    "lang": "en",
+    "text": "Can you count?"
+  },
+  {
+    "key": "3fd728b6253ecd73",
+    "lang": "zh",
+    "text": "你会数数吗？"
+  },
+  {
+    "key": "8085af9501e3dea0",
+    "lang": "en",
+    "text": "One, two, three."
+  },
+  {
+    "key": "1a76c8d0d20fec3c",
+    "lang": "zh",
+    "text": "一、二、三。"
+  },
+  {
+    "key": "06343ee5575602dc",
+    "lang": "zh",
+    "text": "我们接着数到二十吧！"
+  },
+  {
+    "key": "19c54b12decd9cf5",
+    "lang": "en",
+    "text": "eleven"
+  },
+  {
+    "key": "69ae2015e90e102e",
+    "lang": "zh",
+    "text": "十一"
+  },
+  {
+    "key": "2dcf5807ef21f705",
+    "lang": "en",
+    "text": "twelve"
+  },
+  {
+    "key": "69ae9c15e90ee2e2",
+    "lang": "zh",
+    "text": "十二"
+  },
+  {
+    "key": "be588a98e4d359f7",
+    "lang": "en",
+    "text": "thirteen"
+  },
+  {
+    "key": "69ae1915e90e0449",
+    "lang": "zh",
+    "text": "十三"
+  },
+  {
+    "key": "d2a8319f3957a778",
+    "lang": "en",
+    "text": "fourteen"
+  },
+  {
+    "key": "69b6c715e91cc3f3",
+    "lang": "zh",
+    "text": "十四"
+  },
+  {
+    "key": "2c0018e4a7d45d91",
+    "lang": "en",
+    "text": "fifteen"
+  },
+  {
+    "key": "69ae9415e90ed54a",
+    "lang": "zh",
+    "text": "十五"
+  },
+  {
+    "key": "a6fe7d09bef1ae64",
+    "lang": "en",
+    "text": "sixteen"
+  },
+  {
+    "key": "69b57d15e91a9335",
+    "lang": "zh",
+    "text": "十六"
+  },
+  {
+    "key": "87808a939fa499b1",
+    "lang": "en",
+    "text": "seventeen"
+  },
+  {
+    "key": "69ae1f15e90e0e7b",
+    "lang": "zh",
+    "text": "十七"
+  },
+  {
+    "key": "214328cfc2aefe41",
+    "lang": "en",
+    "text": "eighteen"
+  },
+  {
+    "key": "69b57715e91a8903",
+    "lang": "zh",
+    "text": "十八"
+  },
+  {
+    "key": "09c06fe91ff681bc",
+    "lang": "en",
+    "text": "nineteen"
+  },
+  {
+    "key": "69ae4d15e90e5ca5",
+    "lang": "zh",
+    "text": "十九"
+  },
+  {
+    "key": "3c73c607f6aaa19d",
+    "lang": "en",
+    "text": "twenty"
+  },
+  {
+    "key": "b1c37d16264ef8b8",
+    "lang": "zh",
+    "text": "二十"
+  },
+  {
+    "key": "af5c8a6547439080",
+    "lang": "en",
+    "text": "I have twelve pencils."
+  },
+  {
+    "key": "1795074246c724a6",
+    "lang": "zh",
+    "text": "我有十二支铅笔。"
+  },
+  {
+    "key": "10e493abe85be1c5",
+    "lang": "en",
+    "text": "Count to twenty."
+  },
+  {
+    "key": "6a53959beb738a86",
+    "lang": "zh",
+    "text": "数到二十。"
+  },
+  {
+    "key": "429b247575b38eae",
+    "lang": "en",
+    "text": "How many birds?"
+  },
+  {
+    "key": "c540808d4162a25a",
+    "lang": "zh",
+    "text": "有几只鸟？"
+  },
+  {
+    "key": "a9d5a8c4a5340e4f",
+    "lang": "zh",
+    "text": "十加一是多少？"
+  },
+  {
+    "key": "c9494121d659febd",
+    "lang": "zh",
+    "text": "一年有几个月？"
+  },
+  {
+    "key": "39bd91846a0a6220",
+    "lang": "zh",
+    "text": "十五再加一是多少？"
+  },
+  {
+    "key": "0d257c969d261fdd",
+    "lang": "zh",
+    "text": "十个手指加十个脚趾，一共有多少个？"
+  },
+  {
+    "key": "3e7946af1a3b8bcf",
+    "lang": "en",
+    "text": "How old is your brother?"
+  },
+  {
+    "key": "3d5945928455ccb3",
+    "lang": "zh",
+    "text": "你哥哥几岁了？"
+  },
+  {
+    "key": "f55f2712fc9b8234",
+    "lang": "en",
+    "text": "He is eleven."
+  },
+  {
+    "key": "ba4ef283301c4ec5",
+    "lang": "zh",
+    "text": "他十一岁了。"
+  },
+  {
+    "key": "75237c7572336838",
+    "lang": "en",
+    "text": "Fifteen apples."
+  },
+  {
+    "key": "522a6a49e4ef3ba5",
+    "lang": "zh",
+    "text": "十五个苹果。"
+  },
+  {
+    "key": "ad744a6c09dbff31",
+    "lang": "en",
+    "text": "Can you count to twenty?"
+  },
+  {
+    "key": "4781ad5ef8129075",
+    "lang": "zh",
+    "text": "你能数到二十吗？"
+  },
+  {
+    "key": "923e809460a82c66",
+    "lang": "en",
+    "text": "Yes, I can."
+  },
+  {
+    "key": "0667429575e60cf8",
+    "lang": "zh",
+    "text": "是的，我能。"
+  },
+  {
+    "key": "7620047f8634b4b7",
+    "lang": "zh",
+    "text": "我们来认识家人吧！"
+  },
+  {
+    "key": "7f147e848ef2bf6f",
+    "lang": "en",
+    "text": "mom"
+  },
+  {
+    "key": "8cfa5e1607846f67",
+    "lang": "zh",
+    "text": "妈妈"
+  },
+  {
+    "key": "3045ea8462126c39",
+    "lang": "en",
+    "text": "dad"
+  },
+  {
+    "key": "fee3ae158e719f87",
+    "lang": "zh",
+    "text": "爸爸"
+  },
+  {
+    "key": "ac6ddae0bcca4904",
+    "lang": "en",
+    "text": "baby"
+  },
+  {
+    "key": "85c40d1601461821",
+    "lang": "zh",
+    "text": "宝宝"
+  },
+  {
+    "key": "fcdc6dd4ec36c230",
+    "lang": "en",
+    "text": "grandma"
+  },
+  {
+    "key": "8b057416056ee167",
+    "lang": "zh",
+    "text": "奶奶"
+  },
+  {
+    "key": "fd0251d4ec5761d9",
+    "lang": "en",
+    "text": "grandpa"
+  },
+  {
+    "key": "feeb33158e7b835d",
+    "lang": "zh",
+    "text": "爷爷"
+  },
+  {
+    "key": "4a9a4578919544de",
+    "lang": "en",
+    "text": "brother"
+  },
+  {
+    "key": "680ae515e81f3931",
+    "lang": "zh",
+    "text": "哥哥"
+  },
+  {
+    "key": "1c653917a8eb9b4c",
+    "lang": "en",
+    "text": "sister"
+  },
+  {
+    "key": "8db9d61608281757",
+    "lang": "zh",
+    "text": "姐姐"
+  },
+  {
+    "key": "2b28053e018828c0",
+    "lang": "en",
+    "text": "family"
+  },
+  {
+    "key": "47957ca26e62cf01",
+    "lang": "zh",
+    "text": "一家人"
+  },
+  {
+    "key": "badb7bc47d0841c8",
+    "lang": "en",
+    "text": "friend"
+  },
+  {
+    "key": "24c3df15ae88e195",
+    "lang": "zh",
+    "text": "朋友"
+  },
+  {
+    "key": "b24821152e68f987",
+    "lang": "en",
+    "text": "home"
+  },
+  {
+    "key": "0686a661276e6ccb",
+    "lang": "zh",
+    "text": "家"
+  },
+  {
+    "key": "60fe5482bd0ec4d0",
+    "lang": "en",
+    "text": "I love you."
+  },
+  {
+    "key": "ecca01fe02855143",
+    "lang": "zh",
+    "text": "我爱你。"
+  },
+  {
+    "key": "91025917baf53cf5",
+    "lang": "en",
+    "text": "This is my mom."
+  },
+  {
+    "key": "4cf5ed9413917b00",
+    "lang": "zh",
+    "text": "这是我妈妈。"
+  },
+  {
+    "key": "29179ea6905b21bb",
+    "lang": "en",
+    "text": "Good night."
+  },
+  {
+    "key": "284f17dd463d0f20",
+    "lang": "zh",
+    "text": "晚安。"
+  },
+  {
+    "key": "fadeb871abd9089a",
+    "lang": "zh",
+    "text": "爸爸的妈妈是谁？"
+  },
+  {
+    "key": "00f44f63c4d3fbda",
+    "lang": "zh",
+    "text": "爸爸的爸爸是谁？"
+  },
+  {
+    "key": "bd50d35602208032",
+    "lang": "zh",
+    "text": "放学以后，我们回到哪里？"
+  },
+  {
+    "key": "0d634f479a82e833",
+    "lang": "zh",
+    "text": "睡觉前，要对家人说什么？"
+  },
+  {
+    "key": "0dfe08f0204da377",
+    "lang": "en",
+    "text": "Who is she?"
+  },
+  {
+    "key": "de0de61ea4b3ccf7",
+    "lang": "zh",
+    "text": "她是谁？"
+  },
+  {
+    "key": "c8906489c6f72fe3",
+    "lang": "en",
+    "text": "She is my mom."
+  },
+  {
+    "key": "c20b713984f34da0",
+    "lang": "zh",
+    "text": "她是我妈妈。"
+  },
+  {
+    "key": "d00e1bf78b6ab018",
+    "lang": "en",
+    "text": "Who is he?"
+  },
+  {
+    "key": "fba7e95d6ccb4f98",
+    "lang": "zh",
+    "text": "他是谁？"
+  },
+  {
+    "key": "58d0841514fd03de",
+    "lang": "en",
+    "text": "He is my dad."
+  },
+  {
+    "key": "6ac5d40d0096f3d7",
+    "lang": "zh",
+    "text": "他是我爸爸。"
+  },
+  {
+    "key": "a09663f2c5439aaa",
+    "lang": "en",
+    "text": "Do you have a brother?"
+  },
+  {
+    "key": "2c0f971c8cf9ae28",
+    "lang": "zh",
+    "text": "你有哥哥吗？"
+  },
+  {
+    "key": "d165ca939613ad84",
+    "lang": "zh",
+    "text": "是的，我有。"
+  },
+  {
+    "key": "1b6eb42936cbfe2d",
+    "lang": "zh",
+    "text": "我们来看看好吃的吧！"
+  },
+  {
+    "key": "1312364cdbbd6370",
+    "lang": "en",
+    "text": "apple"
+  },
+  {
+    "key": "7822241800811f31",
+    "lang": "en",
+    "text": "banana"
+  },
+  {
+    "key": "65655916bea90da1",
+    "lang": "zh",
+    "text": "香蕉"
+  },
+  {
+    "key": "372140846571cfcd",
+    "lang": "en",
+    "text": "egg"
+  },
+  {
+    "key": "14d50d3f02770c3b",
+    "lang": "en",
+    "text": "milk"
+  },
+  {
+    "key": "1e1d1a5cbc1c7c6d",
+    "lang": "en",
+    "text": "rice"
+  },
+  {
+    "key": "13bd59159fc54d0b",
+    "lang": "zh",
+    "text": "米饭"
+  },
+  {
+    "key": "12e2d044c14c24ce",
+    "lang": "en",
+    "text": "bread"
+  },
+  {
+    "key": "350af51695be7a66",
+    "lang": "zh",
+    "text": "面包"
+  },
+  {
+    "key": "cf8447162761af9f",
+    "lang": "en",
+    "text": "water"
+  },
+  {
+    "key": "90e86ab87e9abd84",
+    "lang": "en",
+    "text": "noodles"
+  },
+  {
+    "key": "34f75916959d2852",
+    "lang": "zh",
+    "text": "面条"
+  },
+  {
+    "key": "916e52eb7e8cd084",
+    "lang": "en",
+    "text": "cake"
+  },
+  {
+    "key": "70ded116c89dc30b",
+    "lang": "zh",
+    "text": "蛋糕"
+  },
+  {
+    "key": "daf8a9834bf65eec",
+    "lang": "en",
+    "text": "juice"
+  },
+  {
+    "key": "33c95a8f2372a566",
+    "lang": "en",
+    "text": "I am hungry."
+  },
+  {
+    "key": "534db8b98e360eeb",
+    "lang": "zh",
+    "text": "我饿了。"
+  },
+  {
+    "key": "c54df510bd61afca",
+    "lang": "en",
+    "text": "I am thirsty."
+  },
+  {
+    "key": "5c0683131fc91842",
+    "lang": "zh",
+    "text": "我渴了。"
+  },
+  {
+    "key": "018d32c19477c526",
+    "lang": "en",
+    "text": "Yummy!"
+  },
+  {
+    "key": "dc36fdc2df30e997",
+    "lang": "zh",
+    "text": "真好吃！"
+  },
+  {
+    "key": "08489989d07d1f5c",
+    "lang": "zh",
+    "text": "口渴了，喝什么最健康？"
+  },
+  {
+    "key": "1ab0378a586b0f71",
+    "lang": "zh",
+    "text": "小猴子最爱吃什么？"
+  },
+  {
+    "key": "e5e87c25f2523cb8",
+    "lang": "zh",
+    "text": "过生日的时候，要吃什么？"
+  },
+  {
+    "key": "8a5da34a8c44eff0",
+    "lang": "zh",
+    "text": "母鸡下的是什么？"
+  },
+  {
+    "key": "7713661ec3aeafc9",
+    "lang": "zh",
+    "text": "肚子饿了，用英语怎么说？"
+  },
+  {
+    "key": "ac673d1cd200049b",
+    "lang": "en",
+    "text": "Are you hungry?"
+  },
+  {
+    "key": "b28d5f6d993718ee",
+    "lang": "zh",
+    "text": "你饿了吗？"
+  },
+  {
+    "key": "328b042ac13d0e32",
+    "lang": "en",
+    "text": "Yes, I am."
+  },
+  {
+    "key": "f789a3ce580a51ac",
+    "lang": "zh",
+    "text": "是的，我饿了。"
+  },
+  {
+    "key": "c0169ee300d0431b",
+    "lang": "en",
+    "text": "What do you want?"
+  },
+  {
+    "key": "5ba6aaa824830eba",
+    "lang": "zh",
+    "text": "你想要什么？"
+  },
+  {
+    "key": "962067d0a3ada918",
+    "lang": "en",
+    "text": "I want milk."
+  },
+  {
+    "key": "b87b1e9466aa8a1b",
+    "lang": "zh",
+    "text": "我想要牛奶。"
+  },
+  {
+    "key": "a6c58e6de8dcacf5",
+    "lang": "en",
+    "text": "Do you want some cake?"
+  },
+  {
+    "key": "dfd537789b94b325",
+    "lang": "zh",
+    "text": "你想吃蛋糕吗？"
+  },
+  {
+    "key": "059fdae5c0fa7d88",
+    "lang": "en",
+    "text": "No, thank you."
+  },
+  {
+    "key": "d76c1b93d2d268e2",
+    "lang": "zh",
+    "text": "不用了，谢谢。"
+  },
+  {
+    "key": "452dc6296e6a7bbc",
+    "lang": "zh",
+    "text": "我们来认识自己的身体吧！"
+  },
+  {
+    "key": "375012846598f265",
+    "lang": "en",
+    "text": "eye"
+  },
+  {
+    "key": "edd747157ff4e626",
+    "lang": "zh",
+    "text": "眼睛"
+  },
+  {
+    "key": "37352b8465825528",
+    "lang": "en",
+    "text": "ear"
+  },
+  {
+    "key": "82d7a116d87273a3",
+    "lang": "zh",
+    "text": "耳朵"
+  },
+  {
+    "key": "22b93145e3fe9f83",
+    "lang": "en",
+    "text": "nose"
+  },
+  {
+    "key": "34172de17ba74b63",
+    "lang": "en",
+    "text": "mouth"
+  },
+  {
+    "key": "5dfde215df271d3f",
+    "lang": "zh",
+    "text": "嘴巴"
+  },
+  {
+    "key": "c0ef781535f3b2e1",
+    "lang": "en",
+    "text": "hand"
+  },
+  {
+    "key": "066f91612747341c",
+    "lang": "zh",
+    "text": "手"
+  },
+  {
+    "key": "ae2c100381668454",
+    "lang": "en",
+    "text": "foot"
+  },
+  {
+    "key": "06d0426127eb80df",
+    "lang": "zh",
+    "text": "脚"
+  },
+  {
+    "key": "74aa2f84888d39ac",
+    "lang": "en",
+    "text": "leg"
+  },
+  {
+    "key": "06d05d6127ebaec0",
+    "lang": "zh",
+    "text": "腿"
+  },
+  {
+    "key": "fde61e680939bcbe",
+    "lang": "en",
+    "text": "tooth"
+  },
+  {
+    "key": "ffbf6b158ed4b577",
+    "lang": "zh",
+    "text": "牙齿"
+  },
+  {
+    "key": "16757684537fa60a",
+    "lang": "en",
+    "text": "arm"
+  },
+  {
+    "key": "3749e615beda083a",
+    "lang": "zh",
+    "text": "手臂"
+  },
+  {
+    "key": "578d6b035056d751",
+    "lang": "en",
+    "text": "face"
+  },
+  {
+    "key": "06d0246127eb4de5",
+    "lang": "zh",
+    "text": "脸"
+  },
+  {
+    "key": "b20281ef228b8e22",
+    "lang": "en",
+    "text": "Wash your hands."
+  },
+  {
+    "key": "72dbfbf57d74e460",
+    "lang": "zh",
+    "text": "洗洗手。"
+  },
+  {
+    "key": "f886a960ca748261",
+    "lang": "en",
+    "text": "Brush your teeth."
+  },
+  {
+    "key": "2e070f5fe067790a",
+    "lang": "zh",
+    "text": "刷刷牙。"
+  },
+  {
+    "key": "c30db9a93f9176c3",
+    "lang": "en",
+    "text": "Clap your hands."
+  },
+  {
+    "key": "8583ebd8a1fc6af4",
+    "lang": "zh",
+    "text": "拍拍手。"
+  },
+  {
+    "key": "60a9376466377f2f",
+    "lang": "zh",
+    "text": "我们用什么看东西？"
+  },
+  {
+    "key": "049ee3fcc3dedaac",
+    "lang": "zh",
+    "text": "我们用什么听声音？"
+  },
+  {
+    "key": "ebcaeac00d9a45ba",
+    "lang": "zh",
+    "text": "我们用什么闻花香？"
+  },
+  {
+    "key": "8905c2392b035ea4",
+    "lang": "zh",
+    "text": "吃饭前，要先做什么？"
+  },
+  {
+    "key": "b62d5068ff54907f",
+    "lang": "zh",
+    "text": "睡觉前，要做什么保护牙齿？"
+  },
+  {
+    "key": "1fdd76a56731548c",
+    "lang": "en",
+    "text": "It is my nose."
+  },
+  {
+    "key": "5e0edf6da06dd539",
+    "lang": "zh",
+    "text": "这是我的鼻子。"
+  },
+  {
+    "key": "feb442d6577d02ff",
+    "lang": "en",
+    "text": "Are your hands clean?"
+  },
+  {
+    "key": "68a46a86351001b0",
+    "lang": "zh",
+    "text": "你的手干净吗？"
+  },
+  {
+    "key": "3d9f17449eb28847",
+    "lang": "en",
+    "text": "Yes, they are."
+  },
+  {
+    "key": "b7f4962f33f25cb8",
+    "lang": "zh",
+    "text": "是的，很干净。"
+  },
+  {
+    "key": "6b365cfbb7057270",
+    "lang": "en",
+    "text": "How many hands?"
+  },
+  {
+    "key": "9f42008ed3743306",
+    "lang": "zh",
+    "text": "有几只手？"
+  },
+  {
+    "key": "9e9f0716b714c3da",
+    "lang": "en",
+    "text": "Two hands."
+  },
+  {
+    "key": "7c6d2145f1d91ba4",
+    "lang": "zh",
+    "text": "两只手。"
+  },
+  {
+    "key": "7622f990410d1cd0",
+    "lang": "zh",
+    "text": "我们来看看穿的衣服吧！"
+  },
+  {
+    "key": "ac38f18348f71a55",
+    "lang": "en",
+    "text": "T-shirt"
+  },
+  {
+    "key": "d0d57215677af18f",
+    "lang": "zh",
+    "text": "T恤"
+  },
+  {
+    "key": "a6cadde7cf75b68e",
+    "lang": "en",
+    "text": "pants"
+  },
+  {
+    "key": "a0bb7e16f1cdae03",
+    "lang": "zh",
+    "text": "裤子"
+  },
+  {
+    "key": "1a509fd203471dfb",
+    "lang": "en",
+    "text": "dress"
+  },
+  {
+    "key": "a0bc4016f1af34e6",
+    "lang": "zh",
+    "text": "裙子"
+  },
+  {
+    "key": "d0476219c72717a0",
+    "lang": "en",
+    "text": "shoes"
+  },
+  {
+    "key": "36bc541697a3abe4",
+    "lang": "zh",
+    "text": "鞋子"
+  },
+  {
+    "key": "9b5b864346ab7be1",
+    "lang": "en",
+    "text": "socks"
+  },
+  {
+    "key": "9ffc8e16f12aed2b",
+    "lang": "zh",
+    "text": "袜子"
+  },
+  {
+    "key": "53c4ae84766a13ad",
+    "lang": "en",
+    "text": "hat"
+  },
+  {
+    "key": "7f5611eb74150c07",
+    "lang": "en",
+    "text": "coat"
+  },
+  {
+    "key": "8b06931605cd2e34",
+    "lang": "zh",
+    "text": "外套"
+  },
+  {
+    "key": "614027402fd26d76",
+    "lang": "en",
+    "text": "gloves"
+  },
+  {
+    "key": "37015315be5eb671",
+    "lang": "zh",
+    "text": "手套"
+  },
+  {
+    "key": "8116c5671d1c0781",
+    "lang": "en",
+    "text": "scarf"
+  },
+  {
+    "key": "6101ec15e21c9b7d",
+    "lang": "zh",
+    "text": "围巾"
+  },
+  {
+    "key": "5a4ab14d7dc50818",
+    "lang": "en",
+    "text": "glasses"
+  },
+  {
+    "key": "ed754a157f4e653f",
+    "lang": "zh",
+    "text": "眼镜"
+  },
+  {
+    "key": "7247cff500a4d9f9",
+    "lang": "en",
+    "text": "Put on your shoes."
+  },
+  {
+    "key": "4994be426f99111d",
+    "lang": "zh",
+    "text": "穿上鞋子。"
+  },
+  {
+    "key": "08e4b219e0c410a2",
+    "lang": "en",
+    "text": "Take off your hat."
+  },
+  {
+    "key": "4cd7a84c53e2e004",
+    "lang": "zh",
+    "text": "脱下帽子。"
+  },
+  {
+    "key": "4c231a470a31e0b8",
+    "lang": "en",
+    "text": "Get dressed."
+  },
+  {
+    "key": "d72ae9d77afc7b43",
+    "lang": "zh",
+    "text": "穿好衣服。"
+  },
+  {
+    "key": "f1f042572fa4a4f1",
+    "lang": "zh",
+    "text": "天冷了，手上戴什么？"
+  },
+  {
+    "key": "efab86bf3f3c6891",
+    "lang": "zh",
+    "text": "太阳很晒，头上戴什么？"
+  },
+  {
+    "key": "978ff5c42b06608b",
+    "lang": "zh",
+    "text": "穿鞋之前，脚上先穿什么？"
+  },
+  {
+    "key": "675a454c0c35c259",
+    "lang": "zh",
+    "text": "冬天，脖子上围什么？"
+  },
+  {
+    "key": "887fb77c1e9f37db",
+    "lang": "en",
+    "text": "What are you wearing?"
+  },
+  {
+    "key": "f300b68794f1c3af",
+    "lang": "zh",
+    "text": "你穿着什么？"
+  },
+  {
+    "key": "daaedadcae391614",
+    "lang": "en",
+    "text": "I am wearing a dress."
+  },
+  {
+    "key": "28ef28ed2939a662",
+    "lang": "zh",
+    "text": "我穿着裙子。"
+  },
+  {
+    "key": "5a81ed31e7c0fd9f",
+    "lang": "en",
+    "text": "Is this your hat?"
+  },
+  {
+    "key": "ec52680211d6e8ec",
+    "lang": "zh",
+    "text": "这是你的帽子吗？"
+  },
+  {
+    "key": "8726e4f0c3199e9c",
+    "lang": "en",
+    "text": "Yes, it is."
+  },
+  {
+    "key": "3bca35a447d9d050",
+    "lang": "zh",
+    "text": "是的，它是。"
+  },
+  {
+    "key": "6d710dc3278bfba6",
+    "lang": "en",
+    "text": "Are you cold?"
+  },
+  {
+    "key": "4e93358d6f5e784c",
+    "lang": "zh",
+    "text": "你冷吗？"
+  },
+  {
+    "key": "4f4e069af7cad932",
+    "lang": "en",
+    "text": "Yes, I need a coat."
+  },
+  {
+    "key": "06500eda40d5033f",
+    "lang": "zh",
+    "text": "是的，我需要外套。"
+  },
+  {
+    "key": "6c8d469d1fa5ccd4",
+    "lang": "zh",
+    "text": "我们来看看家里有什么吧！"
+  },
+  {
+    "key": "1e0ba484577db8d7",
+    "lang": "en",
+    "text": "bed"
+  },
+  {
+    "key": "0683d26127699e8f",
+    "lang": "zh",
+    "text": "床"
+  },
+  {
+    "key": "413bf7ec8555c16d",
+    "lang": "en",
+    "text": "chair"
+  },
+  {
+    "key": "54c45815d79c1e3a",
+    "lang": "zh",
+    "text": "椅子"
+  },
+  {
+    "key": "c29e1df274408060",
+    "lang": "en",
+    "text": "door"
+  },
+  {
+    "key": "06bcf46127cab355",
+    "lang": "zh",
+    "text": "门"
+  },
+  {
+    "key": "aaad34b38882be0c",
+    "lang": "en",
+    "text": "window"
+  },
+  {
+    "key": "1beab315a6da683d",
+    "lang": "zh",
+    "text": "窗户"
+  },
+  {
+    "key": "4cecb6cea9184964",
+    "lang": "en",
+    "text": "light"
+  },
+  {
+    "key": "06616d61272f2cf0",
+    "lang": "zh",
+    "text": "灯"
+  },
+  {
+    "key": "9d6471100e2368a6",
+    "lang": "en",
+    "text": "clock"
+  },
+  {
+    "key": "06bdbd6127cc08e0",
+    "lang": "zh",
+    "text": "钟"
+  },
+  {
+    "key": "1b0834bdcdcad18e",
+    "lang": "en",
+    "text": "TV"
+  },
+  {
+    "key": "f556221586d6ec28",
+    "lang": "zh",
+    "text": "电视"
+  },
+  {
+    "key": "2ab9971e4910ba6c",
+    "lang": "en",
+    "text": "phone"
+  },
+  {
+    "key": "f5540d1586d36279",
+    "lang": "zh",
+    "text": "电话"
+  },
+  {
+    "key": "6cef208484703f4f",
+    "lang": "en",
+    "text": "key"
+  },
+  {
+    "key": "400c51169f182df5",
+    "lang": "zh",
+    "text": "钥匙"
+  },
+  {
+    "key": "28b2cf845e16af8c",
+    "lang": "en",
+    "text": "cup"
+  },
+  {
+    "key": "25047c15aea5d3e0",
+    "lang": "zh",
+    "text": "杯子"
+  },
+  {
+    "key": "e523be0d3a8c1331",
+    "lang": "en",
+    "text": "Open the door."
+  },
+  {
+    "key": "d34b7c4fb4e4e647",
+    "lang": "zh",
+    "text": "开门。"
+  },
+  {
+    "key": "732b83f5f6a5ff3d",
+    "lang": "en",
+    "text": "Turn off the light."
+  },
+  {
+    "key": "57853943ef051b69",
+    "lang": "zh",
+    "text": "关灯。"
+  },
+  {
+    "key": "23399bb1d5d8438e",
+    "lang": "en",
+    "text": "Go to bed."
+  },
+  {
+    "key": "27363efb15eb5b11",
+    "lang": "zh",
+    "text": "上床睡觉。"
+  },
+  {
+    "key": "a6ac552320872228",
+    "lang": "zh",
+    "text": "困了，要去哪里睡觉？"
+  },
+  {
+    "key": "07f51ee9543934ea",
+    "lang": "zh",
+    "text": "回到家，用什么开门？"
+  },
+  {
+    "key": "48aa60b7be0f05c6",
+    "lang": "zh",
+    "text": "想知道现在几点，要看什么？"
+  },
+  {
+    "key": "da967c48a9c2fc7d",
+    "lang": "zh",
+    "text": "离开房间的时候，要记得做什么？"
+  },
+  {
+    "key": "7d05b94bbb295167",
+    "lang": "en",
+    "text": "Where is my key?"
+  },
+  {
+    "key": "49aef532d5ec301f",
+    "lang": "zh",
+    "text": "我的钥匙在哪里？"
+  },
+  {
+    "key": "34b3c55efc6de1dc",
+    "lang": "en",
+    "text": "It is on the chair."
+  },
+  {
+    "key": "85ac50df598097c1",
+    "lang": "zh",
+    "text": "它在椅子上。"
+  },
+  {
+    "key": "d7a444f78f68ba66",
+    "lang": "en",
+    "text": "Who is it?"
+  },
+  {
+    "key": "896113a47a253332",
+    "lang": "zh",
+    "text": "是谁呀？"
+  },
+  {
+    "key": "8658d2202b725327",
+    "lang": "en",
+    "text": "It is me."
+  },
+  {
+    "key": "7171dcdca1ff10e3",
+    "lang": "zh",
+    "text": "是我。"
+  },
+  {
+    "key": "431323105749003f",
+    "lang": "en",
+    "text": "Is it time for bed?"
+  },
+  {
+    "key": "21337586b29c28cc",
+    "lang": "zh",
+    "text": "该睡觉了吗？"
+  },
+  {
+    "key": "813d5f9532e17226",
+    "lang": "en",
+    "text": "Yes, good night."
+  },
+  {
+    "key": "953fcda623165fd5",
+    "lang": "zh",
+    "text": "是的，晚安。"
+  },
+  {
+    "key": "339fd1da5943399c",
+    "lang": "zh",
+    "text": "我们一起去上学吧！"
+  },
+  {
+    "key": "be7b3ee0c7384175",
+    "lang": "en",
+    "text": "book"
+  },
+  {
+    "key": "069376612784323b",
+    "lang": "zh",
+    "text": "书"
+  },
+  {
+    "key": "bdcebd9d39f284c5",
+    "lang": "en",
+    "text": "pencil"
+  },
+  {
+    "key": "41dc9416a117e06e",
+    "lang": "zh",
+    "text": "铅笔"
+  },
+  {
+    "key": "823bdc83ff445ec3",
+    "lang": "en",
+    "text": "pen"
+  },
+  {
+    "key": "40dc8616a0714e89",
+    "lang": "zh",
+    "text": "钢笔"
+  },
+  {
+    "key": "1e18b58457886016",
+    "lang": "en",
+    "text": "bag"
+  },
+  {
+    "key": "b0f3651625f13c5a",
+    "lang": "zh",
+    "text": "书包"
+  },
+  {
+    "key": "c7a1b3b61f51dcf4",
+    "lang": "en",
+    "text": "ruler"
+  },
+  {
+    "key": "7fbb9a15fbae35dd",
+    "lang": "zh",
+    "text": "尺子"
+  },
+  {
+    "key": "d57cf54885a49003",
+    "lang": "en",
+    "text": "scissors"
+  },
+  {
+    "key": "6d0cca15ec5b239d",
+    "lang": "zh",
+    "text": "剪刀"
+  },
+  {
+    "key": "54c11a6527ddf956",
+    "lang": "en",
+    "text": "crayon"
+  },
+  {
+    "key": "6adcd416c3b56f6a",
+    "lang": "zh",
+    "text": "蜡笔"
+  },
+  {
+    "key": "c728aae7513d3c92",
+    "lang": "en",
+    "text": "paper"
+  },
+  {
+    "key": "0663a4612732f065",
+    "lang": "zh",
+    "text": "纸"
+  },
+  {
+    "key": "d0bf02b7a4fb11ee",
+    "lang": "en",
+    "text": "teacher"
+  },
+  {
+    "key": "82be9816d7b78b56",
+    "lang": "zh",
+    "text": "老师"
+  },
+  {
+    "key": "58e8f3e974b54a5c",
+    "lang": "en",
+    "text": "school"
+  },
+  {
+    "key": "84ee411600ad952e",
+    "lang": "zh",
+    "text": "学校"
+  },
+  {
+    "key": "c77765f800c211e5",
+    "lang": "en",
+    "text": "Good morning."
+  },
+  {
+    "key": "20355227f990f767",
+    "lang": "zh",
+    "text": "早上好。"
+  },
+  {
+    "key": "1e27323af15263ba",
+    "lang": "en",
+    "text": "Sit down."
+  },
+  {
+    "key": "49f0e34b9e6ed071",
+    "lang": "zh",
+    "text": "请坐下。"
+  },
+  {
+    "key": "84375415e198e639",
+    "lang": "en",
+    "text": "Stand up."
+  },
+  {
+    "key": "dcfb46e1b80c05f1",
+    "lang": "zh",
+    "text": "起立。"
+  },
+  {
+    "key": "be38c0253421a406",
+    "lang": "en",
+    "text": "Raise your hand."
+  },
+  {
+    "key": "529124a15cd8311e",
+    "lang": "zh",
+    "text": "举手。"
+  },
+  {
+    "key": "9d5e2e153b576340",
+    "lang": "zh",
+    "text": "上学的时候，用什么装书？"
+  },
+  {
+    "key": "b2e307cafeaed591",
+    "lang": "zh",
+    "text": "画直线要用什么？"
+  },
+  {
+    "key": "4aa1cd931add16ce",
+    "lang": "zh",
+    "text": "想回答问题，要先做什么？"
+  },
+  {
+    "key": "ead58238dbb75942",
+    "lang": "zh",
+    "text": "早上见到老师，要说什么？"
+  },
+  {
+    "key": "90df8c5e59e1266d",
+    "lang": "en",
+    "text": "What is your name?"
+  },
+  {
+    "key": "83b0854ba414725b",
+    "lang": "zh",
+    "text": "你叫什么名字？"
+  },
+  {
+    "key": "54571e80e2ef0ead",
+    "lang": "en",
+    "text": "My name is Lily."
+  },
+  {
+    "key": "aee03558c4775e45",
+    "lang": "zh",
+    "text": "我叫莉莉。"
+  },
+  {
+    "key": "d9ae5c4686a376d5",
+    "lang": "en",
+    "text": "Do you have a pencil?"
+  },
+  {
+    "key": "d956c69ab505cfc3",
+    "lang": "zh",
+    "text": "你有铅笔吗？"
+  },
+  {
+    "key": "caecc3f7ffc37682",
+    "lang": "en",
+    "text": "Yes, here you are."
+  },
+  {
+    "key": "3534a3363bc771eb",
+    "lang": "zh",
+    "text": "有，给你。"
+  },
+  {
+    "key": "26cc67771ea942d2",
+    "lang": "en",
+    "text": "May I come in?"
+  },
+  {
+    "key": "095e92071cfa04bc",
+    "lang": "zh",
+    "text": "我可以进来吗？"
+  },
+  {
+    "key": "2fc1d4c6dbc2f329",
+    "lang": "en",
+    "text": "Come in, please."
+  },
+  {
+    "key": "695c66eb586d64e1",
+    "lang": "zh",
+    "text": "请进。"
+  },
+  {
+    "key": "c8be117cd59b844e",
+    "lang": "zh",
+    "text": "我们来看看天气吧！"
+  },
+  {
+    "key": "9bfb35840dc883de",
+    "lang": "en",
+    "text": "sun"
+  },
+  {
+    "key": "d8e5a75c94eddbbe",
+    "lang": "en",
+    "text": "rain"
+  },
+  {
+    "key": "06bbf46127c90055",
+    "lang": "zh",
+    "text": "雨"
+  },
+  {
+    "key": "2cc0758661678e6e",
+    "lang": "en",
+    "text": "wind"
+  },
+  {
+    "key": "06ca0e6127e0f683",
+    "lang": "zh",
+    "text": "风"
+  },
+  {
+    "key": "32cb5b63a0f49f3b",
+    "lang": "en",
+    "text": "snow"
+  },
+  {
+    "key": "06bbf26127c8fcef",
+    "lang": "zh",
+    "text": "雪"
+  },
+  {
+    "key": "e2991c3ee680e3c1",
+    "lang": "en",
+    "text": "moon"
+  },
+  {
+    "key": "24b13c15ae608d21",
+    "lang": "zh",
+    "text": "月亮"
+  },
+  {
+    "key": "dc17ac636fd28530",
+    "lang": "en",
+    "text": "star"
+  },
+  {
+    "key": "27f8cb15b15264cd",
+    "lang": "zh",
+    "text": "星星"
+  },
+  {
+    "key": "80dc73ac4e41e242",
+    "lang": "en",
+    "text": "rainbow"
+  },
+  {
+    "key": "77766915f5603ea1",
+    "lang": "zh",
+    "text": "彩虹"
+  },
+  {
+    "key": "a103a317e20a4c54",
+    "lang": "en",
+    "text": "umbrella"
+  },
+  {
+    "key": "53be9a8476658603",
+    "lang": "en",
+    "text": "hot"
+  },
+  {
+    "key": "0661ef61273009d6",
+    "lang": "zh",
+    "text": "热"
+  },
+  {
+    "key": "7f7b23eb743446da",
+    "lang": "en",
+    "text": "cold"
+  },
+  {
+    "key": "0680a56127643918",
+    "lang": "zh",
+    "text": "冷"
+  },
+  {
+    "key": "01e598aac0e1bf12",
+    "lang": "en",
+    "text": "It is sunny."
+  },
+  {
+    "key": "aa3310247fdf38c6",
+    "lang": "zh",
+    "text": "今天是晴天。"
+  },
+  {
+    "key": "e40990f2404b9d3d",
+    "lang": "en",
+    "text": "It is raining."
+  },
+  {
+    "key": "bc8a2440c75f5704",
+    "lang": "zh",
+    "text": "下雨了。"
+  },
+  {
+    "key": "818fa33f79511368",
+    "lang": "en",
+    "text": "It is windy."
+  },
+  {
+    "key": "6e8ea62a7a9ea933",
+    "lang": "zh",
+    "text": "刮风了。"
+  },
+  {
+    "key": "e1a248a73afe729d",
+    "lang": "zh",
+    "text": "下雨天出门，要带什么？"
+  },
+  {
+    "key": "b9f2250a224f59f6",
+    "lang": "zh",
+    "text": "晚上，天上弯弯的是什么？"
+  },
+  {
+    "key": "82268dd1c7c58554",
+    "lang": "zh",
+    "text": "下雨以后，天上的七色桥是什么？"
+  },
+  {
+    "key": "ae9dfa831fa94de1",
+    "lang": "zh",
+    "text": "冬天，从天上飘下来白白的是什么？"
+  },
+  {
+    "key": "bb4c19ffde5b10ee",
+    "lang": "en",
+    "text": "How is the weather?"
+  },
+  {
+    "key": "3ca94c817874c682",
+    "lang": "zh",
+    "text": "天气怎么样？"
+  },
+  {
+    "key": "3842cc547d660dc4",
+    "lang": "en",
+    "text": "Is it raining?"
+  },
+  {
+    "key": "3863b5132ec158cc",
+    "lang": "zh",
+    "text": "下雨了吗？"
+  },
+  {
+    "key": "6dc7f6aff9c02e7d",
+    "lang": "en",
+    "text": "Yes, take an umbrella."
+  },
+  {
+    "key": "726795b7bd79b7f8",
+    "lang": "zh",
+    "text": "是的，带上雨伞。"
+  },
+  {
+    "key": "a9c0e26b5f3dc0f1",
+    "lang": "en",
+    "text": "Is it cold today?"
+  },
+  {
+    "key": "68c0c1d3553fe465",
+    "lang": "zh",
+    "text": "今天冷吗？"
+  },
+  {
+    "key": "dc37055b12050e41",
+    "lang": "en",
+    "text": "No, it is hot."
+  },
+  {
+    "key": "213c3ca7e9dd7b9e",
+    "lang": "zh",
+    "text": "不，今天很热。"
+  },
+  {
+    "key": "fcff133eb8b07cc1",
+    "lang": "zh",
+    "text": "我们出发去旅行吧！"
+  },
+  {
+    "key": "286ed9845ddcf3be",
+    "lang": "en",
+    "text": "car"
+  },
+  {
+    "key": "ee69615cf8f92c23",
+    "lang": "zh",
+    "text": "小汽车"
+  },
+  {
+    "key": "1dd4b184574e8c7e",
+    "lang": "en",
+    "text": "bus"
+  },
+  {
+    "key": "2f8afc43bb9cdb63",
+    "lang": "zh",
+    "text": "公交车"
+  },
+  {
+    "key": "f4272ae0e619def5",
+    "lang": "en",
+    "text": "bike"
+  },
+  {
+    "key": "c3b5dfce0ec4742d",
+    "lang": "zh",
+    "text": "自行车"
+  },
+  {
+    "key": "2b08374a6f1775a2",
+    "lang": "en",
+    "text": "train"
+  },
+  {
+    "key": "07508215961de66e",
+    "lang": "zh",
+    "text": "火车"
+  },
+  {
+    "key": "e45e8540e40b2792",
+    "lang": "en",
+    "text": "plane"
+  },
+  {
+    "key": "69f7a816c2e0266b",
+    "lang": "zh",
+    "text": "飞机"
+  },
+  {
+    "key": "be9033e0c74a8ace",
+    "lang": "en",
+    "text": "boat"
+  },
+  {
+    "key": "06cf236127e99932",
+    "lang": "zh",
+    "text": "船"
+  },
+  {
+    "key": "4306b66e7b2d96bc",
+    "lang": "en",
+    "text": "taxi"
+  },
+  {
+    "key": "d3521c476f6a99f2",
+    "lang": "zh",
+    "text": "出租车"
+  },
+  {
+    "key": "6f7a54c0dc8bc0b9",
+    "lang": "en",
+    "text": "subway"
+  },
+  {
+    "key": "5b472515dd623674",
+    "lang": "zh",
+    "text": "地铁"
+  },
+  {
+    "key": "eaf7235c9f5fe5ce",
+    "lang": "en",
+    "text": "road"
+  },
+  {
+    "key": "60eddb16bae4d1d2",
+    "lang": "zh",
+    "text": "马路"
+  },
+  {
+    "key": "082271b51cda7635",
+    "lang": "en",
+    "text": "traffic light"
+  },
+  {
+    "key": "a76fbcb8b5da38a5",
+    "lang": "zh",
+    "text": "红绿灯"
+  },
+  {
+    "key": "e7972a2b1186a107",
+    "lang": "en",
+    "text": "Red light, stop."
+  },
+  {
+    "key": "99c352c212c0512a",
+    "lang": "zh",
+    "text": "红灯停。"
+  },
+  {
+    "key": "f3aeff255184dc09",
+    "lang": "en",
+    "text": "Green light, go."
+  },
+  {
+    "key": "5fd8bb731f6a50d3",
+    "lang": "zh",
+    "text": "绿灯行。"
+  },
+  {
+    "key": "16ce6edb7243b8cd",
+    "lang": "en",
+    "text": "Buckle up."
+  },
+  {
+    "key": "a09cffa7cb3a044a",
+    "lang": "zh",
+    "text": "系好安全带。"
+  },
+  {
+    "key": "45f759a82929be47",
+    "lang": "zh",
+    "text": "过马路的时候，要看什么？"
+  },
+  {
+    "key": "2eceea4ed6e1e10e",
+    "lang": "zh",
+    "text": "在天上飞的是什么？"
+  },
+  {
+    "key": "5d9eae4dd3ed5815",
+    "lang": "zh",
+    "text": "坐上小汽车，要先做什么？"
+  },
+  {
+    "key": "097d4795803cf701",
+    "lang": "zh",
+    "text": "看到红灯，要怎么做？"
+  },
+  {
+    "key": "76978fe6e6df5ed6",
+    "lang": "en",
+    "text": "How do you go to school?"
+  },
+  {
+    "key": "f2d7d4330f14ceca",
+    "lang": "zh",
+    "text": "你怎么去学校？"
+  },
+  {
+    "key": "495a94e19ecab1bb",
+    "lang": "en",
+    "text": "By bus."
+  },
+  {
+    "key": "2b12b62caa9b6d01",
+    "lang": "zh",
+    "text": "坐公交车。"
+  },
+  {
+    "key": "49324c4ea933cdc9",
+    "lang": "en",
+    "text": "Where are you going?"
+  },
+  {
+    "key": "670f8af505df017c",
+    "lang": "zh",
+    "text": "你要去哪里？"
+  },
+  {
+    "key": "ad716154895e3366",
+    "lang": "en",
+    "text": "I am going home."
+  },
+  {
+    "key": "5005a9c8f3b4d7a9",
+    "lang": "zh",
+    "text": "我要回家。"
+  },
+  {
+    "key": "72b3525b29038011",
+    "lang": "en",
+    "text": "Can we go now?"
+  },
+  {
+    "key": "d915dbed6b9fc647",
+    "lang": "zh",
+    "text": "现在可以走了吗？"
+  },
+  {
+    "key": "317a0d15363ac42f",
+    "lang": "en",
+    "text": "No, wait. Red light."
+  },
+  {
+    "key": "3b53b1040d322c44",
+    "lang": "zh",
+    "text": "不行，等一下，是红灯。"
+  },
+  {
+    "key": "c7904b7061c6579f",
+    "lang": "zh",
+    "text": "我们来看看一天要做什么吧！"
+  },
+  {
+    "key": "3735318465825f5a",
+    "lang": "en",
+    "text": "eat"
+  },
+  {
+    "key": "067d5961275e9ef4",
+    "lang": "zh",
+    "text": "吃"
+  },
+  {
+    "key": "b1b1c3d1c7d44f5a",
+    "lang": "en",
+    "text": "drink"
+  },
+  {
+    "key": "067cbf61275d9946",
+    "lang": "zh",
+    "text": "喝"
+  },
+  {
+    "key": "2d5dfb3d50bf4203",
+    "lang": "en",
+    "text": "sleep"
+  },
+  {
+    "key": "ef96191581e56569",
+    "lang": "zh",
+    "text": "睡觉"
+  },
+  {
+    "key": "e87a07863b0578df",
+    "lang": "en",
+    "text": "wash"
+  },
+  {
+    "key": "06744561274f31f8",
+    "lang": "zh",
+    "text": "洗"
+  },
+  {
+    "key": "cceb954ae3afea92",
+    "lang": "en",
+    "text": "play"
+  },
+  {
+    "key": "065eb361272a8ae2",
+    "lang": "zh",
+    "text": "玩"
+  },
+  {
+    "key": "b54b095c807dfa24",
+    "lang": "en",
+    "text": "read"
+  },
+  {
+    "key": "95b06216e7f5b11e",
+    "lang": "zh",
+    "text": "读书"
+  },
+  {
+    "key": "94840e8409e52d85",
+    "lang": "en",
+    "text": "run"
+  },
+  {
+    "key": "06d50b6127f3a26a",
+    "lang": "zh",
+    "text": "跑"
+  },
+  {
+    "key": "e81100863aac83f1",
+    "lang": "en",
+    "text": "walk"
+  },
+  {
+    "key": "8d0dfb16e061dfd6",
+    "lang": "zh",
+    "text": "走路"
+  },
+  {
+    "key": "f8d44c6380e162e7",
+    "lang": "en",
+    "text": "sing"
+  },
+  {
+    "key": "61f43c15e2f6e5b2",
+    "lang": "zh",
+    "text": "唱歌"
+  },
+  {
+    "key": "975c55f25bc41f92",
+    "lang": "en",
+    "text": "draw"
+  },
+  {
+    "key": "f4e6af15862adeb5",
+    "lang": "zh",
+    "text": "画画"
+  },
+  {
+    "key": "d53ba88736b862a5",
+    "lang": "en",
+    "text": "Get up."
+  },
+  {
+    "key": "5e96b9049d6bea96",
+    "lang": "zh",
+    "text": "起床啦。"
+  },
+  {
+    "key": "394097476df9e742",
+    "lang": "en",
+    "text": "Time to eat."
+  },
+  {
+    "key": "45c723eb58df01bf",
+    "lang": "zh",
+    "text": "吃饭啦。"
+  },
+  {
+    "key": "21ebdfebf94944be",
+    "lang": "en",
+    "text": "Let's play!"
+  },
+  {
+    "key": "4771c95edfe20fa5",
+    "lang": "zh",
+    "text": "一起玩吧！"
+  },
+  {
+    "key": "49edff0187fdbd7d",
+    "lang": "zh",
+    "text": "困了，要做什么？"
+  },
+  {
+    "key": "bc23f504c9aecaf9",
+    "lang": "zh",
+    "text": "手脏了，要做什么？"
+  },
+  {
+    "key": "52b5f4fe1cbbb49a",
+    "lang": "zh",
+    "text": "口渴了，要做什么？"
+  },
+  {
+    "key": "f02d9931c99fd8db",
+    "lang": "zh",
+    "text": "早上闹钟响了，要做什么？"
+  },
+  {
+    "key": "ae173a0f5cb4b9a5",
+    "lang": "en",
+    "text": "What are you doing?"
+  },
+  {
+    "key": "5ae1a612b1718440",
+    "lang": "zh",
+    "text": "你在做什么？"
+  },
+  {
+    "key": "0ed8015559a01d7f",
+    "lang": "en",
+    "text": "I am reading."
+  },
+  {
+    "key": "7577ebf2e8cabf63",
+    "lang": "zh",
+    "text": "我在读书。"
+  },
+  {
+    "key": "ebf8e344b0d57d36",
+    "lang": "en",
+    "text": "Is it time to eat?"
+  },
+  {
+    "key": "52807281de6fda26",
+    "lang": "zh",
+    "text": "该吃饭了吗？"
+  },
+  {
+    "key": "1ecee1580dd2d82e",
+    "lang": "en",
+    "text": "Yes, let's eat."
+  },
+  {
+    "key": "f4200512972171cc",
+    "lang": "zh",
+    "text": "是的，我们吃饭吧。"
+  },
+  {
+    "key": "2ade352ecf3b9ece",
+    "lang": "en",
+    "text": "Do you want to play?"
+  },
+  {
+    "key": "b7f9735f08ccbe9f",
+    "lang": "zh",
+    "text": "你想玩吗？"
+  },
+  {
+    "key": "18b7f744adaabf1b",
+    "lang": "en",
+    "text": "Yes, let's play!"
+  },
+  {
+    "key": "1c005987754595c6",
+    "lang": "zh",
+    "text": "好呀，一起玩吧！"
+  },
+  {
+    "key": "36c7594aa3595fff",
+    "lang": "zh",
+    "text": "我们来做有礼貌的小朋友吧！"
+  },
+  {
+    "key": "f7cc2c2eac9ec128",
+    "lang": "en",
+    "text": "hello"
+  },
+  {
+    "key": "adb9691623478b30",
+    "lang": "zh",
+    "text": "你好"
+  },
+  {
+    "key": "bc353f3a30a81c53",
+    "lang": "en",
+    "text": "goodbye"
+  },
+  {
+    "key": "70ea1915eefc81f5",
+    "lang": "zh",
+    "text": "再见"
+  },
+  {
+    "key": "5dc7b124da63c7ee",
+    "lang": "en",
+    "text": "please"
+  },
+  {
+    "key": "06d6e56127f6c7d8",
+    "lang": "zh",
+    "text": "请"
+  },
+  {
+    "key": "8b1c82b1c00a979b",
+    "lang": "en",
+    "text": "thank you"
+  },
+  {
+    "key": "8fd09816e2bfc59f",
+    "lang": "zh",
+    "text": "谢谢"
+  },
+  {
+    "key": "1d09ef43900ddc4d",
+    "lang": "en",
+    "text": "sorry"
+  },
+  {
+    "key": "4e8a666397ded40e",
+    "lang": "zh",
+    "text": "对不起"
+  },
+  {
+    "key": "d1dd40842cd7e57b",
+    "lang": "en",
+    "text": "yes"
+  },
+  {
+    "key": "27e6d015b16209dc",
+    "lang": "zh",
+    "text": "是的"
+  },
+  {
+    "key": "1af41dbdcdba016f",
+    "lang": "en",
+    "text": "no"
+  },
+  {
+    "key": "06934f612783eff6",
+    "lang": "zh",
+    "text": "不"
+  },
+  {
+    "key": "1b63e1bdce18a332",
+    "lang": "en",
+    "text": "OK"
+  },
+  {
+    "key": "8ae6b416054ed746",
+    "lang": "zh",
+    "text": "好的"
+  },
+  {
+    "key": "e56af4154b231d23",
+    "lang": "en",
+    "text": "help"
+  },
+  {
+    "key": "79c00915f7276a8e",
+    "lang": "zh",
+    "text": "帮忙"
+  },
+  {
+    "key": "79e1ea1996477c5b",
+    "lang": "en",
+    "text": "share"
+  },
+  {
+    "key": "6c113715eb008150",
+    "lang": "zh",
+    "text": "分享"
+  },
+  {
+    "key": "c21bcfec5300e475",
+    "lang": "en",
+    "text": "Excuse me."
+  },
+  {
+    "key": "41ecb886bc8ee85d",
+    "lang": "zh",
+    "text": "打扰一下。"
+  },
+  {
+    "key": "f24436846fd30fb5",
+    "lang": "en",
+    "text": "You are welcome."
+  },
+  {
+    "key": "519d87c1f90c9c4e",
+    "lang": "zh",
+    "text": "不客气。"
+  },
+  {
+    "key": "c44fb549c4d2e408",
+    "lang": "en",
+    "text": "How are you?"
+  },
+  {
+    "key": "4e0c5b6420c208ee",
+    "lang": "zh",
+    "text": "你好吗？"
+  },
+  {
+    "key": "aaf73b3e88d244c7",
+    "lang": "zh",
+    "text": "别人帮助了你，要说什么？"
+  },
+  {
+    "key": "0fa5bedcb90eec81",
+    "lang": "zh",
+    "text": "不小心撞到别人，要说什么？"
+  },
+  {
+    "key": "c7690550e661b334",
+    "lang": "zh",
+    "text": "和朋友分开的时候，要说什么？"
+  },
+  {
+    "key": "f1000c4445731f91",
+    "lang": "zh",
+    "text": "别人对你说谢谢，你要说什么？"
+  },
+  {
+    "key": "3bbc0f14a0d4a76f",
+    "lang": "en",
+    "text": "Thank you."
+  },
+  {
+    "key": "1f680be34c2e59c7",
+    "lang": "zh",
+    "text": "谢谢。"
+  },
+  {
+    "key": "e395e5fe35cd997c",
+    "lang": "en",
+    "text": "I am sorry."
+  },
+  {
+    "key": "5410073b0fbd8064",
+    "lang": "zh",
+    "text": "对不起。"
+  },
+  {
+    "key": "df7125be441f80db",
+    "lang": "en",
+    "text": "That is OK."
+  },
+  {
+    "key": "bb6ee4d32138b696",
+    "lang": "zh",
+    "text": "没关系。"
+  },
+  {
+    "key": "9b54330c834f8004",
+    "lang": "en",
+    "text": "Nice to meet you."
+  },
+  {
+    "key": "363dde1f46211a91",
+    "lang": "zh",
+    "text": "很高兴认识你。"
+  },
+  {
+    "key": "5023a062c2255c7e",
+    "lang": "en",
+    "text": "Nice to meet you, too."
+  },
+  {
+    "key": "85c1e41136e40a41",
+    "lang": "zh",
+    "text": "我也很高兴认识你。"
+  },
+  {
+    "key": "f25822ba66cbb306",
+    "lang": "zh",
+    "text": "我们来学说我、你、他、她吧！"
+  },
+  {
+    "key": "066f4b612746bd2a",
+    "lang": "zh",
+    "text": "我"
+  },
+  {
+    "key": "d1bb42842cbb027b",
+    "lang": "en",
+    "text": "you"
+  },
+  {
+    "key": "06927c612782896d",
+    "lang": "zh",
+    "text": "你"
+  },
+  {
+    "key": "1ae003bdcda92c37",
+    "lang": "en",
+    "text": "he"
+  },
+  {
+    "key": "06940661278526eb",
+    "lang": "zh",
+    "text": "他"
+  },
+  {
+    "key": "9c0c30840dd6ee92",
+    "lang": "en",
+    "text": "she"
+  },
+  {
+    "key": "06886361277160f2",
+    "lang": "zh",
+    "text": "她"
+  },
+  {
+    "key": "1ae318bdcdab85bd",
+    "lang": "en",
+    "text": "it"
+  },
+  {
+    "key": "0686d961276ec374",
+    "lang": "zh",
+    "text": "它"
+  },
+  {
+    "key": "1aa5f3bdcd7798c0",
+    "lang": "en",
+    "text": "we"
+  },
+  {
+    "key": "3610dc15bd903972",
+    "lang": "zh",
+    "text": "我们"
+  },
+  {
+    "key": "f36f316e4da22c76",
+    "lang": "en",
+    "text": "they"
+  },
+  {
+    "key": "b2eede1627afc3e5",
+    "lang": "zh",
+    "text": "他们"
+  },
+  {
+    "key": "f3613f6e4d9606e4",
+    "lang": "en",
+    "text": "this"
+  },
+  {
+    "key": "88efb616dd74c568",
+    "lang": "zh",
+    "text": "这个"
+  },
+  {
+    "key": "f37d2e6e4dae64b9",
+    "lang": "en",
+    "text": "that"
+  },
+  {
+    "key": "4dae3e16aaafe95a",
+    "lang": "zh",
+    "text": "那个"
+  },
+  {
+    "key": "bfc1fa84225de2a8",
+    "lang": "en",
+    "text": "who"
+  },
+  {
+    "key": "06d55b6127f42a5a",
+    "lang": "zh",
+    "text": "谁"
+  },
+  {
+    "key": "a360cdc54cd99d6c",
+    "lang": "en",
+    "text": "I am a boy."
+  },
+  {
+    "key": "9701363ed333e473",
+    "lang": "zh",
+    "text": "我是男孩。"
+  },
+  {
+    "key": "e2d18132ac372c00",
+    "lang": "en",
+    "text": "I am a girl."
+  },
+  {
+    "key": "0ff942a005816caf",
+    "lang": "zh",
+    "text": "我是女孩。"
+  },
+  {
+    "key": "9530121a07d7db87",
+    "lang": "en",
+    "text": "We are friends."
+  },
+  {
+    "key": "c10e2237f54aff6d",
+    "lang": "zh",
+    "text": "我们是朋友。"
+  },
+  {
+    "key": "f9bf4fe57dec4339",
+    "lang": "zh",
+    "text": "说自己的时候，用哪个词？"
+  },
+  {
+    "key": "8953bfdac95c7bd5",
+    "lang": "zh",
+    "text": "说一个女孩子，用哪个词？"
+  },
+  {
+    "key": "32f6378b3a33cca9",
+    "lang": "zh",
+    "text": "说一个男孩子，用哪个词？"
+  },
+  {
+    "key": "40de81e524e71b7a",
+    "lang": "zh",
+    "text": "想问是谁，用哪个词？"
+  },
+  {
+    "key": "5b4b92be3ac3a781",
+    "lang": "en",
+    "text": "Are you a boy?"
+  },
+  {
+    "key": "15b98412c245a11c",
+    "lang": "zh",
+    "text": "你是男孩吗？"
+  },
+  {
+    "key": "4e78627d875f330f",
+    "lang": "en",
+    "text": "No, I am a girl."
+  },
+  {
+    "key": "413599453cce1010",
+    "lang": "zh",
+    "text": "不，我是女孩。"
+  },
+  {
+    "key": "02868af2726a8e91",
+    "lang": "en",
+    "text": "Who are they?"
+  },
+  {
+    "key": "c52f5b4122765096",
+    "lang": "zh",
+    "text": "他们是谁？"
+  },
+  {
+    "key": "d2d793d743f8159b",
+    "lang": "en",
+    "text": "They are my friends."
+  },
+  {
+    "key": "53741e44f6ecc9f9",
+    "lang": "zh",
+    "text": "他们是我的朋友。"
+  },
+  {
+    "key": "0c766220c5ec3eed",
+    "lang": "en",
+    "text": "Is this your book?"
+  },
+  {
+    "key": "84b37a01d8902355",
+    "lang": "zh",
+    "text": "这是你的书吗？"
+  },
+  {
+    "key": "678d9a7a3a1cadd9",
+    "lang": "en",
+    "text": "Yes, it is mine."
+  },
+  {
+    "key": "1ab89574bed28916",
+    "lang": "zh",
+    "text": "是的，是我的。"
+  },
+  {
+    "key": "928347534e825627",
+    "lang": "zh",
+    "text": "我们来学动一动吧！"
+  },
+  {
+    "key": "e9f42e226f71537c",
+    "lang": "en",
+    "text": "jump"
+  },
+  {
+    "key": "06d4e96127f368a4",
+    "lang": "zh",
+    "text": "跳"
+  },
+  {
+    "key": "e65ff063761b11dc",
+    "lang": "en",
+    "text": "swim"
+  },
+  {
+    "key": "42d0e715c81e8362",
+    "lang": "zh",
+    "text": "游泳"
+  },
+  {
+    "key": "41be4f846c024269",
+    "lang": "en",
+    "text": "fly"
+  },
+  {
+    "key": "06c9fe6127e0db53",
+    "lang": "zh",
+    "text": "飞"
+  },
+  {
+    "key": "d33298102d2250cd",
+    "lang": "en",
+    "text": "climb"
+  },
+  {
+    "key": "065f3061272b5f49",
+    "lang": "zh",
+    "text": "爬"
+  },
+  {
+    "key": "5da1414effaeaae7",
+    "lang": "en",
+    "text": "dance"
+  },
+  {
+    "key": "8fb34a16e377da0e",
+    "lang": "zh",
+    "text": "跳舞"
+  },
+  {
+    "key": "ab72012d1cd87f5e",
+    "lang": "en",
+    "text": "kick"
+  },
+  {
+    "key": "06d33a6127f08c47",
+    "lang": "zh",
+    "text": "踢"
+  },
+  {
+    "key": "fd026c6e50be4608",
+    "lang": "en",
+    "text": "throw"
+  },
+  {
+    "key": "066f8861274724d1",
+    "lang": "zh",
+    "text": "扔"
+  },
+  {
+    "key": "6dcbb527e635d357",
+    "lang": "en",
+    "text": "catch"
+  },
+  {
+    "key": "33b07b15bb31c853",
+    "lang": "zh",
+    "text": "接住"
+  },
+  {
+    "key": "9c093b840dd4cb6c",
+    "lang": "en",
+    "text": "sit"
+  },
+  {
+    "key": "067a8c612759dc9d",
+    "lang": "zh",
+    "text": "坐"
+  },
+  {
+    "key": "ceb120f702ac1a00",
+    "lang": "en",
+    "text": "stand"
+  },
+  {
+    "key": "06680361273a5dd2",
+    "lang": "zh",
+    "text": "站"
+  },
+  {
+    "key": "cf6a7afcaa425f3b",
+    "lang": "en",
+    "text": "Jump high!"
+  },
+  {
+    "key": "f5ce9f79e78f43ba",
+    "lang": "zh",
+    "text": "跳得高高的！"
+  },
+  {
+    "key": "d3f0cb735571fea1",
+    "lang": "en",
+    "text": "Let's swim."
+  },
+  {
+    "key": "706f3e2bc80fb24b",
+    "lang": "zh",
+    "text": "我们去游泳吧。"
+  },
+  {
+    "key": "f8d928567104f2d8",
+    "lang": "en",
+    "text": "Catch the ball!"
+  },
+  {
+    "key": "bf9452db8bee6583",
+    "lang": "zh",
+    "text": "接住球！"
+  },
+  {
+    "key": "d7efb2f9ad4c9596",
+    "lang": "zh",
+    "text": "小鸟会做什么？"
+  },
+  {
+    "key": "ee215e13ccacfbec",
+    "lang": "zh",
+    "text": "鱼在水里会做什么？"
+  },
+  {
+    "key": "5166cd04cdf73f8d",
+    "lang": "zh",
+    "text": "袋鼠最会做什么？"
+  },
+  {
+    "key": "e656c8514dba3fcc",
+    "lang": "zh",
+    "text": "小猴子怎么上树？"
+  },
+  {
+    "key": "4e97aa06186a9704",
+    "lang": "en",
+    "text": "Can you swim?"
+  },
+  {
+    "key": "088ddec5ef83edfa",
+    "lang": "zh",
+    "text": "你会游泳吗？"
+  },
+  {
+    "key": "7f7c049350605fcb",
+    "lang": "zh",
+    "text": "是的，我会。"
+  },
+  {
+    "key": "b5f3b7cf01c85bf5",
+    "lang": "en",
+    "text": "Can you fly?"
+  },
+  {
+    "key": "36381d84cf4e96b7",
+    "lang": "zh",
+    "text": "你会飞吗？"
+  },
+  {
+    "key": "6324eda673ad005f",
+    "lang": "en",
+    "text": "No, I can't."
+  },
+  {
+    "key": "441c23515b846164",
+    "lang": "zh",
+    "text": "不，我不会。"
+  },
+  {
+    "key": "4d3055faee5dad51",
+    "lang": "en",
+    "text": "What can you do?"
+  },
+  {
+    "key": "0addd2ce1ce2bec6",
+    "lang": "zh",
+    "text": "你会做什么？"
+  },
+  {
+    "key": "c93230a6e38899c0",
+    "lang": "en",
+    "text": "I can dance."
+  },
+  {
+    "key": "d5910804012f32a5",
+    "lang": "zh",
+    "text": "我会跳舞。"
+  },
+  {
+    "key": "483b50282f7d5098",
+    "lang": "zh",
+    "text": "我们来学说完整的句子吧！"
+  },
+  {
+    "key": "6a7ab6a4b9c5a847",
+    "lang": "en",
+    "text": "I like apples."
+  },
+  {
+    "key": "8e786817ac45a0a5",
+    "lang": "zh",
+    "text": "我喜欢苹果。"
+  },
+  {
+    "key": "dbf52442ff89611a",
+    "lang": "en",
+    "text": "I like bananas."
+  },
+  {
+    "key": "515ee5e2e583787c",
+    "lang": "zh",
+    "text": "我喜欢香蕉。"
+  },
+  {
+    "key": "3f0f2f5aa0ac5101",
+    "lang": "en",
+    "text": "I like milk."
+  },
+  {
+    "key": "92dd3b9f6b4e5275",
+    "lang": "zh",
+    "text": "我喜欢牛奶。"
+  },
+  {
+    "key": "c8e304edca60cb24",
+    "lang": "en",
+    "text": "I like cake."
+  },
+  {
+    "key": "00555805a758388a",
+    "lang": "zh",
+    "text": "我喜欢蛋糕。"
+  },
+  {
+    "key": "02e5c434114595d0",
+    "lang": "en",
+    "text": "I like noodles."
+  },
+  {
+    "key": "39a4f8af2cc00cc5",
+    "lang": "zh",
+    "text": "我喜欢面条。"
+  },
+  {
+    "key": "70848b371ac3b7c4",
+    "lang": "en",
+    "text": "I like grapes."
+  },
+  {
+    "key": "aa23eff935d1e875",
+    "lang": "zh",
+    "text": "我喜欢葡萄。"
+  },
+  {
+    "key": "0b7bfdf3fb9feb1f",
+    "lang": "en",
+    "text": "I like ice cream."
+  },
+  {
+    "key": "91e0ef501037db48",
+    "lang": "zh",
+    "text": "我喜欢冰淇淋。"
+  },
+  {
+    "key": "e1256d56a83369c4",
+    "lang": "en",
+    "text": "I like carrots."
+  },
+  {
+    "key": "6f2480ec68e6d840",
+    "lang": "zh",
+    "text": "我喜欢胡萝卜。"
+  },
+  {
+    "key": "c68db673aa6fe39e",
+    "lang": "en",
+    "text": "I can run."
+  },
+  {
+    "key": "108bdfa980151403",
+    "lang": "zh",
+    "text": "我会跑。"
+  },
+  {
+    "key": "2483dc4d38532183",
+    "lang": "en",
+    "text": "I can jump."
+  },
+  {
+    "key": "10ff6fa980774641",
+    "lang": "zh",
+    "text": "我会跳。"
+  },
+  {
+    "key": "7f83f7a431cb03bf",
+    "lang": "en",
+    "text": "I can swim."
+  },
+  {
+    "key": "c075f14dec2c8ea9",
+    "lang": "zh",
+    "text": "我会游泳。"
+  },
+  {
+    "key": "4cad0d3a003623a2",
+    "lang": "en",
+    "text": "I can sing."
+  },
+  {
+    "key": "dc9e49dae235801d",
+    "lang": "zh",
+    "text": "我会唱歌。"
+  },
+  {
+    "key": "2838d3d7ef24292d",
+    "lang": "en",
+    "text": "I can draw."
+  },
+  {
+    "key": "050fc2789d1f3ad4",
+    "lang": "zh",
+    "text": "我会画画。"
+  },
+  {
+    "key": "d81467077f243cdb",
+    "lang": "en",
+    "text": "I can read."
+  },
+  {
+    "key": "fa77b0102320e4b5",
+    "lang": "zh",
+    "text": "我会读书。"
+  },
+  {
+    "key": "68b8a4400328c61e",
+    "lang": "en",
+    "text": "I can climb."
+  },
+  {
+    "key": "310fe5ac286ba282",
+    "lang": "zh",
+    "text": "我会爬。"
+  },
+  {
+    "key": "1b24d54f63b92590",
+    "lang": "zh",
+    "text": "这是我的妈妈。"
+  },
+  {
+    "key": "fb554f533f22aec3",
+    "lang": "en",
+    "text": "This is my dad."
+  },
+  {
+    "key": "efec25b9d769ddd0",
+    "lang": "zh",
+    "text": "这是我的爸爸。"
+  },
+  {
+    "key": "ba9be91d8a67271e",
+    "lang": "en",
+    "text": "This is my bag."
+  },
+  {
+    "key": "4197d0e1a38cebbb",
+    "lang": "zh",
+    "text": "这是我的书包。"
+  },
+  {
+    "key": "347fe72058df1cb3",
+    "lang": "en",
+    "text": "This is my book."
+  },
+  {
+    "key": "10a2c0b6f539395a",
+    "lang": "zh",
+    "text": "这是我的书。"
+  },
+  {
+    "key": "c8852d2984eb8760",
+    "lang": "en",
+    "text": "This is my cat."
+  },
+  {
+    "key": "a8a83ab77646ad1b",
+    "lang": "zh",
+    "text": "这是我的猫。"
+  },
+  {
+    "key": "dee38f1d9f69cc25",
+    "lang": "en",
+    "text": "This is my bed."
+  },
+  {
+    "key": "44b098b7213c9c5e",
+    "lang": "zh",
+    "text": "这是我的床。"
+  },
+  {
+    "key": "4f3206edf8e775a7",
+    "lang": "en",
+    "text": "This is my hat."
+  },
+  {
+    "key": "ecebfc2e50d0384f",
+    "lang": "zh",
+    "text": "这是我的帽子。"
+  },
+  {
+    "key": "ddb6fad2897a6bb8",
+    "lang": "en",
+    "text": "This is my friend."
+  },
+  {
+    "key": "91ad2c5d3363a876",
+    "lang": "zh",
+    "text": "这是我的朋友。"
+  },
+  {
+    "key": "b7056276d9c914c5",
+    "lang": "en",
+    "text": "I have a ball."
+  },
+  {
+    "key": "fda650cc4b9f0626",
+    "lang": "zh",
+    "text": "我有一个球。"
+  },
+  {
+    "key": "86b784cdea0999ab",
+    "lang": "en",
+    "text": "I have a kite."
+  },
+  {
+    "key": "d24cf25ead568374",
+    "lang": "zh",
+    "text": "我有一个风筝。"
+  },
+  {
+    "key": "c23b8172e179543d",
+    "lang": "en",
+    "text": "I have a pencil."
+  },
+  {
+    "key": "9664825417c7452d",
+    "lang": "zh",
+    "text": "我有一支铅笔。"
+  },
+  {
+    "key": "5e036d0bc6714340",
+    "lang": "en",
+    "text": "I have a dog."
+  },
+  {
+    "key": "9b9b084575db7a5a",
+    "lang": "zh",
+    "text": "我有一只狗。"
+  },
+  {
+    "key": "39478e18a746a476",
+    "lang": "en",
+    "text": "I have a robot."
+  },
+  {
+    "key": "cbff43d8e9a76531",
+    "lang": "zh",
+    "text": "我有一个机器人。"
+  },
+  {
+    "key": "7134e64a9e4330df",
+    "lang": "en",
+    "text": "I have a balloon."
+  },
+  {
+    "key": "966815fe18240960",
+    "lang": "zh",
+    "text": "我有一个气球。"
+  },
+  {
+    "key": "05b6a4a0580492b8",
+    "lang": "en",
+    "text": "I have an apple."
+  },
+  {
+    "key": "31b2d6f3f43aac7c",
+    "lang": "zh",
+    "text": "我有一个苹果。"
+  },
+  {
+    "key": "c1cd37bef6380538",
+    "lang": "en",
+    "text": "I have an umbrella."
+  },
+  {
+    "key": "c05da3b35e70236d",
+    "lang": "zh",
+    "text": "我有一把雨伞。"
+  },
+  {
+    "key": "67f05af5b3b34f2d",
+    "lang": "en",
+    "text": "It is blue."
+  },
+  {
+    "key": "65cba63f2a909500",
+    "lang": "zh",
+    "text": "它是蓝色的。"
+  },
+  {
+    "key": "56261d7ad1b73479",
+    "lang": "en",
+    "text": "It is yellow."
+  },
+  {
+    "key": "71551d304e716291",
+    "lang": "zh",
+    "text": "它是黄色的。"
+  },
+  {
+    "key": "bd0e795d73e79e81",
+    "lang": "en",
+    "text": "It is big."
+  },
+  {
+    "key": "f5e8d8483d299071",
+    "lang": "zh",
+    "text": "它很大。"
+  },
+  {
+    "key": "3534da6f862d2c62",
+    "lang": "en",
+    "text": "It is small."
+  },
+  {
+    "key": "0062c84845d9c9d9",
+    "lang": "zh",
+    "text": "它很小。"
+  },
+  {
+    "key": "e3e92d91f7c01c72",
+    "lang": "en",
+    "text": "It is hot."
+  },
+  {
+    "key": "cd137dd0e83aadf3",
+    "lang": "zh",
+    "text": "好热呀。"
+  },
+  {
+    "key": "39888f1ad721ef87",
+    "lang": "en",
+    "text": "It is cold."
+  },
+  {
+    "key": "bda8a338106fcd01",
+    "lang": "zh",
+    "text": "好冷呀。"
+  },
+  {
+    "key": "02aa325d9b2d9e8d",
+    "lang": "en",
+    "text": "Can you see the bird?"
+  },
+  {
+    "key": "7351756218e0cf30",
+    "lang": "zh",
+    "text": "你能看见那只鸟吗？"
+  },
+  {
+    "key": "979bf4247154b4af",
+    "lang": "en",
+    "text": "Can you see the moon?"
+  },
+  {
+    "key": "03bddab426c38ad0",
+    "lang": "zh",
+    "text": "你能看见月亮吗？"
+  },
+  {
+    "key": "7d2b346f15f114d4",
+    "lang": "en",
+    "text": "Can you see the bus?"
+  },
+  {
+    "key": "809e20b740a9d840",
+    "lang": "zh",
+    "text": "你能看见公交车吗？"
+  },
+  {
+    "key": "243f087096fc1e88",
+    "lang": "en",
+    "text": "Can you see the rainbow?"
+  },
+  {
+    "key": "2b051628b35e65c4",
+    "lang": "zh",
+    "text": "你能看见彩虹吗？"
+  },
+  {
+    "key": "3d9603ad4e69907a",
+    "lang": "en",
+    "text": "Can you see the fish?"
+  },
+  {
+    "key": "04d430023031a5ea",
+    "lang": "zh",
+    "text": "你能看见那条鱼吗？"
+  },
+  {
+    "key": "6ab60e3c5d59ce30",
+    "lang": "en",
+    "text": "Can you see the star?"
+  },
+  {
+    "key": "486fcb824d0c45a4",
+    "lang": "zh",
+    "text": "你能看见星星吗？"
+  },
+  {
+    "key": "544a2e1458fc1390",
+    "lang": "en",
+    "text": "Can you see the tree?"
+  },
+  {
+    "key": "aa975669952ae115",
+    "lang": "zh",
+    "text": "你能看见那棵树吗？"
+  },
+  {
+    "key": "d6cd33b6a12d8c8b",
+    "lang": "en",
+    "text": "Can you see the duck?"
+  },
+  {
+    "key": "7d149d6ebe1abb92",
+    "lang": "zh",
+    "text": "你能看见那只鸭子吗？"
+  },
+  {
+    "key": "a072aa4ca7ba9e7f",
+    "lang": "zh",
+    "text": "用 I like 说说你喜欢什么吧！"
+  },
+  {
+    "key": "221802708217cce4",
+    "lang": "zh",
+    "text": "用 I can 说说你会做什么吧！"
+  },
+  {
+    "key": "9ed5ea0e089cbb40",
+    "lang": "zh",
+    "text": "用 This is my 介绍你的家人和东西吧！"
+  },
+  {
+    "key": "360fa95f7a9edbb7",
+    "lang": "zh",
+    "text": "用 I have 说说你有什么吧！"
+  },
+  {
+    "key": "5d7fe90282eb758d",
+    "lang": "zh",
+    "text": "用 It is 说说东西是什么样子的吧！"
+  },
+  {
+    "key": "0bc3e99e01f3da6e",
+    "lang": "zh",
+    "text": "用 Can you see 问问别人看见了什么吧！"
+  },
+  {
+    "key": "2c9d3a2e4382b699",
+    "lang": "zh",
+    "text": "我们来认识水果和蔬菜吧！"
+  },
+  {
+    "key": "532f057e4dc0b441",
+    "lang": "en",
+    "text": "strawberry"
+  },
+  {
+    "key": "792b7f16cf7a61e3",
+    "lang": "zh",
+    "text": "草莓"
+  },
+  {
+    "key": "b88bed395bf7f143",
+    "lang": "en",
+    "text": "grape"
+  },
+  {
+    "key": "078edc95abaee1da",
+    "lang": "en",
+    "text": "watermelon"
+  },
+  {
+    "key": "9ad8c816ec702594",
+    "lang": "zh",
+    "text": "西瓜"
+  },
+  {
+    "key": "9042734ac1523978",
+    "lang": "en",
+    "text": "pear"
+  },
+  {
+    "key": "0679b46127586d95",
+    "lang": "zh",
+    "text": "梨"
+  },
+  {
+    "key": "735cfe067ee878a9",
+    "lang": "en",
+    "text": "peach"
+  },
+  {
+    "key": "59048415db336f6c",
+    "lang": "zh",
+    "text": "桃子"
+  },
+  {
+    "key": "c41fa4b6a43c05b2",
+    "lang": "en",
+    "text": "tomato"
+  },
+  {
+    "key": "a3ae69f3d46df89b",
+    "lang": "zh",
+    "text": "西红柿"
+  },
+  {
+    "key": "d117e8bb19ff24ff",
+    "lang": "en",
+    "text": "carrot"
+  },
+  {
+    "key": "2fde16d612e5537b",
+    "lang": "zh",
+    "text": "胡萝卜"
+  },
+  {
+    "key": "b9c5f4155eb81fa3",
+    "lang": "en",
+    "text": "potato"
+  },
+  {
+    "key": "5b907215ddadae92",
+    "lang": "zh",
+    "text": "土豆"
+  },
+  {
+    "key": "7f14f9eb73dd4c4a",
+    "lang": "en",
+    "text": "corn"
+  },
+  {
+    "key": "fdde5f158d9f7a43",
+    "lang": "zh",
+    "text": "玉米"
+  },
+  {
+    "key": "add7ef9b5ddf92b9",
+    "lang": "en",
+    "text": "onion"
+  },
+  {
+    "key": "47687515cc86f277",
+    "lang": "zh",
+    "text": "洋葱"
+  },
+  {
+    "key": "03b627ca78f640c3",
+    "lang": "en",
+    "text": "Eat your vegetables."
+  },
+  {
+    "key": "38f84c6d035dc58f",
+    "lang": "zh",
+    "text": "要吃蔬菜哦。"
+  },
+  {
+    "key": "00f31b69e2d85b17",
+    "lang": "en",
+    "text": "It is sweet."
+  },
+  {
+    "key": "5800f933ad352181",
+    "lang": "zh",
+    "text": "它是甜的。"
+  },
+  {
+    "key": "603b31b404220251",
+    "lang": "zh",
+    "text": "小兔子最爱吃什么？"
+  },
+  {
+    "key": "19fbac0902066178",
+    "lang": "zh",
+    "text": "夏天吃的，绿皮红瓤的大水果是什么？"
+  },
+  {
+    "key": "7a72ca262f64c15d",
+    "lang": "zh",
+    "text": "一粒一粒金黄色，长在棒子上的是什么？"
+  },
+  {
+    "key": "577cb221161e1bdf",
+    "lang": "zh",
+    "text": "切的时候会让人流眼泪的是什么？"
+  },
+  {
+    "key": "b15638b8d39ea892",
+    "lang": "en",
+    "text": "It is a pear."
+  },
+  {
+    "key": "06bd82b8aee118d7",
+    "lang": "zh",
+    "text": "这是一个梨。"
+  },
+  {
+    "key": "a90aa342c49decf6",
+    "lang": "en",
+    "text": "Do you like carrots?"
+  },
+  {
+    "key": "7535dfb1a113eeed",
+    "lang": "zh",
+    "text": "你喜欢胡萝卜吗？"
+  },
+  {
+    "key": "23dfead3c09cf959",
+    "lang": "en",
+    "text": "Do you want some grapes?"
+  },
+  {
+    "key": "0e190666c830d6dc",
+    "lang": "zh",
+    "text": "你想吃葡萄吗？"
+  },
+  {
+    "key": "430a43637134419d",
+    "lang": "en",
+    "text": "Yes, please."
+  },
+  {
+    "key": "c10fb7ee104bff40",
+    "lang": "zh",
+    "text": "好的，谢谢。"
+  },
+  {
+    "key": "800f8e4fedaba123",
+    "lang": "zh",
+    "text": "我们来看看好玩的玩具吧！"
+  },
+  {
+    "key": "ac73ebe0bcced195",
+    "lang": "en",
+    "text": "ball"
+  },
+  {
+    "key": "c29b3df2743e80e9",
+    "lang": "en",
+    "text": "doll"
+  },
+  {
+    "key": "87c3d71602ef15b5",
+    "lang": "zh",
+    "text": "娃娃"
+  },
+  {
+    "key": "ab3efb2d1cad1b93",
+    "lang": "en",
+    "text": "kite"
+  },
+  {
+    "key": "9696a362c8d85428",
+    "lang": "en",
+    "text": "robot"
+  },
+  {
+    "key": "05aeb9d65619565d",
+    "lang": "zh",
+    "text": "机器人"
+  },
+  {
+    "key": "e5f4ae769dc1aa28",
+    "lang": "en",
+    "text": "teddy bear"
+  },
+  {
+    "key": "80d59615fd11352e",
+    "lang": "zh",
+    "text": "小熊"
+  },
+  {
+    "key": "5c89be5ab29113e7",
+    "lang": "en",
+    "text": "balloon"
+  },
+  {
+    "key": "49e80f15cdfc9896",
+    "lang": "zh",
+    "text": "气球"
+  },
+  {
+    "key": "55e32117141057d4",
+    "lang": "en",
+    "text": "puzzle"
+  },
+  {
+    "key": "3806ec15bf371fc5",
+    "lang": "zh",
+    "text": "拼图"
+  },
+  {
+    "key": "d397773aeae831b6",
+    "lang": "en",
+    "text": "blocks"
+  },
+  {
+    "key": "1fd7b415aa2f7988",
+    "lang": "zh",
+    "text": "积木"
+  },
+  {
+    "key": "97a04bf25bfddb60",
+    "lang": "en",
+    "text": "drum"
+  },
+  {
+    "key": "06c2496127d3c2c4",
+    "lang": "zh",
+    "text": "鼓"
+  },
+  {
+    "key": "0b852b4bc52c5c63",
+    "lang": "en",
+    "text": "yo-yo"
+  },
+  {
+    "key": "6d746022024b8f46",
+    "lang": "en",
+    "text": "Let me try."
+  },
+  {
+    "key": "0960790cf826bde3",
+    "lang": "zh",
+    "text": "让我试试。"
+  },
+  {
+    "key": "e59514a964f16f7c",
+    "lang": "en",
+    "text": "It is my turn."
+  },
+  {
+    "key": "dbd3068904fde658",
+    "lang": "zh",
+    "text": "轮到我了。"
+  },
+  {
+    "key": "fbe14f145f837e81",
+    "lang": "en",
+    "text": "Put away your toys."
+  },
+  {
+    "key": "63c8e2c70abfa6e0",
+    "lang": "zh",
+    "text": "把玩具收好。"
+  },
+  {
+    "key": "f2627f4c0372ae7f",
+    "lang": "zh",
+    "text": "可以拍、可以踢，圆圆的是什么？"
+  },
+  {
+    "key": "fc4527ff3d11cb3e",
+    "lang": "zh",
+    "text": "用线牵着，飞在天上的是什么？"
+  },
+  {
+    "key": "fe7d72ba18e94fcf",
+    "lang": "zh",
+    "text": "一块一块搭起来盖房子的玩具是什么？"
+  },
+  {
+    "key": "b2d0d5d67d6c7045",
+    "lang": "zh",
+    "text": "玩完玩具以后，要做什么？"
+  },
+  {
+    "key": "1f595576421f320b",
+    "lang": "en",
+    "text": "What do you have?"
+  },
+  {
+    "key": "a13021c34b334981",
+    "lang": "zh",
+    "text": "你有什么？"
+  },
+  {
+    "key": "2402f81a839e3f69",
+    "lang": "en",
+    "text": "Can I play with you?"
+  },
+  {
+    "key": "a0d1d1c3c5dcb585",
+    "lang": "zh",
+    "text": "我能和你一起玩吗？"
+  },
+  {
+    "key": "be31c256b66da0cc",
+    "lang": "en",
+    "text": "Sure!"
+  },
+  {
+    "key": "b8fa48c8dc372781",
+    "lang": "zh",
+    "text": "当然可以！"
+  },
+  {
+    "key": "983fe7ac01d38828",
+    "lang": "en",
+    "text": "Is this your robot?"
+  },
+  {
+    "key": "5f66c84933cf04cf",
+    "lang": "zh",
+    "text": "这是你的机器人吗？"
+  },
+  {
+    "key": "777c860d20386b47",
+    "lang": "zh",
+    "text": "我们来认识形状和大小吧！"
+  },
+  {
+    "key": "d4723871102683d4",
+    "lang": "en",
+    "text": "circle"
+  },
+  {
+    "key": "5bc08015ddb7275b",
+    "lang": "zh",
+    "text": "圆形"
+  },
+  {
+    "key": "867d6395342ef50f",
+    "lang": "en",
+    "text": "square"
+  },
+  {
+    "key": "b2bd7112b2c9e3ef",
+    "lang": "zh",
+    "text": "正方形"
+  },
+  {
+    "key": "7cb44e41470f8be4",
+    "lang": "en",
+    "text": "triangle"
+  },
+  {
+    "key": "38e9519feb878056",
+    "lang": "zh",
+    "text": "三角形"
+  },
+  {
+    "key": "27bf4e15b0f0b566",
+    "lang": "zh",
+    "text": "星形"
+  },
+  {
+    "key": "cc83442e941c0b4c",
+    "lang": "en",
+    "text": "heart"
+  },
+  {
+    "key": "febfbf158e205a4b",
+    "lang": "zh",
+    "text": "爱心"
+  },
+  {
+    "key": "1e34a58457a0bf9e",
+    "lang": "en",
+    "text": "big"
+  },
+  {
+    "key": "06883561277112c8",
+    "lang": "zh",
+    "text": "大"
+  },
+  {
+    "key": "6bdc3732a35446c7",
+    "lang": "en",
+    "text": "small"
+  },
+  {
+    "key": "06854d61276c2290",
+    "lang": "zh",
+    "text": "小"
+  },
+  {
+    "key": "21334334392e3f8e",
+    "lang": "en",
+    "text": "long"
+  },
+  {
+    "key": "06bc5d6127c9b2c0",
+    "lang": "zh",
+    "text": "长"
+  },
+  {
+    "key": "d08e6719c76322c2",
+    "lang": "en",
+    "text": "short"
+  },
+  {
+    "key": "065aef61272424d6",
+    "lang": "zh",
+    "text": "短"
+  },
+  {
+    "key": "4f0e1063320e3868",
+    "lang": "en",
+    "text": "round"
+  },
+  {
+    "key": "8478d427a7671319",
+    "lang": "zh",
+    "text": "圆圆的"
+  },
+  {
+    "key": "38cc610d13af63fb",
+    "lang": "en",
+    "text": "Draw a circle."
+  },
+  {
+    "key": "cfa8a2552b3fef92",
+    "lang": "zh",
+    "text": "画一个圆。"
+  },
+  {
+    "key": "7f6dc4a05a0c7475",
+    "lang": "zh",
+    "text": "车轮是什么形状？"
+  },
+  {
+    "key": "ab494ff449a324ce",
+    "lang": "zh",
+    "text": "大象的个子是大还是小？"
+  },
+  {
+    "key": "0edc9397cbe89ae8",
+    "lang": "zh",
+    "text": "小蚂蚁是大还是小？"
+  },
+  {
+    "key": "886f7c0d85722d22",
+    "lang": "zh",
+    "text": "天上一闪一闪的，是什么形状？"
+  },
+  {
+    "key": "14879325842a851b",
+    "lang": "en",
+    "text": "What shape is it?"
+  },
+  {
+    "key": "ea8ada79b0e1a84c",
+    "lang": "zh",
+    "text": "这是什么形状？"
+  },
+  {
+    "key": "c910dc74fe718a5e",
+    "lang": "en",
+    "text": "It is a circle."
+  },
+  {
+    "key": "d866872666cf8e06",
+    "lang": "zh",
+    "text": "是圆形。"
+  },
+  {
+    "key": "f3ac3ee90b233018",
+    "lang": "en",
+    "text": "Is it big?"
+  },
+  {
+    "key": "205b123c3637151f",
+    "lang": "zh",
+    "text": "它大吗？"
+  },
+  {
+    "key": "c07790fe9b0173fa",
+    "lang": "en",
+    "text": "Yes, it is big."
+  },
+  {
+    "key": "56bfe3029cb2b27a",
+    "lang": "zh",
+    "text": "是的，它很大。"
+  },
+  {
+    "key": "a20becd25e80af2d",
+    "lang": "en",
+    "text": "How many stars?"
+  },
+  {
+    "key": "711d13f8ad2e8b0a",
+    "lang": "zh",
+    "text": "有几颗星星？"
+  },
+  {
+    "key": "4f17a4c40a77f81d",
+    "lang": "en",
+    "text": "Three stars."
+  },
+  {
+    "key": "4cc78c2ccab9410d",
+    "lang": "zh",
+    "text": "三颗星星。"
+  },
+  {
+    "key": "ea0794d17d973338",
+    "lang": "zh",
+    "text": "我们来说说自己的心情吧！"
+  },
+  {
+    "key": "89702e0b19421a2e",
+    "lang": "en",
+    "text": "happy"
+  },
+  {
+    "key": "76ffc715f4d9120a",
+    "lang": "zh",
+    "text": "开心"
+  },
+  {
+    "key": "9c243b840deb9324",
+    "lang": "en",
+    "text": "sad"
+  },
+  {
+    "key": "39b013169a57f19c",
+    "lang": "zh",
+    "text": "难过"
+  },
+  {
+    "key": "37190317f187814d",
+    "lang": "en",
+    "text": "angry"
+  },
+  {
+    "key": "f4ecc01585e4551c",
+    "lang": "zh",
+    "text": "生气"
+  },
+  {
+    "key": "75ae613676977a64",
+    "lang": "en",
+    "text": "scared"
+  },
+  {
+    "key": "84e3c11600087c83",
+    "lang": "zh",
+    "text": "害怕"
+  },
+  {
+    "key": "e5f6bf79a5c44476",
+    "lang": "en",
+    "text": "tired"
+  },
+  {
+    "key": "06642d612733d930",
+    "lang": "zh",
+    "text": "累"
+  },
+  {
+    "key": "d5f4633034fdf54e",
+    "lang": "en",
+    "text": "sleepy"
+  },
+  {
+    "key": "067bec61275c32bd",
+    "lang": "zh",
+    "text": "困"
+  },
+  {
+    "key": "f8ae206380c048e6",
+    "lang": "en",
+    "text": "sick"
+  },
+  {
+    "key": "f4e5f11585d8c35f",
+    "lang": "zh",
+    "text": "生病"
+  },
+  {
+    "key": "9c0c44840dd7108e",
+    "lang": "en",
+    "text": "shy"
+  },
+  {
+    "key": "84e04a160002994e",
+    "lang": "zh",
+    "text": "害羞"
+  },
+  {
+    "key": "1ffad1ab7290b79e",
+    "lang": "en",
+    "text": "excited"
+  },
+  {
+    "key": "6fb99715ee207a8e",
+    "lang": "zh",
+    "text": "兴奋"
+  },
+  {
+    "key": "9c2baf0377031b58",
+    "lang": "en",
+    "text": "fine"
+  },
+  {
+    "key": "78066915f53cdc18",
+    "lang": "zh",
+    "text": "很好"
+  },
+  {
+    "key": "98be62fcc7352c5d",
+    "lang": "en",
+    "text": "I am happy."
+  },
+  {
+    "key": "8b1d029add8cd673",
+    "lang": "zh",
+    "text": "我很开心。"
+  },
+  {
+    "key": "4a52a1e1c7367f9e",
+    "lang": "en",
+    "text": "Are you OK?"
+  },
+  {
+    "key": "772ba518a8b02664",
+    "lang": "zh",
+    "text": "你还好吗？"
+  },
+  {
+    "key": "75f94b904cc19b90",
+    "lang": "en",
+    "text": "Don't cry."
+  },
+  {
+    "key": "d32c213dfd28f653",
+    "lang": "zh",
+    "text": "别哭。"
+  },
+  {
+    "key": "86c676e046fea6f8",
+    "lang": "zh",
+    "text": "收到礼物的时候，心情是怎样的？"
+  },
+  {
+    "key": "000fadded5db9c49",
+    "lang": "zh",
+    "text": "玩了一整天，身体感觉怎样？"
+  },
+  {
+    "key": "0ee3e72dd99d3817",
+    "lang": "zh",
+    "text": "发烧咳嗽，是怎么了？"
+  },
+  {
+    "key": "ea3c4a3d7b5c1d28",
+    "lang": "zh",
+    "text": "看到朋友哭了，可以问他什么？"
+  },
+  {
+    "key": "da560892e36bd29e",
+    "lang": "en",
+    "text": "I am fine, thank you."
+  },
+  {
+    "key": "56932842d46dbe0f",
+    "lang": "zh",
+    "text": "我很好，谢谢。"
+  },
+  {
+    "key": "323ab5e21ab421e4",
+    "lang": "en",
+    "text": "Are you happy?"
+  },
+  {
+    "key": "2450e1eac266a92a",
+    "lang": "zh",
+    "text": "你开心吗？"
+  },
+  {
+    "key": "9d749f49b102b698",
+    "lang": "en",
+    "text": "Yes, I am happy."
+  },
+  {
+    "key": "6ac9b478208bdf36",
+    "lang": "zh",
+    "text": "是的，我很开心。"
+  },
+  {
+    "key": "acd13ac6deae69f4",
+    "lang": "en",
+    "text": "What is wrong?"
+  },
+  {
+    "key": "a4d3ff9aa63c401e",
+    "lang": "zh",
+    "text": "怎么了？"
+  },
+  {
+    "key": "27feed1713a37f91",
+    "lang": "en",
+    "text": "I am tired."
+  },
+  {
+    "key": "4d5b4bb40a35157b",
+    "lang": "zh",
+    "text": "我累了。"
+  },
+  {
+    "key": "fb97617e1a9be24a",
+    "lang": "zh",
+    "text": "我们来学学东西在哪里吧！"
+  },
+  {
+    "key": "1a9f1cbdcd71bfbd",
+    "lang": "en",
+    "text": "up"
+  },
+  {
+    "key": "069352612783f50f",
+    "lang": "zh",
+    "text": "上"
+  },
+  {
+    "key": "c2f039f27486ba1c",
+    "lang": "en",
+    "text": "down"
+  },
+  {
+    "key": "069351612783f35c",
+    "lang": "zh",
+    "text": "下"
+  },
+  {
+    "key": "ca6b9c3407fb8a11",
+    "lang": "en",
+    "text": "left"
+  },
+  {
+    "key": "0684f661276b8ebb",
+    "lang": "zh",
+    "text": "左"
+  },
+  {
+    "key": "236b32938f3076f2",
+    "lang": "en",
+    "text": "right"
+  },
+  {
+    "key": "067ee961276146a4",
+    "lang": "zh",
+    "text": "右"
+  },
+  {
+    "key": "1ae31ebdcdab8fef",
+    "lang": "en",
+    "text": "in"
+  },
+  {
+    "key": "4b486016a884c731",
+    "lang": "zh",
+    "text": "里面"
+  },
+  {
+    "key": "8dfcc78496b4f7f4",
+    "lang": "en",
+    "text": "out"
+  },
+  {
+    "key": "8b486016063cfd8b",
+    "lang": "zh",
+    "text": "外面"
+  },
+  {
+    "key": "1af6febdcdbc0299",
+    "lang": "en",
+    "text": "on"
+  },
+  {
+    "key": "afb7681624403f37",
+    "lang": "zh",
+    "text": "上面"
+  },
+  {
+    "key": "2851d4536c1cbff6",
+    "lang": "en",
+    "text": "under"
+  },
+  {
+    "key": "afb786162443555a",
+    "lang": "zh",
+    "text": "下面"
+  },
+  {
+    "key": "e5201b154ae373ee",
+    "lang": "en",
+    "text": "here"
+  },
+  {
+    "key": "894ddc16de14bffa",
+    "lang": "zh",
+    "text": "这里"
+  },
+  {
+    "key": "4835216deaa5915a",
+    "lang": "en",
+    "text": "there"
+  },
+  {
+    "key": "4d8dd816aa78dc08",
+    "lang": "zh",
+    "text": "那里"
+  },
+  {
+    "key": "b46ad942aa5d89a8",
+    "lang": "en",
+    "text": "Come here."
+  },
+  {
+    "key": "580b4a35494d5c50",
+    "lang": "zh",
+    "text": "过来这里。"
+  },
+  {
+    "key": "2c0f3b27968798d2",
+    "lang": "en",
+    "text": "Turn left."
+  },
+  {
+    "key": "dd741ef693254a6e",
+    "lang": "zh",
+    "text": "向左转。"
+  },
+  {
+    "key": "0a2036a9e6b484dd",
+    "lang": "en",
+    "text": "It is under the bed."
+  },
+  {
+    "key": "b67fb9348e68e1e3",
+    "lang": "zh",
+    "text": "它在床下面。"
+  },
+  {
+    "key": "c824aa8d61251175",
+    "lang": "zh",
+    "text": "电梯往高处走，是往哪里？"
+  },
+  {
+    "key": "1d3c951af141993c",
+    "lang": "zh",
+    "text": "太阳下山，是往哪里走？"
+  },
+  {
+    "key": "50ee732c6fe801c6",
+    "lang": "zh",
+    "text": "小鱼住在水的哪里？"
+  },
+  {
+    "key": "cda1be27c5b672b0",
+    "lang": "zh",
+    "text": "妈妈叫你到她身边，会说什么？"
+  },
+  {
+    "key": "406603bd916e281b",
+    "lang": "en",
+    "text": "Where is the cat?"
+  },
+  {
+    "key": "19ad1f3757bf7f4f",
+    "lang": "zh",
+    "text": "猫在哪里？"
+  },
+  {
+    "key": "7b99904643a7a92f",
+    "lang": "en",
+    "text": "It is under the chair."
+  },
+  {
+    "key": "d9125b861e44996a",
+    "lang": "zh",
+    "text": "它在椅子下面。"
+  },
+  {
+    "key": "d74091e273860fdf",
+    "lang": "en",
+    "text": "Where are you?"
+  },
+  {
+    "key": "abebf76d2c470652",
+    "lang": "zh",
+    "text": "你在哪里？"
+  },
+  {
+    "key": "70d8e249a26cefcf",
+    "lang": "en",
+    "text": "I am here."
+  },
+  {
+    "key": "0e571e09902bf103",
+    "lang": "zh",
+    "text": "我在这里。"
+  },
+  {
+    "key": "040fe19dfabac3fb",
+    "lang": "en",
+    "text": "Where is my book?"
+  },
+  {
+    "key": "8e38f2813fc49777",
+    "lang": "zh",
+    "text": "我的书在哪里？"
+  },
+  {
+    "key": "62e99c53a3748452",
+    "lang": "en",
+    "text": "It is on the desk."
+  },
+  {
+    "key": "663a739a44407a2c",
+    "lang": "zh",
+    "text": "它在桌子上。"
+  },
+  {
+    "key": "596655421588b56d",
+    "lang": "zh",
+    "text": "我们来认识时间吧！"
+  },
+  {
+    "key": "f5bfb3d9296ebdd8",
+    "lang": "en",
+    "text": "morning"
+  },
+  {
+    "key": "2db13615b61a1a78",
+    "lang": "zh",
+    "text": "早上"
+  },
+  {
+    "key": "145f08b6d2e7a8c4",
+    "lang": "en",
+    "text": "afternoon"
+  },
+  {
+    "key": "aff35c1624a901fc",
+    "lang": "zh",
+    "text": "下午"
+  },
+  {
+    "key": "1554bbc97735b3fc",
+    "lang": "en",
+    "text": "evening"
+  },
+  {
+    "key": "74e88e15f2e2b9c4",
+    "lang": "zh",
+    "text": "傍晚"
+  },
+  {
+    "key": "f68b7ab541c34016",
+    "lang": "en",
+    "text": "night"
+  },
+  {
+    "key": "28af2015b1c0fd2f",
+    "lang": "zh",
+    "text": "晚上"
+  },
+  {
+    "key": "3b1a4e682c0d5511",
+    "lang": "en",
+    "text": "today"
+  },
+  {
+    "key": "b2fda11627a63352",
+    "lang": "zh",
+    "text": "今天"
+  },
+  {
+    "key": "31a5a9e6c61f2ebf",
+    "lang": "en",
+    "text": "tomorrow"
+  },
+  {
+    "key": "28059915b137111e",
+    "lang": "zh",
+    "text": "明天"
+  },
+  {
+    "key": "840700221a8cbedc",
+    "lang": "en",
+    "text": "yesterday"
+  },
+  {
+    "key": "27bd3d15b1072ef4",
+    "lang": "zh",
+    "text": "昨天"
+  },
+  {
+    "key": "c3f1848625cb785c",
+    "lang": "en",
+    "text": "week"
+  },
+  {
+    "key": "27f7cb15b150b1cd",
+    "lang": "zh",
+    "text": "星期"
+  },
+  {
+    "key": "cda574f3c4e79e4c",
+    "lang": "en",
+    "text": "Sunday"
+  },
+  {
+    "key": "3af6f9dc4c7bbb6c",
+    "lang": "zh",
+    "text": "星期天"
+  },
+  {
+    "key": "1018971cacbf7e41",
+    "lang": "en",
+    "text": "birthday"
+  },
+  {
+    "key": "f4f5d11585f3bcff",
+    "lang": "zh",
+    "text": "生日"
+  },
+  {
+    "key": "52cf54fc9a4a224a",
+    "lang": "en",
+    "text": "Time to go."
+  },
+  {
+    "key": "bd5c84943e6f0662",
+    "lang": "zh",
+    "text": "该走啦。"
+  },
+  {
+    "key": "cae66a625f0e833b",
+    "lang": "en",
+    "text": "See you tomorrow."
+  },
+  {
+    "key": "8384ff0ce084cc1d",
+    "lang": "zh",
+    "text": "明天见。"
+  },
+  {
+    "key": "148abcb3732b6486",
+    "lang": "en",
+    "text": "Happy birthday!"
+  },
+  {
+    "key": "4d436fe5e0cfe23f",
+    "lang": "zh",
+    "text": "生日快乐！"
+  },
+  {
+    "key": "dd57f3021e3cb582",
+    "lang": "zh",
+    "text": "太阳刚刚升起来，是什么时候？"
+  },
+  {
+    "key": "fe5a48b8869128af",
+    "lang": "zh",
+    "text": "天黑了，星星出来了，是什么时候？"
+  },
+  {
+    "key": "8d425e67615847f9",
+    "lang": "zh",
+    "text": "今天过完了，接下来是哪一天？"
+  },
+  {
+    "key": "1590e13ab48cb4bf",
+    "lang": "zh",
+    "text": "朋友过生日，要对他说什么？"
+  },
+  {
+    "key": "f1c430a6848bfbcf",
+    "lang": "en",
+    "text": "What time is it?"
+  },
+  {
+    "key": "62c19075949c90d3",
+    "lang": "zh",
+    "text": "现在几点了？"
+  },
+  {
+    "key": "344ec8f670f43f84",
+    "lang": "en",
+    "text": "It is seven o'clock."
+  },
+  {
+    "key": "fa1f0a83d1291963",
+    "lang": "zh",
+    "text": "现在七点了。"
+  },
+  {
+    "key": "c8e64e44fcd97969",
+    "lang": "en",
+    "text": "What day is it today?"
+  },
+  {
+    "key": "6aed176be8463975",
+    "lang": "zh",
+    "text": "今天星期几？"
+  },
+  {
+    "key": "7c6ebc040ae4a5f9",
+    "lang": "en",
+    "text": "It is Sunday."
+  },
+  {
+    "key": "7f757daf13041b62",
+    "lang": "zh",
+    "text": "今天是星期天。"
+  },
+  {
+    "key": "9718ad90b6a66a3b",
+    "lang": "en",
+    "text": "See you!"
+  },
+  {
+    "key": "da479445170bb89c",
+    "lang": "zh",
+    "text": "再见！"
+  },
+  {
+    "key": "26f5d3d9e8267a62",
+    "lang": "zh",
+    "text": "我们来认识各种各样的工作吧！"
+  },
+  {
+    "key": "947bab8e94e05b03",
+    "lang": "en",
+    "text": "doctor"
+  },
+  {
+    "key": "67da8b15e753cb89",
+    "lang": "zh",
+    "text": "医生"
+  },
+  {
+    "key": "a949d8925313551d",
+    "lang": "en",
+    "text": "nurse"
+  },
+  {
+    "key": "3704d715bdf4147e",
+    "lang": "zh",
+    "text": "护士"
+  },
+  {
+    "key": "32aa76e57d679820",
+    "lang": "en",
+    "text": "police officer"
+  },
+  {
+    "key": "94bc0b16e78b736c",
+    "lang": "zh",
+    "text": "警察"
+  },
+  {
+    "key": "5457db7e28a8a835",
+    "lang": "en",
+    "text": "firefighter"
+  },
+  {
+    "key": "892f1a0d3fb6e867",
+    "lang": "zh",
+    "text": "消防员"
+  },
+  {
+    "key": "7f77feeb7431d224",
+    "lang": "en",
+    "text": "cook"
+  },
+  {
+    "key": "69ff1e15e94f80c7",
+    "lang": "zh",
+    "text": "厨师"
+  },
+  {
+    "key": "7b455bf5c55539a3",
+    "lang": "en",
+    "text": "farmer"
+  },
+  {
+    "key": "70d1cd15eefe8838",
+    "lang": "zh",
+    "text": "农民"
+  },
+  {
+    "key": "80bd9d766714004e",
+    "lang": "en",
+    "text": "driver"
+  },
+  {
+    "key": "6af73015ea6a6fad",
+    "lang": "zh",
+    "text": "司机"
+  },
+  {
+    "key": "0498152903d18f3e",
+    "lang": "en",
+    "text": "pilot"
+  },
+  {
+    "key": "8a53d5abf32b0b4f",
+    "lang": "zh",
+    "text": "飞行员"
+  },
+  {
+    "key": "a748f2fa4375817c",
+    "lang": "en",
+    "text": "singer"
+  },
+  {
+    "key": "4eec7715d2d008c6",
+    "lang": "zh",
+    "text": "歌手"
+  },
+  {
+    "key": "e6edf6bd2f7b9bcb",
+    "lang": "en",
+    "text": "painter"
+  },
+  {
+    "key": "f5043215865d044e",
+    "lang": "zh",
+    "text": "画家"
+  },
+  {
+    "key": "5c79db7a0f14d821",
+    "lang": "en",
+    "text": "I want to be a doctor."
+  },
+  {
+    "key": "7d048c00b1f6e490",
+    "lang": "zh",
+    "text": "我想当医生。"
+  },
+  {
+    "key": "d7318a29b376f54c",
+    "lang": "en",
+    "text": "He is a cook."
+  },
+  {
+    "key": "07157a15112e17aa",
+    "lang": "zh",
+    "text": "他是厨师。"
+  },
+  {
+    "key": "f55bed86db0dc2b1",
+    "lang": "en",
+    "text": "Ask for help."
+  },
+  {
+    "key": "128dc12fd1ca9f62",
+    "lang": "zh",
+    "text": "请别人帮忙。"
+  },
+  {
+    "key": "80bbf6c585bd86a6",
+    "lang": "zh",
+    "text": "生病了，要找谁看病？"
+  },
+  {
+    "key": "c29a1b6d4c6e6b37",
+    "lang": "zh",
+    "text": "着火了，谁来灭火？"
+  },
+  {
+    "key": "94de9da54a614daf",
+    "lang": "zh",
+    "text": "谁在厨房里做好吃的饭菜？"
+  },
+  {
+    "key": "843f9b1ed24053f3",
+    "lang": "zh",
+    "text": "谁开飞机？"
+  },
+  {
+    "key": "edc09154b602334d",
+    "lang": "en",
+    "text": "What do you want to be?"
+  },
+  {
+    "key": "8d5a0dd6ab800dc2",
+    "lang": "zh",
+    "text": "你长大想当什么？"
+  },
+  {
+    "key": "b9d49ea49d1d8a6a",
+    "lang": "en",
+    "text": "I want to be a pilot."
+  },
+  {
+    "key": "76bf41bf83a88c0c",
+    "lang": "zh",
+    "text": "我想当飞行员。"
+  },
+  {
+    "key": "06ffee018b46481d",
+    "lang": "en",
+    "text": "He is a doctor."
+  },
+  {
+    "key": "35efe51491452d94",
+    "lang": "zh",
+    "text": "他是医生。"
+  },
+  {
+    "key": "d8d2cf686775b237",
+    "lang": "en",
+    "text": "What does she do?"
+  },
+  {
+    "key": "a620bee9452da242",
+    "lang": "zh",
+    "text": "她是做什么的？"
+  },
+  {
+    "key": "74d5919c39d16e56",
+    "lang": "en",
+    "text": "She is a nurse."
+  },
+  {
+    "key": "4ac66140b74a4dfc",
+    "lang": "zh",
+    "text": "她是护士。"
+  },
+  {
+    "key": "9c5e0eef0b7b7b29",
+    "lang": "zh",
+    "text": "我们去公园和超市逛一逛吧！"
+  },
+  {
+    "key": "6f15d84aaef2e4a8",
+    "lang": "en",
+    "text": "park"
+  },
+  {
+    "key": "6fc8d915ee234e6c",
+    "lang": "zh",
+    "text": "公园"
+  },
+  {
+    "key": "d74d536ecf736d78",
+    "lang": "en",
+    "text": "tree"
+  },
+  {
+    "key": "06794b612757bb2a",
+    "lang": "zh",
+    "text": "树"
+  },
+  {
+    "key": "7d88493ea3c868cf",
+    "lang": "en",
+    "text": "flower"
+  },
+  {
+    "key": "06cfab6127ea804a",
+    "lang": "zh",
+    "text": "花"
+  },
+  {
+    "key": "091c4e3d3bc0fcc5",
+    "lang": "en",
+    "text": "slide"
+  },
+  {
+    "key": "45d71b15caa713bf",
+    "lang": "zh",
+    "text": "滑梯"
+  },
+  {
+    "key": "ffb95663844899dc",
+    "lang": "en",
+    "text": "shop"
+  },
+  {
+    "key": "62c09315e31d2b64",
+    "lang": "zh",
+    "text": "商店"
+  },
+  {
+    "key": "914f65eb7e72403e",
+    "lang": "en",
+    "text": "cart"
+  },
+  {
+    "key": "4c1084e00ed8b511",
+    "lang": "zh",
+    "text": "购物车"
+  },
+  {
+    "key": "833b95e1a8d146d4",
+    "lang": "en",
+    "text": "money"
+  },
+  {
+    "key": "06bdab6127cbea4a",
+    "lang": "zh",
+    "text": "钱"
+  },
+  {
+    "key": "6ff70432076b2d04",
+    "lang": "en",
+    "text": "ticket"
+  },
+  {
+    "key": "06687461273b1dd5",
+    "lang": "zh",
+    "text": "票"
+  },
+  {
+    "key": "4e8d9a930d33cd35",
+    "lang": "en",
+    "text": "toilet"
+  },
+  {
+    "key": "6adb6815ea8ef67a",
+    "lang": "zh",
+    "text": "厕所"
+  },
+  {
+    "key": "4d4340db9cc294e5",
+    "lang": "en",
+    "text": "ice cream"
+  },
+  {
+    "key": "dc8fb53948befde3",
+    "lang": "en",
+    "text": "How much is it?"
+  },
+  {
+    "key": "7700d961488e5119",
+    "lang": "zh",
+    "text": "这个多少钱？"
+  },
+  {
+    "key": "57136f7385a73811",
+    "lang": "en",
+    "text": "I want this one."
+  },
+  {
+    "key": "5b649cf410441b3d",
+    "lang": "zh",
+    "text": "我想要这个。"
+  },
+  {
+    "key": "e86ae6cf77b9760c",
+    "lang": "en",
+    "text": "Wait in line."
+  },
+  {
+    "key": "fd1c4dff64b18036",
+    "lang": "zh",
+    "text": "排队等一等。"
+  },
+  {
+    "key": "fdd0d685acf4dfcf",
+    "lang": "zh",
+    "text": "买东西的时候，要用什么付？"
+  },
+  {
+    "key": "ceef749f97a1fe31",
+    "lang": "zh",
+    "text": "在超市里，用什么推着装东西？"
+  },
+  {
+    "key": "3098ff617f125376",
+    "lang": "zh",
+    "text": "想上厕所，要找什么地方？"
+  },
+  {
+    "key": "26c1c464d8031f53",
+    "lang": "zh",
+    "text": "人很多的时候，买东西要怎么做？"
+  },
+  {
+    "key": "c4f0c6a839d552c0",
+    "lang": "en",
+    "text": "Can I help you?"
+  },
+  {
+    "key": "0370165366b9bd4b",
+    "lang": "zh",
+    "text": "需要帮忙吗？"
+  },
+  {
+    "key": "11eaee2599672e6f",
+    "lang": "en",
+    "text": "I want an ice cream."
+  },
+  {
+    "key": "a88e071cf6dcea48",
+    "lang": "zh",
+    "text": "我想要一个冰淇淋。"
+  },
+  {
+    "key": "254800ec3c03c719",
+    "lang": "en",
+    "text": "Five yuan."
+  },
+  {
+    "key": "da3e64b4e979c5a1",
+    "lang": "zh",
+    "text": "五块钱。"
+  },
+  {
+    "key": "c63b1d488fff5af4",
+    "lang": "en",
+    "text": "Where is the toilet?"
+  },
+  {
+    "key": "d94ad2cbbcbd0ff5",
+    "lang": "zh",
+    "text": "厕所在哪里？"
+  },
+  {
+    "key": "d364f7a14159157d",
+    "lang": "en",
+    "text": "It is over there."
+  },
+  {
+    "key": "dc12755f6c3a5999",
+    "lang": "zh",
+    "text": "在那边。"
+  },
+  {
+    "key": "2a809abf9743c5e6",
+    "lang": "zh",
+    "text": "我们来学一对一对的词吧！"
+  },
+  {
+    "key": "57567a035027ae5e",
+    "lang": "en",
+    "text": "fast"
+  },
+  {
+    "key": "0682f1612768203c",
+    "lang": "zh",
+    "text": "快"
+  },
+  {
+    "key": "23c0f963991555d5",
+    "lang": "en",
+    "text": "slow"
+  },
+  {
+    "key": "06707a612748c007",
+    "lang": "zh",
+    "text": "慢"
+  },
+  {
+    "key": "432f936e7b506057",
+    "lang": "en",
+    "text": "tall"
+  },
+  {
+    "key": "06c8046127dd7f85",
+    "lang": "zh",
+    "text": "高"
+  },
+  {
+    "key": "cc91512e94285ebf",
+    "lang": "en",
+    "text": "heavy"
+  },
+  {
+    "key": "06c10f6127d1ad36",
+    "lang": "zh",
+    "text": "重"
+  },
+  {
+    "key": "06d2616127ef1b8c",
+    "lang": "zh",
+    "text": "轻"
+  },
+  {
+    "key": "21444034393cada8",
+    "lang": "en",
+    "text": "loud"
+  },
+  {
+    "key": "8abcec1605811d28",
+    "lang": "zh",
+    "text": "大声"
+  },
+  {
+    "key": "c3a60086cad66c68",
+    "lang": "en",
+    "text": "quiet"
+  },
+  {
+    "key": "85474916003857e1",
+    "lang": "zh",
+    "text": "安静"
+  },
+  {
+    "key": "bf95df84223879dc",
+    "lang": "en",
+    "text": "wet"
+  },
+  {
+    "key": "06735d61274da7c0",
+    "lang": "zh",
+    "text": "湿"
+  },
+  {
+    "key": "3012fd8461e732e9",
+    "lang": "en",
+    "text": "dry"
+  },
+  {
+    "key": "06836a612768edd7",
+    "lang": "zh",
+    "text": "干"
+  },
+  {
+    "key": "86f1a184932cc22e",
+    "lang": "en",
+    "text": "new"
+  },
+  {
+    "key": "066cac61274248fd",
+    "lang": "zh",
+    "text": "新"
+  },
+  {
+    "key": "d2ab9419db8b35ab",
+    "lang": "en",
+    "text": "The rabbit is fast."
+  },
+  {
+    "key": "a07591c186a2bf2e",
+    "lang": "zh",
+    "text": "兔子跑得快。"
+  },
+  {
+    "key": "5c4b26ba750eef5c",
+    "lang": "en",
+    "text": "The turtle is slow."
+  },
+  {
+    "key": "606dd7ab14f3aaa7",
+    "lang": "zh",
+    "text": "乌龟爬得慢。"
+  },
+  {
+    "key": "ebdabdff34c3350f",
+    "lang": "en",
+    "text": "Be quiet, please."
+  },
+  {
+    "key": "8c861a830a593ca4",
+    "lang": "zh",
+    "text": "请安静。"
+  },
+  {
+    "key": "ac8c969421c05ed3",
+    "lang": "zh",
+    "text": "乌龟走路是快还是慢？"
+  },
+  {
+    "key": "6469f67a8564b145",
+    "lang": "zh",
+    "text": "长颈鹿的个子怎么样？"
+  },
+  {
+    "key": "fb77c41564151bea",
+    "lang": "zh",
+    "text": "在图书馆里要怎么样？"
+  },
+  {
+    "key": "4ceb70123458a04c",
+    "lang": "zh",
+    "text": "羽毛是轻还是重？"
+  },
+  {
+    "key": "c2e08fe6e26b0807",
+    "lang": "en",
+    "text": "Is it heavy?"
+  },
+  {
+    "key": "e953e6dceb7f1a41",
+    "lang": "zh",
+    "text": "它重吗？"
+  },
+  {
+    "key": "b68c65fce10d7d31",
+    "lang": "en",
+    "text": "Yes, it is heavy."
+  },
+  {
+    "key": "12589b033c301f68",
+    "lang": "zh",
+    "text": "是的，它很重。"
+  },
+  {
+    "key": "7c2af4577491006e",
+    "lang": "en",
+    "text": "Are you wet?"
+  },
+  {
+    "key": "262662bd06a849ee",
+    "lang": "zh",
+    "text": "你湿了吗？"
+  },
+  {
+    "key": "d43d1440be9876ec",
+    "lang": "en",
+    "text": "Yes, I need a towel."
+  },
+  {
+    "key": "f6470ae3fe74afa5",
+    "lang": "zh",
+    "text": "是的，我需要毛巾。"
+  },
+  {
+    "key": "59a5648da3f374a0",
+    "lang": "en",
+    "text": "Is your bag new?"
+  },
+  {
+    "key": "e2e4611eb21b05b5",
+    "lang": "zh",
+    "text": "你的书包是新的吗？"
+  },
+  {
+    "key": "f37ca49942af16c2",
+    "lang": "en",
+    "text": "Yes, it is new."
+  },
+  {
+    "key": "e9b93086a1dafce1",
+    "lang": "zh",
+    "text": "是的，是新的。"
+  },
+  {
+    "key": "942f60e1c9fcc787",
+    "lang": "zh",
+    "text": "我们去家里的每个房间看看吧！"
+  },
+  {
+    "key": "21606369a501d7e8",
+    "lang": "en",
+    "text": "kitchen"
+  },
+  {
+    "key": "69db2b15e9126ade",
+    "lang": "zh",
+    "text": "厨房"
+  },
+  {
+    "key": "db69c2ed1c34abbe",
+    "lang": "en",
+    "text": "bathroom"
+  },
+  {
+    "key": "8021a3399a94e217",
+    "lang": "zh",
+    "text": "卫生间"
+  },
+  {
+    "key": "80add16ba4a03260",
+    "lang": "en",
+    "text": "bedroom"
+  },
+  {
+    "key": "69bba015e992b8c4",
+    "lang": "zh",
+    "text": "卧室"
+  },
+  {
+    "key": "0b39e3d61ab07b88",
+    "lang": "en",
+    "text": "living room"
+  },
+  {
+    "key": "85cbf5160161f726",
+    "lang": "zh",
+    "text": "客厅"
+  },
+  {
+    "key": "acb8ea3309461869",
+    "lang": "en",
+    "text": "garden"
+  },
+  {
+    "key": "7db6dd16d40abdc5",
+    "lang": "zh",
+    "text": "花园"
+  },
+  {
+    "key": "443accbb6a6d83b4",
+    "lang": "en",
+    "text": "table"
+  },
+  {
+    "key": "58fb8e15db3e31db",
+    "lang": "zh",
+    "text": "桌子"
+  },
+  {
+    "key": "1e1fac84578e6f79",
+    "lang": "en",
+    "text": "box"
+  },
+  {
+    "key": "649006ca1a0e2093",
+    "lang": "en",
+    "text": "mirror"
+  },
+  {
+    "key": "3c038e169bbf416b",
+    "lang": "zh",
+    "text": "镜子"
+  },
+  {
+    "key": "2d644bb05211c39e",
+    "lang": "en",
+    "text": "toothbrush"
+  },
+  {
+    "key": "000aa3158f54859f",
+    "lang": "zh",
+    "text": "牙刷"
+  },
+  {
+    "key": "2aed2d639cb8d6cb",
+    "lang": "en",
+    "text": "soap"
+  },
+  {
+    "key": "83e6c616d8a52ec4",
+    "lang": "zh",
+    "text": "肥皂"
+  },
+  {
+    "key": "5d3b2aad0763c6e3",
+    "lang": "en",
+    "text": "Wash your face."
+  },
+  {
+    "key": "0fe775f529988487",
+    "lang": "zh",
+    "text": "洗洗脸。"
+  },
+  {
+    "key": "562dba4d0e567336",
+    "lang": "en",
+    "text": "Look in the mirror."
+  },
+  {
+    "key": "741d191514f51001",
+    "lang": "zh",
+    "text": "照照镜子。"
+  },
+  {
+    "key": "c4c8914eeb67e81f",
+    "lang": "en",
+    "text": "Clean your room."
+  },
+  {
+    "key": "5d3ba2e075ba5dd0",
+    "lang": "zh",
+    "text": "打扫你的房间。"
+  },
+  {
+    "key": "94c07e05a3d34477",
+    "lang": "zh",
+    "text": "在哪里做饭？"
+  },
+  {
+    "key": "31142fe48e91e018",
+    "lang": "zh",
+    "text": "在哪里洗澡？"
+  },
+  {
+    "key": "0bc3ef9e4a7ba5b7",
+    "lang": "zh",
+    "text": "刷牙要用什么？"
+  },
+  {
+    "key": "b076c59c3aacbd15",
+    "lang": "zh",
+    "text": "洗手要用什么？"
+  },
+  {
+    "key": "b77fa36b8507b9fb",
+    "lang": "en",
+    "text": "Where is mom?"
+  },
+  {
+    "key": "b7f0483aa0ba7d6c",
+    "lang": "zh",
+    "text": "妈妈在哪里？"
+  },
+  {
+    "key": "fb864758349015dc",
+    "lang": "en",
+    "text": "She is in the kitchen."
+  },
+  {
+    "key": "fa8c940a225c5def",
+    "lang": "zh",
+    "text": "她在厨房。"
+  },
+  {
+    "key": "e1a6af718f99b34c",
+    "lang": "en",
+    "text": "It is in the garden."
+  },
+  {
+    "key": "361c84097ee4a5a4",
+    "lang": "zh",
+    "text": "它在花园里。"
+  },
+  {
+    "key": "abe9302339454bef",
+    "lang": "en",
+    "text": "Is it in the box?"
+  },
+  {
+    "key": "a331e8c695350bdc",
+    "lang": "zh",
+    "text": "它在盒子里吗？"
+  },
+  {
+    "key": "f5af249e0a3ca0b8",
+    "lang": "zh",
+    "text": "是的，在里面。"
+  },
+  {
+    "key": "0eeb6efc20fabe52",
+    "lang": "zh",
+    "text": "我们去海边玩吧！"
+  },
+  {
+    "key": "9c3150840df6412f",
+    "lang": "en",
+    "text": "sea"
+  },
+  {
+    "key": "8af2731605dc118d",
+    "lang": "zh",
+    "text": "大海"
+  },
+  {
+    "key": "823ffec1d6db61ab",
+    "lang": "en",
+    "text": "beach"
+  },
+  {
+    "key": "4bf0f915d00e9981",
+    "lang": "zh",
+    "text": "沙滩"
+  },
+  {
+    "key": "9e348919ab541d02",
+    "lang": "en",
+    "text": "shell"
+  },
+  {
+    "key": "8cc6e716e06b070f",
+    "lang": "zh",
+    "text": "贝壳"
+  },
+  {
+    "key": "36e94aebdc889fa6",
+    "lang": "en",
+    "text": "crab"
+  },
+  {
+    "key": "6d77ed16c65ac797",
+    "lang": "zh",
+    "text": "螃蟹"
+  },
+  {
+    "key": "aaecb55e7c4ac73d",
+    "lang": "en",
+    "text": "whale"
+  },
+  {
+    "key": "5bc06a16b748c87b",
+    "lang": "zh",
+    "text": "鲸鱼"
+  },
+  {
+    "key": "79e1e819964778f5",
+    "lang": "en",
+    "text": "shark"
+  },
+  {
+    "key": "5aff6a16b5d2a2eb",
+    "lang": "zh",
+    "text": "鲨鱼"
+  },
+  {
+    "key": "f111ecf9f428c121",
+    "lang": "en",
+    "text": "octopus"
+  },
+  {
+    "key": "1d7f6a15a8eb4d63",
+    "lang": "zh",
+    "text": "章鱼"
+  },
+  {
+    "key": "08c307047dfe4062",
+    "lang": "en",
+    "text": "turtle"
+  },
+  {
+    "key": "47c00b15cce20725",
+    "lang": "zh",
+    "text": "海龟"
+  },
+  {
+    "key": "984e6d93f65934b4",
+    "lang": "en",
+    "text": "dolphin"
+  },
+  {
+    "key": "47ac4615ccc06f66",
+    "lang": "zh",
+    "text": "海豚"
+  },
+  {
+    "key": "cb95c1bdd55219d2",
+    "lang": "en",
+    "text": "jellyfish"
+  },
+  {
+    "key": "49ec1915ce5fdab4",
+    "lang": "zh",
+    "text": "水母"
+  },
+  {
+    "key": "7162957ed688bb58",
+    "lang": "en",
+    "text": "I see a whale."
+  },
+  {
+    "key": "d416ffb6c00fc4fc",
+    "lang": "zh",
+    "text": "我看见一头鲸鱼。"
+  },
+  {
+    "key": "8460382a2c451a66",
+    "lang": "en",
+    "text": "Let's go to the beach."
+  },
+  {
+    "key": "5d7b52a071a68214",
+    "lang": "zh",
+    "text": "我们去沙滩吧。"
+  },
+  {
+    "key": "400a38e6f61f0fc6",
+    "lang": "en",
+    "text": "The sea is blue."
+  },
+  {
+    "key": "3da0e0b1733bb96f",
+    "lang": "zh",
+    "text": "大海是蓝色的。"
+  },
+  {
+    "key": "249792491b9debb7",
+    "lang": "zh",
+    "text": "谁有八条腿，还会喷墨汁？"
+  },
+  {
+    "key": "95c21c799f909107",
+    "lang": "zh",
+    "text": "谁横着走路，有两只大钳子？"
+  },
+  {
+    "key": "010a4fbef93d00d5",
+    "lang": "zh",
+    "text": "海里最大的动物是谁？"
+  },
+  {
+    "key": "2b0881af5f6316a3",
+    "lang": "zh",
+    "text": "在沙滩上可以捡到什么？"
+  },
+  {
+    "key": "5ba418494adac502",
+    "lang": "en",
+    "text": "What is in the sea?"
+  },
+  {
+    "key": "d9cc1dcef768ca30",
+    "lang": "zh",
+    "text": "海里有什么？"
+  },
+  {
+    "key": "0d2bab2a7706491a",
+    "lang": "en",
+    "text": "A big whale."
+  },
+  {
+    "key": "af874931b40ff0be",
+    "lang": "zh",
+    "text": "一头大鲸鱼。"
+  },
+  {
+    "key": "ced9f1b1f90daaae",
+    "lang": "en",
+    "text": "Can you see the crab?"
+  },
+  {
+    "key": "1507808db4c91c4f",
+    "lang": "zh",
+    "text": "你看见螃蟹了吗？"
+  },
+  {
+    "key": "57e52a55269399f3",
+    "lang": "en",
+    "text": "Yes, it is on the beach."
+  },
+  {
+    "key": "171e24f021969e50",
+    "lang": "zh",
+    "text": "看见了，它在沙滩上。"
+  },
+  {
+    "key": "96e187fd4dc7412c",
+    "lang": "en",
+    "text": "Is it a shark?"
+  },
+  {
+    "key": "de6bf4807de0f71b",
+    "lang": "zh",
+    "text": "那是鲨鱼吗？"
+  },
+  {
+    "key": "6439e32e42a65185",
+    "lang": "en",
+    "text": "No, it is a dolphin."
+  },
+  {
+    "key": "5ce7010210eb52d5",
+    "lang": "zh",
+    "text": "不，那是海豚。"
+  },
+  {
+    "key": "a5927fb628c38a69",
+    "lang": "zh",
+    "text": "我们去动物园看更多的动物吧！"
+  },
+  {
+    "key": "db339ffe25bd9295",
+    "lang": "en",
+    "text": "horse"
+  },
+  {
+    "key": "06c7706127dc8409",
+    "lang": "zh",
+    "text": "马"
+  },
+  {
+    "key": "9e1c7319ab3f65bf",
+    "lang": "en",
+    "text": "sheep"
+  },
+  {
+    "key": "0662d26127318b8f",
+    "lang": "zh",
+    "text": "羊"
+  },
+  {
+    "key": "af3e0808dc9be0f7",
+    "lang": "en",
+    "text": "chicken"
+  },
+  {
+    "key": "06c33b6127d55dfa",
+    "lang": "zh",
+    "text": "鸡"
+  },
+  {
+    "key": "c77e7e038f8dfb3e",
+    "lang": "en",
+    "text": "frog"
+  },
+  {
+    "key": "3519111695a8416a",
+    "lang": "zh",
+    "text": "青蛙"
+  },
+  {
+    "key": "1e0ba384577db724",
+    "lang": "en",
+    "text": "bee"
+  },
+  {
+    "key": "6b77e016c4ae7501",
+    "lang": "zh",
+    "text": "蜜蜂"
+  },
+  {
+    "key": "43ae7679da68429f",
+    "lang": "en",
+    "text": "tiger"
+  },
+  {
+    "key": "33338c3443917fc2",
+    "lang": "en",
+    "text": "lion"
+  },
+  {
+    "key": "54c79a70e9da821d",
+    "lang": "en",
+    "text": "elephant"
+  },
+  {
+    "key": "8b115d160610992b",
+    "lang": "zh",
+    "text": "大象"
+  },
+  {
+    "key": "a61dbe97e02d9dec",
+    "lang": "en",
+    "text": "giraffe"
+  },
+  {
+    "key": "7ad8e969134d3445",
+    "lang": "zh",
+    "text": "长颈鹿"
+  },
+  {
+    "key": "8b7037e0aa92575e",
+    "lang": "en",
+    "text": "bear"
+  },
+  {
+    "key": "0660d261272e258f",
+    "lang": "zh",
+    "text": "熊"
+  },
+  {
+    "key": "ce4ea419961d0ad2",
+    "lang": "en",
+    "text": "Look at the lion!"
+  },
+  {
+    "key": "17fecb4c3ff42bb6",
+    "lang": "zh",
+    "text": "看那只狮子！"
+  },
+  {
+    "key": "b711a193b2a98280",
+    "lang": "en",
+    "text": "The elephant is big."
+  },
+  {
+    "key": "ed0250f97bef8128",
+    "lang": "zh",
+    "text": "大象很大。"
+  },
+  {
+    "key": "f59610fecfd9b630",
+    "lang": "en",
+    "text": "I like tigers."
+  },
+  {
+    "key": "b3d27009398e3b7f",
+    "lang": "zh",
+    "text": "我喜欢老虎。"
+  },
+  {
+    "key": "d3f8669738a85d6a",
+    "lang": "zh",
+    "text": "谁的脖子最长？"
+  },
+  {
+    "key": "01a8372c5f27f94d",
+    "lang": "zh",
+    "text": "谁会采花蜜？"
+  },
+  {
+    "key": "adbcfaec6e335f87",
+    "lang": "zh",
+    "text": "谁有长长的鼻子？"
+  },
+  {
+    "key": "98a196e46bed7563",
+    "lang": "zh",
+    "text": "谁每天早上喔喔叫？"
+  },
+  {
+    "key": "2f012545bbcbee94",
+    "lang": "en",
+    "text": "What animal do you like?"
+  },
+  {
+    "key": "add7d25c6876bba5",
+    "lang": "zh",
+    "text": "你喜欢什么动物？"
+  },
+  {
+    "key": "16efd56ea99d6e15",
+    "lang": "en",
+    "text": "I like lions."
+  },
+  {
+    "key": "c076f4a152f0a104",
+    "lang": "zh",
+    "text": "我喜欢狮子。"
+  },
+  {
+    "key": "57584c4a78caef9e",
+    "lang": "en",
+    "text": "What does the frog say?"
+  },
+  {
+    "key": "adc235dfcb0eaa0e",
+    "lang": "zh",
+    "text": "青蛙怎么叫？"
+  },
+  {
+    "key": "26b1bf6c342a545f",
+    "lang": "en",
+    "text": "Ribbit, ribbit!"
+  },
+  {
+    "key": "afa3f54306323223",
+    "lang": "zh",
+    "text": "呱呱呱！"
+  },
+  {
+    "key": "ed6bd83768b514ba",
+    "lang": "en",
+    "text": "Is the bear big?"
+  },
+  {
+    "key": "8b9f07a98aff68e6",
+    "lang": "zh",
+    "text": "熊大吗？"
+  },
+  {
+    "key": "8b7fd63b5065c302",
+    "lang": "en",
+    "text": "Yes, it is very big."
+  },
+  {
+    "key": "5eb1c1fa06f4db56",
+    "lang": "zh",
+    "text": "是的，它非常大。"
+  },
+  {
+    "key": "919f215c2dd36672",
+    "lang": "zh",
+    "text": "我们一起来运动吧！"
+  },
+  {
+    "key": "05d4a0567e1e19d9",
+    "lang": "en",
+    "text": "football"
+  },
+  {
+    "key": "8debb716e12a8585",
+    "lang": "zh",
+    "text": "足球"
+  },
+  {
+    "key": "88d683ad78e2085b",
+    "lang": "en",
+    "text": "basketball"
+  },
+  {
+    "key": "19da2f15a5c51f60",
+    "lang": "zh",
+    "text": "篮球"
+  },
+  {
+    "key": "42fe624413e814dd",
+    "lang": "en",
+    "text": "ping-pong"
+  },
+  {
+    "key": "e79379a1abfe8f1d",
+    "lang": "zh",
+    "text": "乒乓球"
+  },
+  {
+    "key": "2bb993b1d43af9ae",
+    "lang": "en",
+    "text": "badminton"
+  },
+  {
+    "key": "815645b2cc7cf6ac",
+    "lang": "zh",
+    "text": "羽毛球"
+  },
+  {
+    "key": "999f067f63345717",
+    "lang": "en",
+    "text": "tennis"
+  },
+  {
+    "key": "0ad9bf1598f1ddeb",
+    "lang": "zh",
+    "text": "网球"
+  },
+  {
+    "key": "970660cdb40a37d4",
+    "lang": "en",
+    "text": "baseball"
+  },
+  {
+    "key": "59eb5715db7562dc",
+    "lang": "zh",
+    "text": "棒球"
+  },
+  {
+    "key": "7c8fc8e1dbdbd325",
+    "lang": "en",
+    "text": "skating"
+  },
+  {
+    "key": "45ce3015ca97ec6e",
+    "lang": "zh",
+    "text": "滑冰"
+  },
+  {
+    "key": "14ec01e373f7b4d3",
+    "lang": "en",
+    "text": "skiing"
+  },
+  {
+    "key": "4588d615ca221480",
+    "lang": "zh",
+    "text": "滑雪"
+  },
+  {
+    "key": "5c9148256acc0035",
+    "lang": "en",
+    "text": "swimming"
+  },
+  {
+    "key": "bfbed984225b74be",
+    "lang": "en",
+    "text": "win"
+  },
+  {
+    "key": "06d47a6127f2ac07",
+    "lang": "zh",
+    "text": "赢"
+  },
+  {
+    "key": "84d2a65546d1e05e",
+    "lang": "en",
+    "text": "Let's play football."
+  },
+  {
+    "key": "982520c8ac1d0c60",
+    "lang": "zh",
+    "text": "我们去踢足球吧。"
+  },
+  {
+    "key": "315b8445bb0abbdb",
+    "lang": "en",
+    "text": "Well done!"
+  },
+  {
+    "key": "008625b416a615fa",
+    "lang": "zh",
+    "text": "做得好！"
+  },
+  {
+    "key": "116e71e31c872484",
+    "lang": "en",
+    "text": "I win!"
+  },
+  {
+    "key": "e2fc44f43b5c3241",
+    "lang": "zh",
+    "text": "我赢了！"
+  },
+  {
+    "key": "77ed1bf7df88ff6e",
+    "lang": "zh",
+    "text": "用脚踢的球是什么？"
+  },
+  {
+    "key": "845067d9e022e5d6",
+    "lang": "zh",
+    "text": "冬天在冰上玩什么？"
+  },
+  {
+    "key": "77f25b781ad08b41",
+    "lang": "zh",
+    "text": "用球拍打羽毛做的球，是什么运动？"
+  },
+  {
+    "key": "4904ea2dd323f420",
+    "lang": "zh",
+    "text": "朋友做得很好，要对他说什么？"
+  },
+  {
+    "key": "2466b5f31b52ae3f",
+    "lang": "en",
+    "text": "Do you like football?"
+  },
+  {
+    "key": "bab25966589d4d0f",
+    "lang": "zh",
+    "text": "你喜欢足球吗？"
+  },
+  {
+    "key": "c8dbc399093fd189",
+    "lang": "en",
+    "text": "Can you play ping-pong?"
+  },
+  {
+    "key": "9c11e8ba31418e9c",
+    "lang": "zh",
+    "text": "你会打乒乓球吗？"
+  },
+  {
+    "key": "2233cc14e5f3de60",
+    "lang": "en",
+    "text": "Who wins?"
+  },
+  {
+    "key": "dae9a6eafe44418f",
+    "lang": "zh",
+    "text": "谁赢了？"
+  },
+  {
+    "key": "f99db01532a7d5a4",
+    "lang": "zh",
+    "text": "我们去大自然里走一走吧！"
+  },
+  {
+    "key": "6bc1550a7e68b1ab",
+    "lang": "en",
+    "text": "mountain"
+  },
+  {
+    "key": "06856b61276c558a",
+    "lang": "zh",
+    "text": "山"
+  },
+  {
+    "key": "a1a1dd9345b770ca",
+    "lang": "en",
+    "text": "river"
+  },
+  {
+    "key": "0675a96127518ee4",
+    "lang": "zh",
+    "text": "河"
+  },
+  {
+    "key": "9bf0857a90051549",
+    "lang": "en",
+    "text": "forest"
+  },
+  {
+    "key": "59e7c315dbc026dc",
+    "lang": "zh",
+    "text": "森林"
+  },
+  {
+    "key": "9d34a0100dfa94c1",
+    "lang": "en",
+    "text": "cloud"
+  },
+  {
+    "key": "0693cb612784c2aa",
+    "lang": "zh",
+    "text": "云"
+  },
+  {
+    "key": "9c0f4c840dd953fd",
+    "lang": "en",
+    "text": "sky"
+  },
+  {
+    "key": "8ae4661605c9f7c8",
+    "lang": "zh",
+    "text": "天空"
+  },
+  {
+    "key": "b895f3395c004ffa",
+    "lang": "en",
+    "text": "grass"
+  },
+  {
+    "key": "06ce936127e8a482",
+    "lang": "zh",
+    "text": "草"
+  },
+  {
+    "key": "ca61783407f2f860",
+    "lang": "en",
+    "text": "leaf"
+  },
+  {
+    "key": "5803f215da60add4",
+    "lang": "zh",
+    "text": "树叶"
+  },
+  {
+    "key": "eaf0165c9f59b109",
+    "lang": "en",
+    "text": "rock"
+  },
+  {
+    "key": "f0be2015829ecdb0",
+    "lang": "zh",
+    "text": "石头"
+  },
+  {
+    "key": "9bcccf0376b2bd34",
+    "lang": "en",
+    "text": "fire"
+  },
+  {
+    "key": "06617161272f33bc",
+    "lang": "zh",
+    "text": "火"
+  },
+  {
+    "key": "4239b93b7e4816f4",
+    "lang": "en",
+    "text": "earth"
+  },
+  {
+    "key": "5ae6e715dcbead1a",
+    "lang": "zh",
+    "text": "地球"
+  },
+  {
+    "key": "613d402b2b790100",
+    "lang": "en",
+    "text": "The sky is blue."
+  },
+  {
+    "key": "3d7d7a74f2df3474",
+    "lang": "zh",
+    "text": "天空是蓝色的。"
+  },
+  {
+    "key": "c02e546fb4f9bce2",
+    "lang": "en",
+    "text": "Don't play with fire."
+  },
+  {
+    "key": "8bb4ebfdcdb36abd",
+    "lang": "zh",
+    "text": "不要玩火。"
+  },
+  {
+    "key": "ff8e401b01e4b3e8",
+    "lang": "en",
+    "text": "Save water."
+  },
+  {
+    "key": "66b2f4a0b4d3c6b7",
+    "lang": "zh",
+    "text": "节约用水。"
+  },
+  {
+    "key": "0a83481b292354ad",
+    "lang": "zh",
+    "text": "我们住的星球叫什么？"
+  },
+  {
+    "key": "9ae8e8ff6e517e6e",
+    "lang": "zh",
+    "text": "天上白白软软的是什么？"
+  },
+  {
+    "key": "3a156b5ff4781b5e",
+    "lang": "zh",
+    "text": "很多很多树长在一起，叫什么？"
+  },
+  {
+    "key": "8bc1aba837c744f4",
+    "lang": "zh",
+    "text": "火很危险，我们要记住什么？"
+  },
+  {
+    "key": "e7a397d3b198d4b8",
+    "lang": "en",
+    "text": "What is that?"
+  },
+  {
+    "key": "56b2cdd48359c5fa",
+    "lang": "zh",
+    "text": "那是什么？"
+  },
+  {
+    "key": "6304b74d8e2916ad",
+    "lang": "en",
+    "text": "It is a big mountain."
+  },
+  {
+    "key": "4c70698d6e302076",
+    "lang": "zh",
+    "text": "那是一座大山。"
+  },
+  {
+    "key": "15e3061ccc407399",
+    "lang": "en",
+    "text": "Where are the fish?"
+  },
+  {
+    "key": "e94c4f4e30ceaf6e",
+    "lang": "zh",
+    "text": "鱼在哪里？"
+  },
+  {
+    "key": "2af4bb5397b866ac",
+    "lang": "en",
+    "text": "They are in the river."
+  },
+  {
+    "key": "495d761b36aa4167",
+    "lang": "zh",
+    "text": "它们在河里。"
+  },
+  {
+    "key": "59973e041f0e0c2f",
+    "lang": "en",
+    "text": "Is it a leaf?"
+  },
+  {
+    "key": "4330736c6c550f2a",
+    "lang": "zh",
+    "text": "这是树叶吗？"
+  },
+  {
+    "key": "6f736df3a5ce66df",
+    "lang": "en",
+    "text": "Yes, a red leaf."
+  },
+  {
+    "key": "752bd71ab5bec44b",
+    "lang": "zh",
+    "text": "是的，一片红叶子。"
+  },
+  {
+    "key": "1828ebf836091ef2",
+    "lang": "zh",
+    "text": "我们一起过节吧！"
+  },
+  {
+    "key": "25afb99979bd2b6b",
+    "lang": "en",
+    "text": "Spring Festival"
+  },
+  {
+    "key": "277cc615b090fb44",
+    "lang": "zh",
+    "text": "春节"
+  },
+  {
+    "key": "35175fee18fe9351",
+    "lang": "en",
+    "text": "red packet"
+  },
+  {
+    "key": "0ebc75159c213ba6",
+    "lang": "zh",
+    "text": "红包"
+  },
+  {
+    "key": "8b6c13466126db73",
+    "lang": "en",
+    "text": "dumplings"
+  },
+  {
+    "key": "64c39a16beae489d",
+    "lang": "zh",
+    "text": "饺子"
+  },
+  {
+    "key": "e5ddc2e8e7b6f136",
+    "lang": "en",
+    "text": "fireworks"
+  },
+  {
+    "key": "09249d1597a515e3",
+    "lang": "zh",
+    "text": "烟花"
+  },
+  {
+    "key": "6e44411e2a5be63d",
+    "lang": "en",
+    "text": "mooncake"
+  },
+  {
+    "key": "25816a15afc24b4b",
+    "lang": "zh",
+    "text": "月饼"
+  },
+  {
+    "key": "003e760a893b5086",
+    "lang": "en",
+    "text": "gift"
+  },
+  {
+    "key": "1dec7515a93ca550",
+    "lang": "zh",
+    "text": "礼物"
+  },
+  {
+    "key": "b4c95fe746896474",
+    "lang": "en",
+    "text": "party"
+  },
+  {
+    "key": "4603e915cabc59be",
+    "lang": "zh",
+    "text": "派对"
+  },
+  {
+    "key": "c47ab0f2a9f27d4c",
+    "lang": "en",
+    "text": "Christmas"
+  },
+  {
+    "key": "edcb9f276e2b16f4",
+    "lang": "zh",
+    "text": "圣诞节"
+  },
+  {
+    "key": "914f75eb7e725b6e",
+    "lang": "en",
+    "text": "card"
+  },
+  {
+    "key": "8cbb8916e0ab71fa",
+    "lang": "zh",
+    "text": "贺卡"
+  },
+  {
+    "key": "0dc69a1f8f10d6ad",
+    "lang": "en",
+    "text": "candle"
+  },
+  {
+    "key": "6ad50716c3a82e13",
+    "lang": "zh",
+    "text": "蜡烛"
+  },
+  {
+    "key": "027c6802afdb5234",
+    "lang": "en",
+    "text": "Happy New Year!"
+  },
+  {
+    "key": "d940c75c7d573d63",
+    "lang": "zh",
+    "text": "新年快乐！"
+  },
+  {
+    "key": "c517bcb3e50fe34b",
+    "lang": "en",
+    "text": "Thank you for the gift."
+  },
+  {
+    "key": "40c119720929eb62",
+    "lang": "zh",
+    "text": "谢谢你的礼物。"
+  },
+  {
+    "key": "5403d51be2f196ba",
+    "lang": "en",
+    "text": "Make a wish."
+  },
+  {
+    "key": "7a141d6fd2efc703",
+    "lang": "zh",
+    "text": "许个愿吧。"
+  },
+  {
+    "key": "d146393fb75760cb",
+    "lang": "zh",
+    "text": "过春节，长辈会给小朋友什么？"
+  },
+  {
+    "key": "d709a084398a203c",
+    "lang": "zh",
+    "text": "中秋节要吃什么？"
+  },
+  {
+    "key": "94cb18c263365e30",
+    "lang": "zh",
+    "text": "过年的时候，北方人爱吃什么？"
+  },
+  {
+    "key": "e5573fee769962ab",
+    "lang": "zh",
+    "text": "新年到了，要说什么？"
+  },
+  {
+    "key": "1886ae00267f12c8",
+    "lang": "en",
+    "text": "Happy New Year to you!"
+  },
+  {
+    "key": "6128107a9dc5ec91",
+    "lang": "zh",
+    "text": "也祝你新年快乐！"
+  },
+  {
+    "key": "37c18755a0b64ad4",
+    "lang": "en",
+    "text": "It is a gift for you."
+  },
+  {
+    "key": "7fb669f9ae02488d",
+    "lang": "zh",
+    "text": "这是给你的礼物。"
+  },
+  {
+    "key": "b61c5b2c31f64603",
+    "lang": "en",
+    "text": "Do you like dumplings?"
+  },
+  {
+    "key": "d0601d8bb18d4e27",
+    "lang": "zh",
+    "text": "你喜欢饺子吗？"
+  },
+  {
+    "key": "e24cb28f470cf42b",
+    "lang": "en",
+    "text": "Yes, they are yummy!"
+  },
+  {
+    "key": "462db658825e7446",
+    "lang": "zh",
+    "text": "喜欢，太好吃了！"
+  },
+  {
+    "key": "d6d99a8aa6be5389",
+    "lang": "zh",
+    "text": "跟我一起认识这个单词。"
+  },
+  {
+    "key": "05bf0ef00f1a6bea",
+    "lang": "zh",
+    "text": "跟我一起认识字母。"
+  },
+  {
+    "key": "88e6ea410d01d198",
+    "lang": "zh",
+    "text": "听一听，这句话怎么说。"
+  },
+  {
+    "key": "6a80b100f11a5d7a",
+    "lang": "zh",
+    "text": "复习时间到！看看你还记得吗？"
+  },
+  {
+    "key": "d4c2b5843b4d2260",
+    "lang": "zh",
+    "text": "跟我一起学一句话。"
+  },
+  {
+    "key": "a64bf2663c8e67ca",
+    "lang": "zh",
+    "text": "听一听，点出正确的图片。"
+  },
+  {
+    "key": "065a485e290f0a0a",
+    "lang": "zh",
+    "text": "听一听，是哪一句呢？"
+  },
+  {
+    "key": "5664e3f1011cb3f5",
+    "lang": "zh",
+    "text": "听一听，戳破正确的气球！"
+  },
+  {
+    "key": "8ed3e4f9479903c1",
+    "lang": "zh",
+    "text": "小地鼠出来啦！听一听，拍对的那一只。"
+  },
+  {
+    "key": "ad0c868792fb6308",
+    "lang": "zh",
+    "text": "小猫想要什么呢？听一听，送给它！"
+  },
+  {
+    "key": "e34098785f35d366",
+    "lang": "zh",
+    "text": "小问答时间！听问题，选答案。"
+  },
+  {
+    "key": "b685a9c7c3851775",
+    "lang": "zh",
+    "text": "翻翻乐！找出两张一样的卡片。"
+  },
+  {
+    "key": "e20f691b78e17152",
+    "lang": "zh",
+    "text": "轮到你啦！点小话筒，跟我读。"
+  },
+  {
+    "key": "76e6bbce6a72318d",
+    "lang": "zh",
+    "text": "听一听，他们在说什么。"
+  },
+  {
+    "key": "a6ff69330f6aa2e9",
+    "lang": "zh",
+    "text": "我来问你，你来选怎么回答。"
+  },
+  {
+    "key": "db9e44c00f224469",
+    "lang": "zh",
+    "text": "我们来对话吧！我问你，你点小话筒回答。"
+  },
+  {
+    "key": "a9a0d7c87681e25c",
+    "lang": "zh",
+    "text": "听听你的声音。"
+  },
+  {
+    "key": "5a55bc4525a16d7a",
+    "lang": "zh",
+    "text": "大声读出来，读好了点一下。"
+  },
+  {
+    "key": "2eb5b7453098fd72",
+    "lang": "zh",
+    "text": "没听清，再大声一点哦。"
+  },
+  {
+    "key": "b618bf9e2bec71de",
+    "lang": "zh",
+    "text": "没关系，我们下一个。"
+  },
+  {
+    "key": "1e1fb584578e7ec4",
+    "lang": "en",
+    "text": "bow"
+  },
+  {
+    "key": "233c48adfd97e2c2",
+    "lang": "zh",
+    "text": "蝴蝶结"
+  },
+  {
+    "key": "412e16b454372f17",
+    "lang": "en",
+    "text": "I like my bow!"
+  },
+  {
+    "key": "81229d15fd941813",
+    "lang": "zh",
+    "text": "小花"
+  },
+  {
+    "key": "2707c17c8f42e162",
+    "lang": "en",
+    "text": "I like my flower!"
+  },
+  {
+    "key": "8b6647e0aa8a1e09",
+    "lang": "en",
+    "text": "bell"
+  },
+  {
+    "key": "4ce3b45e21f705d6",
+    "lang": "zh",
+    "text": "小铃铛"
+  },
+  {
+    "key": "230dedbefd177970",
+    "lang": "en",
+    "text": "I like my bell!"
+  },
+  {
+    "key": "7cd208613ca45e7c",
+    "lang": "en",
+    "text": "I like my hat!"
+  },
+  {
+    "key": "a66c8984143430ce",
+    "lang": "en",
+    "text": "tie"
+  },
+  {
+    "key": "69c0c416c2f65f67",
+    "lang": "zh",
+    "text": "领带"
+  },
+  {
+    "key": "ea947c3d949bee75",
+    "lang": "en",
+    "text": "I like my tie!"
+  },
+  {
+    "key": "2fadbc167c2d28d3",
+    "lang": "en",
+    "text": "I like my glasses!"
+  },
+  {
+    "key": "46a8c9ee59c3c188",
+    "lang": "en",
+    "text": "I like my scarf!"
+  },
+  {
+    "key": "4f979f389fc7cfd4",
+    "lang": "en",
+    "text": "I like my T-shirt!"
+  },
+  {
+    "key": "4f2098924d036369",
+    "lang": "en",
+    "text": "party hat"
+  },
+  {
+    "key": "b4ac93077d80c399",
+    "lang": "zh",
+    "text": "派对帽"
+  },
+  {
+    "key": "c54bcfda547c3320",
+    "lang": "en",
+    "text": "I like my party hat!"
+  },
+  {
+    "key": "06a61e209a3346aa",
+    "lang": "en",
+    "text": "sunglasses"
+  },
+  {
+    "key": "8f064a160877ed8b",
+    "lang": "zh",
+    "text": "墨镜"
+  },
+  {
+    "key": "f2aedee2305d8949",
+    "lang": "en",
+    "text": "I like my sunglasses!"
+  },
+  {
+    "key": "23fd3d1628d08ab6",
+    "lang": "en",
+    "text": "I like my dress!"
+  },
+  {
+    "key": "914872eb7e6c37a7",
+    "lang": "en",
+    "text": "cape"
+  },
+  {
+    "key": "d7ed1fe3caf84781",
+    "lang": "zh",
+    "text": "超人披风"
+  },
+  {
+    "key": "6aa6b6cde597478a",
+    "lang": "en",
+    "text": "I like my cape!"
+  },
+  {
+    "key": "4ed556c7ff9682ab",
+    "lang": "en",
+    "text": "crown"
+  },
+  {
+    "key": "f4059c158587db98",
+    "lang": "zh",
+    "text": "皇冠"
+  },
+  {
+    "key": "ed98508e54a6f5a6",
+    "lang": "en",
+    "text": "I like my crown!"
+  },
+  {
+    "key": "3e8bf4bee5cac169",
+    "lang": "zh",
+    "text": "这是我的衣橱！点一点，帮我试穿吧。"
+  },
+  {
+    "key": "9d8d0119fb239c8f",
+    "lang": "zh",
+    "text": "谢谢你！我好喜欢！"
+  },
+  {
+    "key": "b9378460859d0ec1",
+    "lang": "zh",
+    "text": "小鱼干还不够，我们再去闯关吧！"
+  },
+  {
+    "key": "8b1e42691f0a41b4",
+    "lang": "zh",
+    "text": "小鱼干够啦，去衣橱给我买新衣服吧！"
+  },
+  {
+    "key": "2aa33588341d9f35",
+    "lang": "zh",
+    "text": "真棒！"
+  },
+  {
+    "key": "86651bee4516de01",
+    "lang": "zh",
+    "text": "答对啦！"
+  },
+  {
+    "key": "0fb419903dfa672a",
+    "lang": "zh",
+    "text": "太厉害了！"
+  },
+  {
+    "key": "a22c1c6cf997d543",
+    "lang": "zh",
+    "text": "好耶！"
+  },
+  {
+    "key": "9d8b89e6bb6ba2da",
+    "lang": "zh",
+    "text": "好好吃！谢谢你！"
+  },
+  {
+    "key": "8bb964b915d33a27",
+    "lang": "zh",
+    "text": "喵～真香！"
+  },
+  {
+    "key": "eb64e127214d57bf",
+    "lang": "zh",
+    "text": "我好开心！"
+  },
+  {
+    "key": "a812841e8cc5b676",
+    "lang": "zh",
+    "text": "太棒了！你得到了 1 颗星星，还有 1 条小鱼干！"
+  },
+  {
+    "key": "11ffa5adaf651420",
+    "lang": "zh",
+    "text": "太棒了！你得到了 2 颗星星，还有 2 条小鱼干！"
+  },
+  {
+    "key": "2e0e37ba4dd35f6a",
+    "lang": "zh",
+    "text": "太棒了！你得到了 3 颗星星，还有 3 条小鱼干！"
+  }
+]

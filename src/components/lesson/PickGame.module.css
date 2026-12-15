@@ -1,0 +1,283 @@
+.field {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: clamp(8px, 3vw, 24px);
+  width: 100%;
+  min-height: clamp(190px, 52vw, 250px);
+}
+
+.slot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.target {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: none;
+  font-family: inherit;
+  color: var(--ei-c-brown);
+  cursor: pointer;
+}
+
+.target:disabled {
+  cursor: default;
+}
+
+.emoji {
+  font-size: clamp(44px, 13vw, 68px);
+  line-height: 1.1;
+}
+
+.caption {
+  font-size: clamp(12px, 3.6vw, 16px);
+  font-weight: 800;
+}
+
+/* ---------- Balloons: bob in the air, pop when right ---------- */
+
+.balloon .slot {
+  animation: bob 2.6s ease-in-out infinite;
+}
+
+.balloon .target {
+  width: clamp(96px, 27vw, 140px);
+  height: clamp(116px, 33vw, 168px);
+  border-radius: 50% 50% 50% 50% / 44% 44% 56% 56%;
+  box-shadow:
+    inset -10px -12px 0 rgba(0, 0, 0, 0.08),
+    inset 10px 10px 0 rgba(255, 255, 255, 0.35);
+}
+
+.balloon .target::after {
+  content: '';
+  position: absolute;
+  bottom: -9px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 7px solid transparent;
+  border-bottom-color: inherit;
+  border-bottom: 10px solid rgba(107, 76, 59, 0.35);
+}
+
+.string {
+  width: 2px;
+  height: clamp(36px, 10vw, 56px);
+  margin-top: 8px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.balloon .correct {
+  animation: balloon-pop 0.45s ease-out forwards;
+}
+
+.balloon .wrong {
+  filter: grayscale(1);
+  opacity: 0.45;
+  animation: wobble 0.4s ease;
+}
+
+.pop {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(60px, 18vw, 90px);
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-16px) rotate(2deg);
+  }
+}
+
+@keyframes balloon-pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.35);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+/* ---------- Moles: peek out of their holes ---------- */
+
+.mole .slot {
+  width: clamp(98px, 28vw, 150px);
+  height: clamp(150px, 42vw, 200px);
+  justify-content: flex-end;
+  overflow: hidden;
+  border-radius: 0 0 50% 50% / 0 0 22% 22%;
+}
+
+.mole .target {
+  width: 82%;
+  height: 76%;
+  margin-bottom: 6%;
+  padding-top: 6%;
+  justify-content: flex-start;
+  background: #c79a6b;
+  border-radius: 50% 50% 18% 18% / 34% 34% 10% 10%;
+  box-shadow: inset 0 -14px 0 rgba(0, 0, 0, 0.08);
+  z-index: 1;
+  animation:
+    mole-up 0.45s cubic-bezier(0.3, 1.5, 0.6, 1) both,
+    mole-peek 2.4s ease-in-out 0.6s infinite;
+  animation-delay: inherit;
+}
+
+.mole .target::before {
+  content: '●  ●';
+  font-size: 11px;
+  letter-spacing: 3px;
+  line-height: 1.6;
+  white-space: pre;
+  color: #4a3728;
+}
+
+.mole .emoji {
+  background: var(--ei-c-white);
+  border-radius: 16px;
+  padding: 2px 8px;
+  font-size: clamp(38px, 11vw, 58px);
+}
+
+.mole .caption {
+  background: var(--ei-c-white);
+  border-radius: 8px;
+  padding: 0 6px;
+}
+
+.hole {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: 0;
+  height: 18%;
+  background: #5a4334;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.mole .correct {
+  animation: mole-bop 0.5s ease both;
+}
+
+.mole .wrong {
+  animation: mole-down 0.4s ease forwards;
+}
+
+@keyframes mole-up {
+  from {
+    transform: translateY(110%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes mole-peek {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(9%);
+  }
+}
+
+@keyframes mole-bop {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  40% {
+    transform: translateY(-6%) scale(1.12);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes mole-down {
+  to {
+    transform: translateY(72%);
+    filter: grayscale(1);
+    opacity: 0.6;
+  }
+}
+
+/* ---------- Feed the kitten: the right snack flies up to it ---------- */
+
+.feed .target {
+  width: clamp(92px, 26vw, 132px);
+  height: clamp(92px, 26vw, 132px);
+  background: transparent;
+  z-index: 1;
+  transition: transform 0.15s ease;
+}
+
+.feed .target:hover:not(:disabled) {
+  transform: translateY(-6px);
+}
+
+.plate {
+  width: clamp(96px, 27vw, 138px);
+  height: clamp(26px, 7vw, 36px);
+  margin-top: -14px;
+  background: var(--ei-c-white);
+  border-radius: 50%;
+  box-shadow:
+    inset 0 -6px 0 rgba(107, 76, 59, 0.12),
+    0 5px 0 rgba(107, 76, 59, 0.15);
+}
+
+.feed .correct {
+  animation: fly-to-kitten 0.7s ease-in forwards;
+}
+
+.feed .wrong {
+  opacity: 0.4;
+  filter: grayscale(1);
+  animation: wobble 0.4s ease;
+}
+
+@keyframes fly-to-kitten {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-300px) scale(0.25) rotate(40deg);
+    opacity: 0;
+  }
+}
+
+@keyframes wobble {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-8px);
+  }
+  75% {
+    transform: translateX(8px);
+  }
+}

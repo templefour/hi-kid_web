@@ -1,0 +1,548 @@
+.lesson {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 720px;
+  flex: 1;
+  gap: 16px;
+  animation: fade-in 0.4s ease;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  width: 100%;
+}
+
+.exitBtn {
+  border: 2px solid var(--ei-c-mint-soft);
+  background: var(--ei-c-white);
+  color: var(--ei-c-brown);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.levelName {
+  font-weight: 800;
+  color: var(--ei-c-brown);
+  background: var(--ei-c-cream);
+  border-radius: 999px;
+  padding: 4px 12px;
+  white-space: nowrap;
+}
+
+.progressTrack {
+  flex: 1;
+  min-width: 120px;
+  height: 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.6);
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--ei-c-yellow);
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.kittenRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 110px;
+}
+
+.kittenSmall {
+  width: 110px;
+  height: 110px;
+}
+
+.kittenSmall svg {
+  width: 110px;
+  height: 110px;
+}
+
+.bubble {
+  background: var(--ei-c-white);
+  color: var(--ei-c-brown);
+  border-radius: 18px;
+  padding: 10px 16px;
+  font-size: 18px;
+  font-weight: 700;
+  max-width: 420px;
+  box-shadow: 0 4px 0 rgba(107, 76, 59, 0.12);
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: var(--ei-c-white);
+  border-radius: 28px;
+  padding: 20px clamp(20px, 8vw, 48px);
+  box-shadow: 0 6px 0 rgba(107, 76, 59, 0.15);
+  text-align: center;
+}
+
+.phraseEn {
+  font-size: clamp(24px, 6vw, 32px);
+  font-weight: 800;
+  color: var(--ei-c-brown);
+}
+
+.bigEmoji {
+  font-size: clamp(72px, 22vw, 110px);
+  line-height: 1.1;
+}
+
+.wordEn {
+  font-size: 44px;
+  font-weight: 800;
+  color: var(--ei-c-brown);
+  letter-spacing: 1px;
+}
+
+.wordZh {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--ei-c-brown-soft);
+}
+
+.options {
+  display: flex;
+  justify-content: center;
+  gap: clamp(8px, 3vw, 20px);
+}
+
+.option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: clamp(96px, 28vw, 150px);
+  min-height: clamp(96px, 28vw, 150px);
+  padding: 6px;
+  font-family: inherit;
+  color: var(--ei-c-brown);
+  border-radius: 28px;
+  border: 4px solid transparent;
+  background: var(--ei-c-white);
+  box-shadow: 0 6px 0 rgba(107, 76, 59, 0.15);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.option:hover:not(:disabled) {
+  transform: translateY(-4px);
+}
+
+.optionEmoji {
+  font-size: clamp(52px, 16vw, 88px);
+  line-height: 1.1;
+}
+
+.optionCaption {
+  font-size: clamp(14px, 4vw, 18px);
+  font-weight: 800;
+}
+
+.optionCorrect {
+  border-color: var(--ei-c-mint);
+  background: var(--ei-c-mint-soft);
+  transform: scale(1.08);
+}
+
+.optionWrong {
+  border-color: var(--ei-c-pink);
+  opacity: 0.5;
+  animation: shake 0.35s ease;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-8px);
+  }
+  75% {
+    transform: translateX(8px);
+  }
+}
+
+.feedbackGood,
+.feedbackRetry {
+  font-size: 22px;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 6px 18px;
+}
+
+.feedbackGood {
+  background: var(--ei-c-mint-soft);
+  color: var(--ei-c-brown);
+}
+
+.feedbackRetry {
+  background: var(--ei-c-yellow-soft);
+  color: var(--ei-c-brown);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  align-items: center;
+  min-height: 64px;
+}
+
+.primaryBtn,
+.secondaryBtn,
+.micBtn {
+  border: none;
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 20px;
+  padding: 12px 28px;
+  cursor: pointer;
+  color: var(--ei-c-brown);
+  box-shadow: 0 4px 0 rgba(107, 76, 59, 0.2);
+}
+
+.primaryBtn {
+  background: var(--ei-c-yellow);
+}
+
+.secondaryBtn {
+  background: var(--ei-c-white);
+}
+
+.micBtn {
+  background: var(--ei-c-pink);
+  font-size: 24px;
+  padding: 16px 36px;
+}
+
+.micActive {
+  animation: pulse 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+}
+
+.primaryBtn:disabled,
+.secondaryBtn:disabled,
+.micBtn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.result {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background: var(--ei-c-white);
+  border-radius: 28px;
+  padding: 24px 40px;
+  box-shadow: 0 6px 0 rgba(107, 76, 59, 0.15);
+}
+
+.stars {
+  display: flex;
+  gap: 8px;
+  font-size: clamp(44px, 13vw, 64px);
+}
+
+.starOn {
+  animation: star-pop 0.5s ease both;
+}
+
+.starOn:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.starOn:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.starOff {
+  filter: grayscale(1);
+  opacity: 0.3;
+}
+
+@keyframes star-pop {
+  0% {
+    transform: scale(0);
+  }
+  70% {
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.resultText {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ei-c-brown);
+}
+
+.resultActions {
+  display: flex;
+  gap: 12px;
+}
+
+.resultActions {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Memory game */
+.matchGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(8px, 2.5vw, 14px);
+}
+
+.matchCard {
+  width: clamp(68px, 20vw, 120px);
+  height: clamp(68px, 20vw, 120px);
+  font-size: clamp(36px, 11vw, 64px);
+  border-radius: 22px;
+  border: 4px solid var(--ei-c-yellow);
+  background: var(--ei-c-peach);
+  box-shadow: 0 5px 0 rgba(107, 76, 59, 0.15);
+  cursor: pointer;
+  filter: grayscale(0.2);
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.matchCard:hover:not(:disabled) {
+  transform: translateY(-3px);
+}
+
+.matchOpen {
+  background: var(--ei-c-white);
+  filter: none;
+  animation: flip-in 0.25s ease;
+}
+
+.matchDone {
+  border-color: var(--ei-c-mint);
+  background: var(--ei-c-mint-soft);
+}
+
+@keyframes flip-in {
+  from {
+    transform: rotateY(90deg);
+  }
+  to {
+    transform: rotateY(0);
+  }
+}
+
+/* Loudness meter while recording */
+.meter {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 36px;
+}
+
+.meter span {
+  width: 12px;
+  border-radius: 6px;
+  transition: background 0.08s ease;
+}
+
+.meter span:nth-child(1) {
+  height: 12px;
+}
+.meter span:nth-child(2) {
+  height: 18px;
+}
+.meter span:nth-child(3) {
+  height: 24px;
+}
+.meter span:nth-child(4) {
+  height: 30px;
+}
+.meter span:nth-child(5) {
+  height: 36px;
+}
+
+.meterOn {
+  background: var(--ei-c-pink);
+}
+
+.meterOff {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+/* Result confetti */
+.confetti {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.confetti span {
+  position: absolute;
+  top: -20px;
+  font-size: 26px;
+  opacity: 0;
+  animation: confetti-fall 1.6s ease-in both;
+}
+
+@keyframes confetti-fall {
+  0% {
+    opacity: 1;
+    transform: translateY(-60px) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(220px) rotate(260deg);
+  }
+}
+
+/* Dialogue: the kitten asks on the left, the child answers on the right */
+.dialog {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(100%, 520px);
+}
+
+.line {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  opacity: 0.85;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.lineReply {
+  flex-direction: row-reverse;
+}
+
+.lineActive {
+  opacity: 1;
+  transform: scale(1.04);
+}
+
+.lineWho {
+  font-size: 40px;
+  line-height: 1;
+}
+
+.lineBubble {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: var(--ei-c-white);
+  border-radius: 20px;
+  padding: 10px 16px;
+  box-shadow: 0 4px 0 rgba(107, 76, 59, 0.12);
+}
+
+.lineReply .lineBubble {
+  background: var(--ei-c-yellow-soft);
+}
+
+.lineActive .lineBubble {
+  box-shadow:
+    0 4px 0 rgba(107, 76, 59, 0.12),
+    0 0 0 4px rgba(255, 159, 67, 0.35);
+}
+
+.lineEn {
+  font-size: clamp(20px, 5.2vw, 26px);
+  font-weight: 800;
+  color: var(--ei-c-brown);
+}
+
+.lineZh {
+  font-size: clamp(14px, 4vw, 17px);
+  font-weight: 700;
+  color: var(--ei-c-brown-soft);
+}
+
+/* Letters: "A is for apple." under the letter */
+.example {
+  font-size: clamp(18px, 5vw, 24px);
+  font-weight: 800;
+  color: var(--ei-c-brown);
+  background: var(--ei-c-yellow-soft);
+  border-radius: 999px;
+  padding: 2px 14px;
+}
+
+/* Sentence patterns: "I like ___." fills in when answered */
+.frame {
+  font-size: clamp(22px, 6vw, 30px);
+  font-weight: 800;
+  color: var(--ei-c-brown);
+  background: var(--ei-c-white);
+  border-radius: 18px;
+  padding: 6px 20px;
+  box-shadow: 0 4px 0 rgba(107, 76, 59, 0.12);
+}
+
+.frameDone {
+  background: var(--ei-c-mint-soft);
+  animation: pop-frame 0.3s ease;
+}
+
+@keyframes pop-frame {
+  50% {
+    transform: scale(1.08);
+  }
+}
