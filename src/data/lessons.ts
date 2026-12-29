@@ -1551,20 +1551,19 @@ export function getItem(island: Island, itemId: string): Item {
 export const ALL_LEVEL_IDS: string[] = ISLANDS.flatMap((i) => i.levels.map((l) => l.id))
 
 /**
- * A level is unlocked when it is the very first level, the previous level on
- * the same island has stars, or (for an island's first level) the previous
- * island's first level has stars.
+ * A level is unlocked when it is the first level of an island (every island's
+ * first level is open from the start, without any prerequisites), when the
+ * previous level on the same island has stars, or when it has been played.
  */
 export function isLevelUnlocked(levelId: string, levelStars: Record<string, number>): boolean {
   // A level already played stays open, even if levels were added before it.
   if (levelStars[levelId]) return true
-  for (let i = 0; i < ISLANDS.length; i++) {
-    const levels = ISLANDS[i].levels
+  for (const island of ISLANDS) {
+    const levels = island.levels
     const idx = levels.findIndex((l) => l.id === levelId)
     if (idx === -1) continue
-    if (idx > 0) return !!levelStars[levels[idx - 1].id]
-    if (i === 0) return true
-    return !!levelStars[ISLANDS[i - 1].levels[0].id]
+    if (idx === 0) return true
+    return !!levelStars[levels[idx - 1].id]
   }
   return false
 }

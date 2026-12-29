@@ -121,19 +121,44 @@ describe('lesson content', () => {
 })
 
 describe('unlocking', () => {
-  it('only the very first level is open at the start', () => {
-    expect(ALL_LEVEL_IDS.filter((id) => isLevelUnlocked(id, {}))).toEqual(['animals-1'])
+  it('the first level of every island is open at the start', () => {
+    const firstLevels = ISLANDS.map((i) => i.levels[0].id)
+    expect(firstLevels).toHaveLength(ISLANDS.length)
+    expect(ALL_LEVEL_IDS.filter((id) => isLevelUnlocked(id, {}))).toEqual(firstLevels)
+    expect(isLevelUnlocked('nope', {})).toBe(false)
     expect(nextLevelId({})).toBe('animals-1')
   })
 
-  it('finishing a level opens the next one and the next island', () => {
+  it('other levels on an island stay locked until the previous level has stars', () => {
+    for (const island of ISLANDS) {
+      for (let i = 1; i < island.levels.length; i++) {
+        const level = island.levels[i]
+        const prev = island.levels[i - 1]
+        expect(isLevelUnlocked(level.id, {}), level.id).toBe(false)
+        expect(isLevelUnlocked(level.id, { [prev.id]: 1 }), level.id).toBe(true)
+      }
+    }
+  })
+
+  it('finishing a level opens the next one on its island without unlocking deeper levels', () => {
     const stars = { 'animals-1': 2 }
     expect(isLevelUnlocked('animals-2', stars)).toBe(true)
-    expect(isLevelUnlocked('alphabet-1', stars)).toBe(true)
-    expect(isLevelUnlocked('colors-1', stars)).toBe(false)
     expect(isLevelUnlocked('animals-3', stars)).toBe(false)
+    expect(isLevelUnlocked('alphabet-1', stars)).toBe(true)
+    expect(isLevelUnlocked('alphabet-2', stars)).toBe(false)
+    expect(isLevelUnlocked('colors-1', stars)).toBe(true)
+    expect(isLevelUnlocked('colors-2', stars)).toBe(false)
     expect(nextLevelId(stars)).toBe('animals-2')
     expect(followingLevelId('animals-1', stars)).toBe('animals-2')
+  })
+
+  it('playing an island first level only opens the next level on that island', () => {
+    const stars = { 'colors-1': 3 }
+    expect(isLevelUnlocked('colors-2', stars)).toBe(true)
+    expect(isLevelUnlocked('colors-3', stars)).toBe(false)
+    expect(isLevelUnlocked('alphabet-2', stars)).toBe(false)
+    expect(isLevelUnlocked('numbers-2', stars)).toBe(false)
+    expect(followingLevelId('colors-1', stars)).toBe('colors-2')
   })
 
   it('a level already played stays open even if new levels come before it', () => {
