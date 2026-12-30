@@ -10,11 +10,13 @@ interface KittenProps {
   state: KittenState
   /** Overrides the app-wide outfit, e.g. to try things on in the wardrobe. */
   outfit?: Outfit
+  /** Emoji of the toy the kitten is playing with, shown by its paws. */
+  toy?: string
 }
 
 const FRONT_ORDER: Slot[] = ['neck', 'face', 'head']
 
-export default function Kitten({ state, outfit }: KittenProps): React.JSX.Element {
+export default function Kitten({ state, outfit, toy }: KittenProps): React.JSX.Element {
   const stateClass = styles[`state-${state}`] ?? ''
   const shared = useContext(OutfitContext)
   const wearing = outfit ?? shared
@@ -208,6 +210,15 @@ export default function Kitten({ state, outfit }: KittenProps): React.JSX.Elemen
         <ellipse cx="130" cy="185" rx="12" ry="8" fill="#FFE4C4" />
         <ellipse cx="130" cy="187" rx="7" ry="5" fill="#FFB7C5" />
       </g>
+
+      {/* Toy the kitten is playing with */}
+      {toy && (
+        <g className={styles['kitten-toy']} aria-hidden="true">
+          <text x="160" y="176" fontSize="36" textAnchor="middle">
+            {toy}
+          </text>
+        </g>
+      )}
     </svg>
   )
 }

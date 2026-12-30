@@ -202,3 +202,19 @@
     transform: translateY(-14px);
   }
 }
+
+/* Toy the kitten is playing with: bobs gently by its paws. */
+.kitten-toy {
+  animation: toy-bob 1.4s ease-in-out infinite;
+  transform-origin: 160px 176px;
+}
+
+@keyframes toy-bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(4deg);
+  }
+}

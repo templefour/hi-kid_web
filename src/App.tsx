@@ -3,6 +3,8 @@ import OnboardingScreen from '@/components/OnboardingScreen'
 import IslandMap from '@/components/IslandMap'
 import StickerBook from '@/components/StickerBook'
 import Wardrobe from '@/components/Wardrobe'
+import ToyRoom from '@/components/ToyRoom'
+import BackupScreen from '@/components/BackupScreen'
 import { OutfitContext } from '@/components/outfitContext'
 import LessonScreen from '@/components/lesson/LessonScreen'
 import { useProgress } from '@/hooks/useProgress'
@@ -10,7 +12,7 @@ import { REVIEW_SIZE, ZH } from '@/lib/lessonLogic'
 import { dueReviewIds, localDate } from '@/lib/progress'
 import { speak, stopSpeech, unlockAudio } from '@/lib/speech'
 
-type Screen = 'onboarding' | 'map' | 'lesson' | 'stickers' | 'wardrobe'
+type Screen = 'onboarding' | 'map' | 'lesson' | 'stickers' | 'wardrobe' | 'toyroom' | 'backup'
 
 const ONBOARDED_KEY = 'hikid-onboarded'
 
@@ -95,6 +97,8 @@ function App(): React.JSX.Element {
               onStartReview={handleStartReview}
               onOpenStickers={() => setScreen('stickers')}
               onOpenWardrobe={() => setScreen('wardrobe')}
+              onOpenToyRoom={() => setScreen('toyroom')}
+              onOpenBackup={() => setScreen('backup')}
               onFeed={feed}
             />
           )}
@@ -103,6 +107,14 @@ function App(): React.JSX.Element {
 
           {shown === 'wardrobe' && (
             <Wardrobe progress={progress} onChange={setProgress} onBack={handleBackToMap} />
+          )}
+
+          {shown === 'toyroom' && (
+            <ToyRoom progress={progress} onChange={setProgress} onBack={handleBackToMap} />
+          )}
+
+          {shown === 'backup' && (
+            <BackupScreen progress={progress} onChange={setProgress} onBack={handleBackToMap} />
           )}
 
           {shown === 'lesson' && reviewIds && (

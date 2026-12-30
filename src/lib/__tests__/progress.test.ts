@@ -11,16 +11,27 @@ import {
   applyToggleWear,
   buyItem,
   toggleWear,
+  applyBuyToy,
+  applyToggleToy,
+  buyToy,
+  toggleToy,
+  exportProgress,
+  parseBackup,
+  importProgress,
+  BACKUP_FORMAT,
   getDefaultProgress,
   applyLevelResult,
   applyFeed,
   updateStreak,
   sanitizeProgress,
   loadProgress,
+  saveProgress,
   completeLevel,
   feedKitten,
   localDate
 } from '../progress'
+import { FEED_XP } from '@/data/kitten'
+import { TOYS } from '@/data/toyRoom'
 
 describe('applyLevelResult', () => {
   it('first completion with 2 stars', () => {
@@ -72,9 +83,11 @@ describe('updateStreak', () => {
 })
 
 describe('applyFeed', () => {
-  it('spends one fish', () => {
+  it('spends one fish and adds growth XP', () => {
     const p = { ...getDefaultProgress(), fish: 2 }
-    expect(applyFeed(p)?.fish).toBe(1)
+    const fed = applyFeed(p)
+    expect(fed?.fish).toBe(1)
+    expect(fed?.kitten.xp).toBe(FEED_XP)
   })
 
   it('returns null with no fish', () => {
@@ -94,6 +107,25 @@ describe('sanitizeProgress', () => {
     expect(p.totalStars).toBe(4)
     expect(p.fish).toBe(0)
     expect(p.streak).toEqual({ count: 2, lastDate: null })
+  })
+
+  it('old saves without kitten or toy fields get safe defaults', () => {
+    const p = sanitizeProgress({ levelStars: { 'animals-1': 2 }, fish: 4, owned: ['hat'] })
+    expect(p.kitten).toEqual({ xp: 0 })
+    expect(p.toys).toEqual({ owned: [], playing: null })
+    expect(p.levelStars).toEqual({ 'animals-1': 2 })
+  })
+
+  it('keeps valid kitten XP and toys, drops unknown or unowned ones', () => {
+    const p = sanitizeProgress({
+      kitten: { xp: 35 },
+      toys: { owned: ['ball', 'ball', 'spaceship', 7], playing: 'ball' }
+    })
+    expect(p.kitten).toEqual({ xp: 35 })
+    expect(p.toys).toEqual({ owned: ['ball'], playing: 'ball' })
+    const bad = sanitizeProgress({ toys: { owned: ['ball'], playing: 'robot' } })
+    expect(bad.toys.playing).toBeNull()
+    expect(sanitizeProgress({ kitten: { xp: -5 } }).kitten.xp).toBe(0)
   })
 })
 
@@ -274,5 +306,114 @@ describe('daily review', () => {
     const p = completeReview({ 'animals.cat': true }, 3)
     expect(p.fish).toBe(4)
     expect(loadProgress().review['animals.cat'].box).toBe(2)
+  })
+})
+
+describe('toy room', () => {
+  const rich = (): Progress => ({ ...getDefaultProgress(), fish: 20 })
+
+  it('buying a toy spends fish, keeps it and starts playing with it', () => {
+    const r = applyBuyToy(rich(), 'robot')
+    expect(r.ok).toBe(true)
+    if (!r.ok) return
+    expect(r.progress.fish).toBe(15)
+    expect(r.progress.toys).toEqual({ owned: ['robot'], playing: 'robot' })
+  })
+
+  it('cannot buy without enough fish, and says how many are missing', () => {
+    expect(applyBuyToy({ ...getDefaultProgress(), fish: 2 }, 'robot')).toEqual({
+      ok: false,
+      missing: 3
+    })
+  })
+
+  it('toggling puts a toy out or away; unowned toys do nothing', () => {
+    const r = applyBuyToy(rich(), 'ball')
+    if (!r.ok) throw new Error('should buy')
+    const away = applyToggleToy(r.progress, 'ball')
+    expect(away.toys.playing).toBeNull()
+    expect(applyToggleToy(away, 'ball').toys.playing).toBe('ball')
+    expect(applyToggleToy(away, 'robot')).toBe(away)
+  })
+
+  it('every toy has a unique id and a positive price', () => {
+    expect(new Set(TOYS.map((t) => t.id)).size).toBe(TOYS.length)
+    expect(new Set(TOYS.map((t) => t.zh)).size).toBe(TOYS.length)
+    for (const toy of TOYS) expect(toy.price, toy.id).toBeGreaterThan(0)
+  })
+
+  it('buyToy and toggleToy save to localStorage', () => {
+    localStorage.clear()
+    saveProgress(rich())
+    expect(buyToy('ball').ok).toBe(true)
+    expect(loadProgress().toys).toEqual({ owned: ['ball'], playing: 'ball' })
+    toggleToy('ball')
+    expect(loadProgress().toys).toEqual({ owned: ['ball'], playing: null })
+    expect(loadProgress().fish).toBe(17)
+  })
+})
+
+describe('backup export / import', () => {
+  const sample = (): Progress => ({
+    ...applyLevelResult(getDefaultProgress(), 'animals-1', 3, '2026-12-14'),
+    fish: 7,
+    kitten: { xp: 40 },
+    toys: { owned: ['ball', 'robot'], playing: 'robot' }
+  })
+
+  it('exports an envelope with format, version and full progress', () => {
+    const parsed = JSON.parse(exportProgress(sample())) as {
+      format: string
+      version: number
+      exportedAt: string
+      progress: Progress
+    }
+    expect(parsed.format).toBe(BACKUP_FORMAT)
+    expect(parsed.version).toBe(1)
+    expect(typeof parsed.exportedAt).toBe('string')
+    expect(parsed.progress.levelStars).toEqual({ 'animals-1': 3 })
+    expect(parsed.progress.kitten).toEqual({ xp: 40 })
+    expect(parsed.progress.toys).toEqual({ owned: ['ball', 'robot'], playing: 'robot' })
+  })
+
+  it('round-trips through parseBackup', () => {
+    const r = parseBackup(exportProgress(sample()))
+    expect(r.ok).toBe(true)
+    if (!r.ok) return
+    expect(r.progress.levelStars).toEqual({ 'animals-1': 3 })
+    expect(r.progress.fish).toBe(7)
+    expect(r.progress.kitten).toEqual({ xp: 40 })
+    expect(r.progress.toys).toEqual({ owned: ['ball', 'robot'], playing: 'robot' })
+    expect(r.progress.review['animals.cat']).toEqual({ box: 1, due: '2026-12-15' })
+  })
+
+  it('accepts a raw saved progress object and old backups without the new fields', () => {
+    const r = parseBackup(
+      JSON.stringify({ levelStars: { 'animals-1': 2 }, fish: 3, owned: ['hat'] })
+    )
+    expect(r.ok).toBe(true)
+    if (!r.ok) return
+    expect(r.progress.levelStars).toEqual({ 'animals-1': 2 })
+    expect(r.progress.fish).toBe(3)
+    expect(r.progress.kitten).toEqual({ xp: 0 })
+    expect(r.progress.toys).toEqual({ owned: [], playing: null })
+  })
+
+  it('rejects files that are not HiKid backups', () => {
+    expect(parseBackup('not json')).toEqual({ ok: false, error: '文件内容不是有效的 JSON' })
+    expect(parseBackup('[]').ok).toBe(false)
+    expect(parseBackup('{"hello":"world"}').ok).toBe(false)
+    expect(parseBackup('{"progress":{"foo":1}}').ok).toBe(false)
+  })
+
+  it('importProgress replaces the saved progress', () => {
+    localStorage.clear()
+    completeLevel('animals-1', 1)
+    const r = importProgress(exportProgress(sample()))
+    expect(r.ok).toBe(true)
+    expect(loadProgress().levelStars).toEqual({ 'animals-1': 3 })
+    expect(loadProgress().fish).toBe(7)
+    expect(loadProgress().kitten).toEqual({ xp: 40 })
+    expect(loadProgress().toys).toEqual({ owned: ['ball', 'robot'], playing: 'robot' })
   })
 })

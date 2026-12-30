@@ -277,6 +277,13 @@ export const WARDROBE_ZH = {
   canShop: '小鱼干够啦，去衣橱给我买新衣服吧！'
 }
 
+/** What the kitten says in its toy room. Spoken parts are recorded clips. */
+export const TOY_ROOM_ZH = {
+  intro: "Let's play! 这是我的玩具屋，点一点陪我玩吧。",
+  playing: '一起玩真开心！',
+  putAway: 'Put away your toys. 把玩具收好。'
+}
+
 export function randomOf<T>(items: T[], rng: Rng = Math.random): T {
   return items[Math.floor(rng() * items.length)]
 }

@@ -5,6 +5,8 @@
 
 import { type Outfit, type Slot, WARDROBE, findWardrobeItem, wearItem } from '@/data/wardrobe'
 import { findItem, levelReviewItemIds, reviewableItemIds } from '@/data/lessons'
+import { FEED_XP } from '@/data/kitten'
+import { TOYS, findToy } from '@/data/toyRoom'
 import { desktopInvoke, isDesktopApp } from './desktop'
 
 export type StarCount = 1 | 2 | 3
@@ -18,6 +20,10 @@ export interface Progress {
   /** Wardrobe items bought with fish, and what the kitten has on. */
   owned: string[]
   outfit: Outfit
+  /** Kitten growth: feeding fish adds XP, and levels unlock interactions. */
+  kitten: { xp: number }
+  /** Toy room: bought toys and the one the kitten is playing with (or null). */
+  toys: { owned: string[]; playing: string | null }
   /**
    * Daily review schedule per learned word or phrase (spaced repetition):
    * `box` grows each time it is remembered, and `due` moves further away.
@@ -47,6 +53,8 @@ export function getDefaultProgress(): Progress {
     streak: { count: 0, lastDate: null },
     owned: [],
     outfit: {},
+    kitten: { xp: 0 },
+    toys: { owned: [], playing: null },
     review: {},
     savedAt: 0
   }
@@ -99,6 +107,20 @@ export function sanitizeProgress(raw: unknown): Progress {
     for (const [slot, id] of Object.entries(r.outfit as Record<string, unknown>)) {
       const item = typeof id === 'string' ? findWardrobeItem(id) : undefined
       if (item && item.slot === slot && p.owned.includes(item.id)) p.outfit[slot as Slot] = item.id
+    }
+  }
+  const kitten = r.kitten as Record<string, unknown> | undefined
+  if (kitten && typeof kitten === 'object') p.kitten.xp = nonNegInt(kitten.xp)
+  const toys = r.toys as Record<string, unknown> | undefined
+  if (toys && typeof toys === 'object') {
+    if (Array.isArray(toys.owned)) {
+      const known = new Set(TOYS.map((t) => t.id))
+      p.toys.owned = [
+        ...new Set(toys.owned.filter((id): id is string => typeof id === 'string' && known.has(id)))
+      ]
+    }
+    if (typeof toys.playing === 'string' && p.toys.owned.includes(toys.playing)) {
+      p.toys.playing = toys.playing
     }
   }
   return p
@@ -204,7 +226,11 @@ export function applyReviewResult(
 /** Pure: spend one fish to feed the kitten. Returns null if there is none. */
 export function applyFeed(progress: Progress): Progress | null {
   if (progress.fish < 1) return null
-  return { ...progress, fish: progress.fish - 1 }
+  return {
+    ...progress,
+    fish: progress.fish - 1,
+    kitten: { ...progress.kitten, xp: progress.kitten.xp + FEED_XP }
+  }
 }
 
 export type BuyResult = { ok: true; progress: Progress } | { ok: false; missing: number }
@@ -248,6 +274,46 @@ export function buyItem(id: string): BuyResult {
 
 export function toggleWear(id: string): Progress {
   const next = applyToggleWear(loadProgress(), id)
+  saveProgress(next)
+  return next
+}
+
+/** Pure: buy a toy with fish and start playing with it right away. */
+export function applyBuyToy(progress: Progress, id: string): BuyResult {
+  const toy = findToy(id)
+  if (!toy) return { ok: false, missing: 0 }
+  if (progress.toys.owned.includes(id)) {
+    return { ok: true, progress: { ...progress, toys: { ...progress.toys, playing: id } } }
+  }
+  if (progress.fish < toy.price) return { ok: false, missing: toy.price - progress.fish }
+  return {
+    ok: true,
+    progress: {
+      ...progress,
+      fish: progress.fish - toy.price,
+      toys: { owned: [...progress.toys.owned, id], playing: id }
+    }
+  }
+}
+
+/** Pure: start playing with an owned toy, or put it away if it is already out. */
+export function applyToggleToy(progress: Progress, id: string): Progress {
+  const toy = findToy(id)
+  if (!toy || !progress.toys.owned.includes(id)) return progress
+  return {
+    ...progress,
+    toys: { ...progress.toys, playing: progress.toys.playing === id ? null : id }
+  }
+}
+
+export function buyToy(id: string): BuyResult {
+  const result = applyBuyToy(loadProgress(), id)
+  if (result.ok) saveProgress(result.progress)
+  return result
+}
+
+export function toggleToy(id: string): Progress {
+  const next = applyToggleToy(loadProgress(), id)
   saveProgress(next)
   return next
 }
@@ -339,4 +405,65 @@ export function feedKitten(): { fed: boolean; progress: Progress } {
   if (!next) return { fed: false, progress: current }
   saveProgress(next)
   return { fed: true, progress: next }
+}
+
+// ---------- Backup: export / import learning records ----------
+
+export const BACKUP_FORMAT = 'hikid-backup'
+export const BACKUP_VERSION = 1
+
+export interface ProgressBackup {
+  format: typeof BACKUP_FORMAT
+  version: number
+  exportedAt: string
+  progress: Progress
+}
+
+/** Pure: serialize progress as a pretty-printed backup file. */
+export function exportProgress(progress: Progress): string {
+  const backup: ProgressBackup = {
+    format: BACKUP_FORMAT,
+    version: BACKUP_VERSION,
+    exportedAt: new Date().toISOString(),
+    progress: { ...progress, savedAt: Date.now() }
+  }
+  return JSON.stringify(backup, null, 2)
+}
+
+export type ImportResult = { ok: true; progress: Progress } | { ok: false; error: string }
+
+/**
+ * Pure: read a backup file (or a raw saved progress object) and validate it.
+ * Unknown or bad fields are dropped by sanitizeProgress, so old backups and
+ * backups from newer versions both import safely.
+ */
+export function parseBackup(text: string): ImportResult {
+  let raw: unknown
+  try {
+    raw = JSON.parse(text)
+  } catch {
+    return { ok: false, error: '文件内容不是有效的 JSON' }
+  }
+  if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) {
+    return { ok: false, error: '文件里没有学习记录' }
+  }
+  const obj = raw as Record<string, unknown>
+  const inner = obj.progress
+  const source =
+    typeof inner === 'object' && inner !== null && !Array.isArray(inner)
+      ? (inner as Record<string, unknown>)
+      : obj
+  if (typeof source.levelStars !== 'object' || source.levelStars === null) {
+    return { ok: false, error: '这不是 HiKid 的学习记录备份' }
+  }
+  return { ok: true, progress: sanitizeProgress(source) }
+}
+
+/** Validate a backup, replace the saved progress with it and return the result. */
+export function importProgress(text: string): ImportResult {
+  const parsed = parseBackup(text)
+  if (!parsed.ok) return parsed
+  const next = { ...seedReview(parsed.progress, localDate()), savedAt: Date.now() }
+  saveProgress(next)
+  return { ok: true, progress: next }
 }
