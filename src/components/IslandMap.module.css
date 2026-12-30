@@ -54,10 +54,254 @@
   gap: 16px;
 }
 
-.kittenSmall,
-.kittenSmall svg {
+.kittenCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.kittenBtn {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 50%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.kittenBtn svg {
   width: 130px;
   height: 130px;
+}
+
+.kittenBtn:active {
+  transform: scale(0.96);
+}
+
+.reaction {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  font-size: 30px;
+  pointer-events: none;
+  animation: reaction-pop 0.9s ease forwards;
+}
+
+@keyframes reaction-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) translateY(10px);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1.25) translateY(-6px);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1) translateY(-26px);
+  }
+}
+
+.levelBadge {
+  background: var(--ei-c-yellow);
+  color: var(--ei-c-brown);
+  font-size: 13px;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 2px 10px;
+  white-space: nowrap;
+}
+
+.xpBar {
+  width: 118px;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+  overflow: hidden;
+  box-shadow: inset 0 1px 2px rgba(107, 76, 59, 0.2);
+}
+
+.xpFill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ffb7c5, #ff9f43);
+  transition: width 0.4s ease;
+}
+
+.xpText {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ei-c-brown-soft);
+}
+
+.actionRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.toyBtn {
+  position: relative;
+  border: none;
+  border-radius: 999px;
+  background: var(--ei-c-blue);
+  color: var(--ei-c-brown);
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 16px;
+  padding: 8px 18px;
+  cursor: pointer;
+  box-shadow: 0 3px 0 rgba(107, 76, 59, 0.2);
+}
+
+.backupBtn {
+  border: none;
+  background: var(--ei-c-blue-soft);
+  color: var(--ei-c-brown);
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 18px;
+  border-radius: 999px;
+  padding: 6px 16px;
+  cursor: pointer;
+  box-shadow: 0 3px 0 rgba(107, 76, 59, 0.2);
+}
+
+.interactions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 720px;
+}
+
+.interaction {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 2px solid var(--ei-c-yellow);
+  border-radius: 999px;
+  background: var(--ei-c-yellow-soft);
+  color: var(--ei-c-brown);
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+
+.interaction:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.interactionActive {
+  border-color: #ff9f43;
+  background: var(--ei-c-white);
+  box-shadow: 0 0 0 3px rgba(255, 159, 67, 0.35);
+}
+
+.interactionLocked {
+  border-color: var(--ei-c-brown-mute);
+  background: rgba(255, 255, 255, 0.55);
+  color: var(--ei-c-brown-soft);
+  cursor: default;
+  opacity: 0.8;
+}
+
+.interactionEmoji {
+  font-size: 16px;
+}
+
+.interactionLv {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ei-c-brown-soft);
+}
+
+/* Kitten click interactions: each one moves the kitten a little differently. */
+.anim-pet {
+  animation: anim-pet 0.6s ease;
+}
+
+.anim-highfive {
+  animation: anim-bounce 0.6s ease;
+}
+
+.anim-hug {
+  animation: anim-hug 0.9s ease;
+}
+
+.anim-clap {
+  animation: anim-clap 0.5s ease 2;
+}
+
+.anim-jump {
+  animation: anim-jump 0.7s ease 2;
+}
+
+@keyframes anim-pet {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-8deg) scale(1.04);
+  }
+  75% {
+    transform: rotate(8deg) scale(1.04);
+  }
+}
+
+@keyframes anim-bounce {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  40% {
+    transform: translateY(-14px) scale(1.05);
+  }
+  70% {
+    transform: translateY(0) scale(0.98);
+  }
+}
+
+@keyframes anim-hug {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.12);
+  }
+  70% {
+    transform: scale(1.04);
+  }
+}
+
+@keyframes anim-clap {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-5deg);
+  }
+  75% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes anim-jump {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-18px);
+  }
 }
 
 .kittenSide {
