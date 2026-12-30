@@ -189,7 +189,11 @@ export default function IslandMap({
             type="button"
             aria-label={`和小猫玩（Lv.${status.level} ${status.title}）`}
           >
-            <Kitten state={happy ? 'happy' : kittenState} toy={playingToy?.emoji} />
+            <Kitten
+              state={happy ? 'happy' : kittenState}
+              toy={playingToy?.emoji}
+              toyAction={playingToy?.motion}
+            />
             {interaction && (
               <span className={styles.reaction} aria-hidden="true">
                 {interaction.emoji}

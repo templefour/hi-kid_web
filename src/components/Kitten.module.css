@@ -209,6 +209,10 @@
   transform-origin: 160px 176px;
 }
 
+.kitten-paws {
+  transform-origin: 100px 186px;
+}
+
 @keyframes toy-bob {
   0%,
   100% {
@@ -216,5 +220,436 @@
   }
   50% {
     transform: translateY(-4px) rotate(4deg);
+  }
+}
+
+/* ---------- Playing with a toy: one little action per toy ----------
+   The root svg gets `.act-<motion>`; each block overrides the idle motions
+   of the parts that move, so the kitten and the toy really "play" together. */
+
+/* ball: paws kick while the ball rolls away and rolls back. */
+.act-kick .kitten-toy {
+  animation: kick-ball 1.2s ease-in-out infinite;
+}
+.act-kick .kitten-paws {
+  animation: kick-paws 1.2s ease-in-out infinite;
+}
+
+@keyframes kick-ball {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  30% {
+    transform: translate(-34px, -14px) rotate(-180deg);
+  }
+  55% {
+    transform: translate(-38px, 0) rotate(-200deg);
+  }
+  90%,
+  100% {
+    transform: translate(0, 0) rotate(-360deg);
+  }
+}
+
+@keyframes kick-paws {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-6px) rotate(-6deg);
+  }
+  55% {
+    transform: translateY(-2px) rotate(4deg);
+  }
+}
+
+/* doll: the kitten rocks the doll side to side like a baby. */
+.act-hug .kitten-toy {
+  animation: hug-doll 1.8s ease-in-out infinite;
+}
+.act-hug .kitten-head {
+  animation: hug-sway 1.8s ease-in-out infinite;
+}
+.act-hug .kitten-paws {
+  animation: hug-paws 1.8s ease-in-out infinite;
+}
+
+@keyframes hug-doll {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(-8deg) scale(1);
+  }
+  50% {
+    transform: translate(-26px, -6px) rotate(8deg) scale(0.95);
+  }
+}
+
+@keyframes hug-sway {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes hug-paws {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-8px, -2px);
+  }
+}
+
+/* kite: the kite flies high while the kitten looks up and waves a paw. */
+.act-fly .kitten-toy {
+  animation: fly-kite 2.4s ease-in-out infinite;
+}
+.act-fly .kitten-head {
+  animation: fly-look 2.4s ease-in-out infinite;
+}
+.act-fly .kitten-paws {
+  animation: fly-paw 2.4s ease-in-out infinite;
+}
+
+@keyframes fly-kite {
+  0%,
+  100% {
+    transform: translate(0, 2px) rotate(-12deg);
+  }
+  50% {
+    transform: translate(8px, -76px) rotate(12deg);
+  }
+}
+
+@keyframes fly-look {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translate(4px, -4px) rotate(6deg);
+  }
+}
+
+@keyframes fly-paw {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(-8deg);
+  }
+}
+
+/* balloon: the balloon floats up and the kitten reaches for the string. */
+.act-float .kitten-toy {
+  animation: float-balloon 2.8s ease-in-out infinite;
+}
+.act-float .kitten-head {
+  animation: float-look 2.8s ease-in-out infinite;
+}
+.act-float .kitten-paws {
+  animation: float-reach 2.8s ease-in-out infinite;
+}
+
+@keyframes float-balloon {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(-6deg);
+  }
+  50% {
+    transform: translate(-6px, -64px) rotate(6deg);
+  }
+}
+
+@keyframes float-look {
+  0%,
+  100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  50% {
+    transform: rotate(5deg) translateY(-3px);
+  }
+}
+
+@keyframes float-reach {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* robot: robot and kitten dance together. */
+.act-dance .kitten-toy {
+  animation: dance-robot 0.9s ease-in-out infinite;
+}
+.act-dance .kitten-body {
+  animation: dance-body 0.9s ease-in-out infinite;
+}
+.act-dance .kitten-head {
+  animation: dance-head 0.9s ease-in-out infinite;
+}
+.act-dance .kitten-paws {
+  animation: dance-paws 0.45s ease-in-out infinite;
+}
+.act-dance .kitten-tail {
+  animation: dance-tail 0.9s ease-in-out infinite;
+  transform-origin: 160px 140px;
+}
+
+@keyframes dance-robot {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(-10deg);
+  }
+  25% {
+    transform: translate(-8px, -10px) rotate(8deg);
+  }
+  50% {
+    transform: translate(0, 0) rotate(-6deg);
+  }
+  75% {
+    transform: translate(8px, -10px) rotate(10deg);
+  }
+}
+
+@keyframes dance-body {
+  0%,
+  100% {
+    transform: rotate(-3deg) translateY(0);
+  }
+  50% {
+    transform: rotate(3deg) translateY(-3px);
+  }
+}
+
+@keyframes dance-head {
+  0%,
+  100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes dance-paws {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes dance-tail {
+  0%,
+  100% {
+    transform: rotate(-8deg);
+  }
+  50% {
+    transform: rotate(8deg);
+  }
+}
+
+/* teddy bear: a slow, cosy cuddle with a nuzzle. */
+.act-cuddle .kitten-toy {
+  animation: cuddle-bear 2.2s ease-in-out infinite;
+}
+.act-cuddle .kitten-head {
+  animation: cuddle-nuzzle 2.2s ease-in-out infinite;
+}
+.act-cuddle .kitten-paws {
+  animation: cuddle-paws 2.2s ease-in-out infinite;
+}
+
+@keyframes cuddle-bear {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(8deg);
+  }
+  50% {
+    transform: translate(-28px, -10px) rotate(-8deg) scale(0.92);
+  }
+}
+
+@keyframes cuddle-nuzzle {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate(-6px, 4px) rotate(-6deg);
+  }
+}
+
+@keyframes cuddle-paws {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-6px, -6px);
+  }
+}
+
+/* puzzle: the kitten tilts its head, studying the piece. */
+.act-tilt .kitten-toy {
+  animation: tilt-puzzle 2.4s ease-in-out infinite;
+}
+.act-tilt .kitten-head {
+  animation: tilt-head 2.4s ease-in-out infinite;
+}
+.act-tilt .kitten-ears .ear-left {
+  animation: tilt-ear-left 2.4s ease-in-out infinite;
+}
+.act-tilt .kitten-ears .ear-right {
+  animation: tilt-ear-right 2.4s ease-in-out infinite;
+}
+
+@keyframes tilt-puzzle {
+  0%,
+  100% {
+    transform: rotate(-24deg) translateY(0);
+  }
+  50% {
+    transform: rotate(24deg) translateY(-4px);
+  }
+}
+
+@keyframes tilt-head {
+  0%,
+  100% {
+    transform: rotate(-7deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+}
+
+@keyframes tilt-ear-left {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-6deg);
+  }
+}
+
+@keyframes tilt-ear-right {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+
+/* blocks: the blocks bounce down one by one while a paw taps them. */
+.act-stack .kitten-toy {
+  animation: stack-blocks 1.3s ease-in-out infinite;
+}
+.act-stack .kitten-paws {
+  animation: stack-paws 1.3s ease-in-out infinite;
+}
+
+@keyframes stack-blocks {
+  0% {
+    transform: translateY(-24px) scale(1.04, 0.96);
+  }
+  40% {
+    transform: translateY(0) scale(1.08, 0.9);
+  }
+  55% {
+    transform: translateY(-3px) scale(1, 1);
+  }
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@keyframes stack-paws {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  20% {
+    transform: translateY(-8px);
+  }
+  40% {
+    transform: translateY(0);
+  }
+}
+
+/* drum: paws tap the drum one after another. */
+.act-drum .kitten-toy {
+  animation: drum-shake 0.42s ease-in-out infinite;
+}
+.act-drum .kitten-paws ellipse:nth-child(-n + 2) {
+  animation: drum-paw 0.42s ease-in-out infinite;
+  transform-origin: 70px 185px;
+}
+.act-drum .kitten-paws ellipse:nth-child(n + 3) {
+  animation: drum-paw 0.42s ease-in-out infinite;
+  animation-delay: 0.21s;
+  transform-origin: 130px 185px;
+}
+
+@keyframes drum-shake {
+  0%,
+  100% {
+    transform: rotate(-8deg) translateY(0);
+  }
+  50% {
+    transform: rotate(8deg) translateY(-3px);
+  }
+}
+
+@keyframes drum-paw {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+/* yo-yo: the yo-yo drops and climbs while the paw follows. */
+.act-yoyo .kitten-toy {
+  animation: yoyo-play 1s ease-in-out infinite;
+}
+.act-yoyo .kitten-paws {
+  animation: yoyo-paw 1s ease-in-out infinite;
+}
+
+@keyframes yoyo-play {
+  0%,
+  100% {
+    transform: translateY(-26px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(4px) rotate(360deg);
+  }
+}
+
+@keyframes yoyo-paw {
+  0%,
+  100% {
+    transform: translateY(-4px);
+  }
+  50% {
+    transform: translateY(2px);
   }
 }

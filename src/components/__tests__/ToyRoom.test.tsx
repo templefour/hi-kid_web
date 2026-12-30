@@ -87,4 +87,15 @@ describe('ToyRoom', () => {
     expect(loadProgress().toys.playing).toBe('doll')
     expect(speak).toHaveBeenCalledWith("Let's play!", 'en')
   })
+
+  it('shows the toy name at once and starts that toy’s own action', async () => {
+    render(<Harness start={getDefaultProgress()} />)
+    for (const toy of TOYS) {
+      await tap(screen.getByRole('button', { name: toy.zh }))
+      expect(screen.getByText(`${toy.en} · ${toy.zh}`)).toBeInTheDocument()
+      expect(
+        document.querySelector('svg[aria-label="HiKid kitten"]')?.getAttribute('data-toy-action')
+      ).toBe(toy.motion)
+    }
+  })
 })

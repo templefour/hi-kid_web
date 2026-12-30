@@ -102,7 +102,11 @@ export default function ToyRoom({ progress, onChange, onBack }: ToyRoomProps): R
       <div className={styles.sticky}>
         <div className={styles.stage}>
           <div className={styles.kitten}>
-            <Kitten state={happy ? 'happy' : kittenState} toy={previewToy?.emoji} />
+            <Kitten
+              state={happy ? 'happy' : kittenState}
+              toy={previewToy?.emoji}
+              toyAction={previewToy?.motion}
+            />
           </div>
           <div className={styles.bubble}>{bubble}</div>
         </div>

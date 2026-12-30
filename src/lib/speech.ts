@@ -23,6 +23,11 @@ export function hasClip(lang: SpeechLang, text: string): boolean {
   return CLIPS.has(clipKey(lang, text))
 }
 
+/** Every recorded clip's URL, for warming the offline cache in the background. */
+export function allClipUrls(): string[] {
+  return [...CLIPS.values()]
+}
+
 // --- "is the kitten speaking" store (drives the mouth animation) ---
 
 let speaking = false

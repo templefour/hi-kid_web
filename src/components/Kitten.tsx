@@ -1,5 +1,6 @@
 import { useContext, useId } from 'react'
 import { type Outfit, type Slot, findWardrobeItem } from '@/data/wardrobe'
+import type { ToyMotion } from '@/data/toyRoom'
 import { OUTFIT_DRAWINGS, SLOT_LAYER } from './KittenOutfit'
 import { OutfitContext } from './outfitContext'
 import styles from './Kitten.module.css'
@@ -12,12 +13,15 @@ interface KittenProps {
   outfit?: Outfit
   /** Emoji of the toy the kitten is playing with, shown by its paws. */
   toy?: string
+  /** How the kitten moves while playing with the toy (see Kitten.module.css). */
+  toyAction?: ToyMotion
 }
 
 const FRONT_ORDER: Slot[] = ['neck', 'face', 'head']
 
-export default function Kitten({ state, outfit, toy }: KittenProps): React.JSX.Element {
+export default function Kitten({ state, outfit, toy, toyAction }: KittenProps): React.JSX.Element {
   const stateClass = styles[`state-${state}`] ?? ''
+  const actionClass = toyAction ? (styles[`act-${toyAction}`] ?? '') : ''
   const shared = useContext(OutfitContext)
   const wearing = outfit ?? shared
   const clipId = `kitten-body-${useId().replace(/:/g, '')}`
@@ -40,12 +44,13 @@ export default function Kitten({ state, outfit, toy }: KittenProps): React.JSX.E
 
   return (
     <svg
-      className={`${styles.kitten} ${stateClass}`}
+      className={`${styles.kitten} ${stateClass} ${actionClass}`}
       width="200"
       height="200"
       viewBox="0 0 200 200"
       xmlns="http://www.w3.org/2000/svg"
       aria-label="HiKid kitten"
+      data-toy-action={toyAction}
     >
       <defs>
         <clipPath id={clipId}>

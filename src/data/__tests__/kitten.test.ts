@@ -63,6 +63,30 @@ describe('kitten growth', () => {
 })
 
 describe('toy room', () => {
+  // Emoji from Unicode 13 and later (🪆 dolls, 🤚 back of hand…) are missing on
+  // Android 10/11 tablets and show up as blank boxes. The tablet that reported
+  // the blank "doll" renders Emoji 12 (kite 🪁, yo-yo 🪀) fine, so those two are
+  // the only newer ones allowed.
+  const EMOJI_12 = new Set(['🪁', '🪀'])
+  const olderTabletsCanShow = (emoji: string): boolean =>
+    (emoji.codePointAt(0) ?? 0) < 0x1fa70 || EMOJI_12.has(emoji)
+
+  it('uses only emoji that older tablets can display (doll is not a blank box)', () => {
+    for (const toy of TOYS) {
+      expect(olderTabletsCanShow(toy.emoji), toy.id).toBe(true)
+    }
+    for (const item of INTERACTIONS) {
+      expect(olderTabletsCanShow(item.emoji), item.id).toBe(true)
+    }
+    expect(TOYS.find((t) => t.id === 'doll')?.emoji).toBe('🎎')
+  })
+
+  it('gives every toy its own motion for the kitten to act out', () => {
+    const motions = TOYS.map((t) => t.motion)
+    expect(motions.every(Boolean)).toBe(true)
+    expect(new Set(motions).size).toBe(TOYS.length)
+  })
+
   it('every toy name and play line has an original qwen-a recording', () => {
     for (const toy of TOYS) {
       expect(hasRecordedClip('en', toy.en), `${toy.id} en`).toBe(true)

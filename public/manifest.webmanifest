@@ -3,12 +3,13 @@
   "short_name": "HiKid",
   "description": "陪 6-8 岁小朋友从零开始学生活英语",
   "lang": "zh-CN",
-  "start_url": ".",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#7dc395",
   "theme_color": "#7dc395",
   "icons": [
-    { "src": "icon.png", "sizes": "any", "type": "image/png" },
-    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ]
 }

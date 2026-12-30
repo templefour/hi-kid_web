@@ -107,6 +107,8 @@ export default function BackupScreen({
 
       <p className={styles.hint}>
         重新部署网站不会清空学习记录；但换设备、清理浏览器或重装前，可以先导出备份，在新设备上导入就能接着学。
+        第一次打开后会在后台把语音存到本机，以后打开和播放都会快很多，没有网络也能继续学；把网页「添加到主屏幕」就能像
+        App 一样打开。
       </p>
 
       <section className={styles.card}>

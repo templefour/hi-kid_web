@@ -44,7 +44,7 @@ export const INTERACTIONS: KittenInteraction[] = [
   {
     id: 'pet',
     name: '摸摸头',
-    emoji: '🤚',
+    emoji: '✋',
     level: 1,
     lines: [{ text: '我好开心！', lang: 'zh' }],
     bubble: '摸摸头～我好开心！'
